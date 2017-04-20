@@ -3,9 +3,9 @@
 - The namespace of the library libdatephp is **libdatephp**. 
 - The library consists of several classes:
   - The class **cDate** manages a single date value
-  - The class **cDateStrategy** calculates returning dates
-  - The class **cDateStrategyDayly** calculates daily returning dates
-  - The class **cDateStrategyFixDay** calculates fix dates
+  - The class **cDateStrategy** calculates recurringg dates
+  - The class **cDateStrategyDailyFixed** calculates fix dates
+  - The class **cDateStrategyDaily** calculates daily recurring dates  
   - The class **cPeriod** manages a period of time
 
 ## The class **cDate**
@@ -280,35 +280,35 @@
 
   [[cDateStrategyDaily::__construct()]]
 
-## The class **cDateStrategyFixDay**
+## The class **cDateStrategyDailyFixed**
 
-  [[cDateStrategyFixDay::AsString()]]
+  [[cDateStrategyDailyFixed::AsString()]]
 
-  [[cDateStrategyFixDay::FillForm()]]
+  [[cDateStrategyDailyFixed::FillForm()]]
 
-  [[cDateStrategyFixDay::FromForm()]]
+  [[cDateStrategyDailyFixed::FromForm()]]
 
-  [[cDateStrategyFixDay::FromString()]]
+  [[cDateStrategyDailyFixed::FromString()]]
 
-  [[cDateStrategyFixDay::GetDayNumber()]]
+  [[cDateStrategyDailyFixed::GetDayNumber()]]
 
-  [[cDateStrategyFixDay::GetFirstDate()]]
+  [[cDateStrategyDailyFixed::GetFirstDate()]]
 
-  [[cDateStrategyFixDay::GetFollower()]]
+  [[cDateStrategyDailyFixed::GetFollower()]]
 
-  [[cDateStrategyFixDay::GetNextTerminDate()]]
+  [[cDateStrategyDailyFixed::GetNextTerminDate()]]
 
-  [[cDateStrategyFixDay::GetPeriodType()]]
+  [[cDateStrategyDailyFixed::GetPeriodType()]]
 
-  [[cDateStrategyFixDay::IsValid()]]
+  [[cDateStrategyDailyFixed::IsValid()]]
 
-  [[cDateStrategyFixDay::Reset()]]
+  [[cDateStrategyDailyFixed::Reset()]]
 
-  [[cDateStrategyFixDay::SetDayNumber()]]
+  [[cDateStrategyDailyFixed::SetDayNumber()]]
 
-  [[cDateStrategyFixDay::SetPeriodType()]]
+  [[cDateStrategyDailyFixed::SetPeriodType()]]
 
-  [[cDateStrategyFixDay::__construct()]]
+  [[cDateStrategyDailyFixed::__construct()]]
 
 ## The class **cPeriod**
 
