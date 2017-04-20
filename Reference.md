@@ -663,7 +663,13 @@
 
   [[cDateTime::FromTimestamp()]]
 
+  [[cDateTime::Hour()]]
+
+  [[cDateTime::Minute()]]
+
   [[cDateTime::Month()]]
+
+  [[cDateTime::Second()]]
 
   [[cDateTime::SetNow()]]
 
