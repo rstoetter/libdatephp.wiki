@@ -4,6 +4,7 @@
 - The library consists of several classes:
   - The class **cDate** manages a single date value
   - The class **cDateStrategy** calculates returning dates
+  - The class **cDateStrategyDayly** calculates daily returning dates
   - The class **cPeriod** manages a period of time
 
 ## The class **cDate**
@@ -258,6 +259,25 @@
 
   [[cDateStrategy::cDateStrategy()]]
 
+The class **cDateStrategyDaily**
+
+  [[cDateStrategyDaily::AsString()]]
+
+  [[cDateStrategyDaily::FillForm()]]
+
+  [[cDateStrategyDaily::FromForm()]]
+
+  [[cDateStrategyDaily::FromString()]]
+
+  [[cDateStrategyDaily::GetFirstDate()]]
+
+  [[cDateStrategyDaily::GetFollower()]]
+
+  [[cDateStrategyDaily::IsValid()]]
+
+  [[cDateStrategyDaily::Reset()]]
+
+  [[cDateStrategyDaily::__construct()]]
 
 ## The class **cPeriod**
 
