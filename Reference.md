@@ -7,6 +7,7 @@
   - The class **[cDateStrategyDaily](#the-class-cdatestrategydaily)** calculates daily recurring dates  
   - The class **[cDateStrategyDailyFixed](#the-class-cdatestrategydailyfixed)** calculates fix dates
   - The class **[cDateStrategyMonthly](#the-class-cdatestrategymonthly)** calculates monthly recurring dates
+  - The class **[cDateStrategyMonthlyFixed](#the-class-cdatestrategymonthlyfixed)** calculates recurring weekdays in certain weeks
   - The class **[cPeriod](#the-class-cperiod)** manages a period of time
 
 ## The class cDate<a name="the-class-cdate"></a>
@@ -420,6 +421,86 @@
   [[cDateStrategyMonthly::SetSep()]]
 
   [[cDateStrategyMonthly::__construct()]]
+
+## The class cDateStrategyMonthlyFixed<a name="the-class-cdatestrategymonthlyfixed"></a>
+
+//	class cDateStrategyMonthlyFixed
+  [[cDateStrategyMonthlyFixed::AsString()]]
+
+  [[cDateStrategyMonthlyFixed::FillForm()]]
+
+  [[cDateStrategyMonthlyFixed::FromForm()]]
+
+  [[cDateStrategyMonthlyFixed::FromString()]]
+
+  [[cDateStrategyMonthlyFixed::GetFirstDate()]]
+
+  [[cDateStrategyMonthlyFixed::GetFollower()]]
+
+  [[cDateStrategyMonthlyFixed::GetFriday()]]
+
+  [[cDateStrategyMonthlyFixed::GetLatestDayNumber()]]
+
+  [[cDateStrategyMonthlyFixed::GetMonday()]]
+
+  [[cDateStrategyMonthlyFixed::GetOnFifth()]]
+
+  [[cDateStrategyMonthlyFixed::GetOnFirst()]]
+
+  [[cDateStrategyMonthlyFixed::GetOnFourth()]]
+
+  [[cDateStrategyMonthlyFixed::GetOnLast()]]
+
+  [[cDateStrategyMonthlyFixed::GetOnSecond()]]
+
+  [[cDateStrategyMonthlyFixed::GetOnThird()]]
+
+  [[cDateStrategyMonthlyFixed::GetSaturday()]]
+
+  [[cDateStrategyMonthlyFixed::GetSunday()]]
+
+  [[cDateStrategyMonthlyFixed::GetThursday()]]
+
+  [[cDateStrategyMonthlyFixed::GetTuesday()]]
+
+  [[cDateStrategyMonthlyFixed::GetWednesday()]]
+
+  [[cDateStrategyMonthlyFixed::IsValid()]]
+
+  [[cDateStrategyMonthlyFixed::Reset()]]
+
+  [[cDateStrategyMonthlyFixed::ResetWeekNumbers()]]
+
+  [[cDateStrategyMonthlyFixed::ResetWeekdays()]]
+
+  [[cDateStrategyMonthlyFixed::SetFriday()]]
+
+  [[cDateStrategyMonthlyFixed::SetMonday()]]
+
+  [[cDateStrategyMonthlyFixed::SetOnFifth()]]
+
+  [[cDateStrategyMonthlyFixed::SetOnFirst()]]
+
+  [[cDateStrategyMonthlyFixed::SetOnFourth()]]
+
+  [[cDateStrategyMonthlyFixed::SetOnLast()]]
+
+  [[cDateStrategyMonthlyFixed::SetOnSecond()]]
+
+  [[cDateStrategyMonthlyFixed::SetOnThird()]]
+
+  [[cDateStrategyMonthlyFixed::SetSaturday()]]
+
+  [[cDateStrategyMonthlyFixed::SetSunday()]]
+
+  [[cDateStrategyMonthlyFixed::SetThursday()]]
+
+  [[cDateStrategyMonthlyFixed::SetTuesday()]]
+
+  [[cDateStrategyMonthlyFixed::SetWednesday()]]
+
+  [[cDateStrategyMonthlyFixed::__construct()]]
+
 
   
 ## The class cPeriod<a name="the-class-cperiod"></a>
