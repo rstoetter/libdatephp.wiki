@@ -5,6 +5,7 @@
   - The class **cDate** manages a single date value
   - The class **cDateStrategy** calculates returning dates
   - The class **cDateStrategyDayly** calculates daily returning dates
+  - The class **cDateStrategyFixDay** calculates fix dates
   - The class **cPeriod** manages a period of time
 
 ## The class **cDate**
@@ -278,6 +279,35 @@
   [[cDateStrategyDaily::Reset()]]
 
   [[cDateStrategyDaily::__construct()]]
+
+## The class **cDateStrategyFixDay**
+
+  [[cDateStrategyFixDay::AsString()]]
+
+  [[cDateStrategyFixDay::FillForm()]]
+
+  [[cDateStrategyFixDay::FromForm()]]
+
+  [[cDateStrategyFixDay::FromString)
+  [[cDateStrategyFixDay::GetDayNumber()]]
+
+  [[cDateStrategyFixDay::GetFirstDate()]]
+
+  [[cDateStrategyFixDay::GetFollower()]]
+
+  [[cDateStrategyFixDay::GetNextTerminDate()]]
+
+  [[cDateStrategyFixDay::GetPeriodType()]]
+
+  [[cDateStrategyFixDay::IsValid()]]
+
+  [[cDateStrategyFixDay::Reset()]]
+
+  [[cDateStrategyFixDay::SetDayNumber()]]
+
+  [[cDateStrategyFixDay::SetPeriodType()]]
+
+  [[cDateStrategyFixDay::__construct()]]
 
 ## The class **cPeriod**
 
