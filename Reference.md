@@ -4,11 +4,12 @@
 - The library consists of several classes:
   - The class **cDate** manages a single date value
   - The class **cDateStrategy** calculates recurringg dates
-  - The class **cDateStrategyDailyFixed** calculates fix dates
   - The class **cDateStrategyDaily** calculates daily recurring dates  
-  - The class **cPeriod** manages a period of time
+  - The class **cDateStrategyDailyFixed** calculates fix dates
+  - The class **cDateStrategyMonthly** calculates monthly recurring dates
+  - The class **[cPeriod](##The class cDate)** manages a period of time
 
-## The class **cDate**
+## The class cDate
 
   [[cDate::AddDays()]]
 
@@ -309,6 +310,119 @@
   [[cDateStrategyDailyFixed::SetPeriodType()]]
 
   [[cDateStrategyDailyFixed::__construct()]]
+
+## The class **cDateStrategyMonthly**
+
+  [[cDateStrategyMonthly::AsString()]]
+
+  [[cDateStrategyMonthly::CalculateExceptions()]]
+
+  [[cDateStrategyMonthly::FillForm()]]
+
+  [[cDateStrategyMonthly::FromForm()]]
+
+  [[cDateStrategyMonthly::FromString()]]
+
+  [[cDateStrategyMonthly::GetFirstDate()]]
+
+  [[cDateStrategyMonthly::GetFollower()]]
+
+  [[cDateStrategyMonthly::GetNextTerminDate()]]
+
+  [[cDateStrategyMonthly::IsValid()]]
+
+  [[cDateStrategyMonthly::Reset()]]
+
+  [[cDateStrategyMonthly::SetApr()]]
+
+  [[cDateStrategyMonthly::SetAug()]]
+
+  [[cDateStrategyMonthly::SetDay01()]]
+
+  [[cDateStrategyMonthly::SetDay02()]]
+
+  [[cDateStrategyMonthly::SetDay03()]]
+
+  [[cDateStrategyMonthly::SetDay04()]]
+
+  [[cDateStrategyMonthly::SetDay05()]]
+
+  [[cDateStrategyMonthly::SetDay06()]]
+
+  [[cDateStrategyMonthly::SetDay07()]]
+
+  [[cDateStrategyMonthly::SetDay08()]]
+
+  [[cDateStrategyMonthly::SetDay09()]]
+
+  [[cDateStrategyMonthly::SetDay10()]]
+
+  [[cDateStrategyMonthly::SetDay11()]]
+
+  [[cDateStrategyMonthly::SetDay12()]]
+
+  [[cDateStrategyMonthly::SetDay13()]]
+
+  [[cDateStrategyMonthly::SetDay14()]]
+
+  [[cDateStrategyMonthly::SetDay15()]]
+
+  [[cDateStrategyMonthly::SetDay16()]]
+
+  [[cDateStrategyMonthly::SetDay17()]]
+
+  [[cDateStrategyMonthly::SetDay18()]]
+
+  [[cDateStrategyMonthly::SetDay19()]]
+
+  [[cDateStrategyMonthly::SetDay20()]]
+
+  [[cDateStrategyMonthly::SetDay21()]]
+
+  [[cDateStrategyMonthly::SetDay22()]]
+
+  [[cDateStrategyMonthly::SetDay23()]]
+
+  [[cDateStrategyMonthly::SetDay24()]]
+
+  [[cDateStrategyMonthly::SetDay25()]]
+
+  [[cDateStrategyMonthly::SetDay26()]]
+
+  [[cDateStrategyMonthly::SetDay27()]]
+
+  [[cDateStrategyMonthly::SetDay28()]]
+
+  [[cDateStrategyMonthly::SetDay29()]]
+
+  [[cDateStrategyMonthly::SetDay30()]]
+
+  [[cDateStrategyMonthly::SetDay31()]]
+
+  [[cDateStrategyMonthly::SetDec()]]
+
+  [[cDateStrategyMonthly::SetFeb()]]
+
+  [[cDateStrategyMonthly::SetJan()]]
+
+  [[cDateStrategyMonthly::SetJul()]]
+
+  [[cDateStrategyMonthly::SetJun()]]
+
+  [[cDateStrategyMonthly::SetMar()]]
+
+  [[cDateStrategyMonthly::SetMay()]]
+
+  [[cDateStrategyMonthly::SetNov()]]
+
+  [[cDateStrategyMonthly::SetOct()]]
+
+  [[cDateStrategyMonthly::SetSep()]]
+
+  [[cDateStrategyMonthly::__construct()]]
+
+  
+
 
 ## The class **cPeriod**
 
