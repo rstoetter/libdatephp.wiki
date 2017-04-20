@@ -288,7 +288,8 @@
 
   [[cDateStrategyFixDay::FromForm()]]
 
-  [[cDateStrategyFixDay::FromString)
+  [[cDateStrategyFixDay::FromString()]]
+
   [[cDateStrategyFixDay::GetDayNumber()]]
 
   [[cDateStrategyFixDay::GetFirstDate()]]
