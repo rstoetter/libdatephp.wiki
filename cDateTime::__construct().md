@@ -10,7 +10,7 @@ $dtm = new cDateTime( new cDate( 11, 22, 2016 ) ); from cDate
 
 $dtm = new cDateTime( 20516 ); from a timestamp.
 
-##Parameters
+## Parameters
 
 mixed	$p1	
 can be an int as year or a timestamp, a cDateTime or a cDate or a string
@@ -30,6 +30,6 @@ the minute or 0
 integer	$p6	
 the second or 0
 
-##Returns
+## Returns
 
 \libdatephp\cDateTime
