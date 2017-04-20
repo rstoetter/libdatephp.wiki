@@ -2,8 +2,8 @@
 
 - The namespace of the library libdatephp is **libdatephp**. 
 - The library consists of several classes:
--- **cDate** manages a single date value
--- **cPeriod** manages a period of time
+  - The class **cDate** manages a single date value
+  - The class **cPeriod** manages a period of time
 
 
 
