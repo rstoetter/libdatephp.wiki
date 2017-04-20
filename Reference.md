@@ -12,6 +12,7 @@
   - The class **[cDateStrategySimpleDate](#the-class-cdatestrategysimpledate)** manages simple dates
   - The class **[cDateStrategySimpleInterval](#the-class-cdatestrategysimpleinterval)** calculates dates, which are recurring after a fix number of days
   - The class **[cDateStrategyWeekly](#the-class-cdatestrategyweekly)** calculates weekly recurring dates
+  - The class **[cDateTime](#the-class-cdatetime)** manages a single datetime value (a timestamp)
   - The class **[cPeriod](#the-class-cperiod)** manages a period of time
 
 ## The class cDate<a name="the-class-cdate"></a>
@@ -638,7 +639,41 @@
 
   [[cDateStrategyWeekly::__construct()]]
 
+## The class cDateTime<a name="the-class-cdatetime"></a>
 
+  [[cDateTime::AsDMY()]]
+
+  [[cDateTime::AsMDY()]]
+
+  [[cDateTime::AsSQL()]]
+
+  [[cDateTime::Day()]]
+
+  [[cDateTime::FromAnyString()]]
+
+  [[cDateTime::FromDMY()]]
+
+  [[cDateTime::FromDate()]]
+
+  [[cDateTime::FromDateTime()]]
+
+  [[cDateTime::FromMDY()]]
+
+  [[cDateTime::FromSQL()]]
+
+  [[cDateTime::FromTimestamp()]]
+
+  [[cDateTime::Month()]]
+
+  [[cDateTime::SetNow()]]
+
+  [[cDateTime::SkipDays()]]
+
+  [[cDateTime::SkipSeconds()]]
+
+  [[cDateTime::Year()]]
+
+  [[cDateTime::__construct()]]
   
 ## The class cPeriod<a name="the-class-cperiod"></a>
 
