@@ -6,7 +6,7 @@ FromAnyString( ) sets the timestamp to the value represented by a string. The me
 
 use libdatephp;
 
-$dtm1 = new cDateTime( '22,12.2016 05:00:00' );
+$dtm1 = new cDateTime( '22.12.2016 05:00:00' );
 
 $dtm2 = new cDateTime( '12/22/2016 05:00:00' );
 
