@@ -422,9 +422,7 @@
   [[cDateStrategyMonthly::__construct()]]
 
   
-<a name="the-class-cperiod"></a>
-
-[#the-class-cperiod]
+## The class cPeriod<a name="the-class-cperiod"></a>
 
   [[cPeriod::AddMonths()]]
 
