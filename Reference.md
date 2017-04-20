@@ -423,8 +423,8 @@
 
   
 
-
-(#the-class-cperiod)
+https://github.com/rstoetter/libdatephp/wiki/Reference#the-class-cperiod
+[#the-class-cperiod]
 
   [[cPeriod::AddMonths()]]
 
