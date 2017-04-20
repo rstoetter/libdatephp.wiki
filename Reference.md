@@ -7,7 +7,9 @@
   - The class **[cDateStrategyDaily](#the-class-cdatestrategydaily)** calculates daily recurring dates  
   - The class **[cDateStrategyDailyFixed](#the-class-cdatestrategydailyfixed)** calculates fix dates
   - The class **[cDateStrategyMonthly](#the-class-cdatestrategymonthly)** calculates monthly recurring dates
-  - The class **[cDateStrategyMonthlyFixed](#the-class-cdatestrategymonthlyfixed)** calculates recurring weekdays in certain weeks
+  - The class **[cDateStrategyMonthlyFixed](#the-class-cdatestrategymonthlyfixed)** calculates recurring 
+  - The class **[cDateStrategyNoInterval](#the-class-cdatestrategynointerval)** calculates irregular days in a year
+  - The class **[cDateStrategySimpleDate](#the-class-cdatestrategysimpledate)** manages simple dates
   - The class **[cPeriod](#the-class-cperiod)** manages a period of time
 
 ## The class cDate<a name="the-class-cdate"></a>
@@ -424,7 +426,6 @@
 
 ## The class cDateStrategyMonthlyFixed<a name="the-class-cdatestrategymonthlyfixed"></a>
 
-//	class cDateStrategyMonthlyFixed
   [[cDateStrategyMonthlyFixed::AsString()]]
 
   [[cDateStrategyMonthlyFixed::FillForm()]]
@@ -501,6 +502,65 @@
 
   [[cDateStrategyMonthlyFixed::__construct()]]
 
+## The class cDateStrategyNoInterval<a name="the-class-cdatestrategynointerval"></a>
+
+  [[cDateStrategyNoInterval::AddDate()]]
+
+  [[cDateStrategyNoInterval::AsString()]]
+
+  [[cDateStrategyNoInterval::ContainsDate()]]
+
+  [[cDateStrategyNoInterval::FillForm()]]
+
+  [[cDateStrategyNoInterval::FromForm()]]
+
+  [[cDateStrategyNoInterval::FromString()]]
+
+  [[cDateStrategyNoInterval::GetFirstDate()]]
+
+  [[cDateStrategyNoInterval::GetFollower()]]
+
+  [[cDateStrategyNoInterval::GetNextDate()]]
+
+  [[cDateStrategyNoInterval::IsDate()]]
+
+  [[cDateStrategyNoInterval::IsValid()]]
+
+  [[cDateStrategyNoInterval::Reset()]]
+
+  [[cDateStrategyNoInterval::__construct()
+
+## The class cDateStrategySimpleDate<a name="the-class-cdatestrategysimpledate"></a>
+
+  [[cDateStrategySimpleDate::AsString()]]
+
+  [[cDateStrategySimpleDate::FillForm()]]
+
+  [[cDateStrategySimpleDate::FromForm()]]
+
+  [[cDateStrategySimpleDate::FromString()]]
+
+  [[cDateStrategySimpleDate::GetDate()]]
+
+  [[cDateStrategySimpleDate::GetFirstDate()]]
+
+  [[cDateStrategySimpleDate::GetFollower()]]
+
+  [[cDateStrategySimpleDate::GetNextTerminDate()]]
+
+  [[cDateStrategySimpleDate::GetPrevTerminDate()]]
+
+  [[cDateStrategySimpleDate::IsTerminDate()]]
+
+  [[cDateStrategySimpleDate::IsValid()]]
+
+  [[cDateStrategySimpleDate::Reset()]]
+
+  [[cDateStrategySimpleDate::SetDate()]]
+
+  [[cDateStrategySimpleDate::__construct()]]
+
+  
 
   
 ## The class cPeriod<a name="the-class-cperiod"></a>
