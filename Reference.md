@@ -213,105 +213,105 @@
 
 ## The class **cPeriod**
 
-  [[cPeriod::AddMonths()
+  [[cPeriod::AddMonths()]]
 
-  [[cPeriod::AddWeeks()
+  [[cPeriod::AddWeeks()]]
 
-  [[cPeriod::AddYears()
+  [[cPeriod::AddYears()]]
 
-  [[cPeriod::Adjust()
+  [[cPeriod::Adjust()]]
 
-  [[cPeriod::AsString()
+  [[cPeriod::AsString()]]
 
-  [[cPeriod::Contains()
+  [[cPeriod::Contains()]]
 
-  [[cPeriod::Dec()
+  [[cPeriod::Dec()]]
 
-  [[cPeriod::EndsAfter()
+  [[cPeriod::EndsAfter()]]
 
-  [[cPeriod::EndsBefore()
+  [[cPeriod::EndsBefore()]]
 
-  [[cPeriod::ForEachDate()
+  [[cPeriod::ForEachDate()]]
 
-  [[cPeriod::ForEachWeekday()
+  [[cPeriod::ForEachWeekday()]]
 
-  [[cPeriod::GetDiff()
+  [[cPeriod::GetDiff()]]
 
-  [[cPeriod::GetFirst()
+  [[cPeriod::GetFirst()]]
 
-  [[cPeriod::GetLast()
+  [[cPeriod::GetLast()]]
 
-  [[cPeriod::GetLen()
+  [[cPeriod::GetLen()]]
 
-  [[cPeriod::GetN()
+  [[cPeriod::GetN()]]
 
-  [[cPeriod::GetWeekdayCount()
+  [[cPeriod::GetWeekdayCount()]]
 
-  [[cPeriod::GoBOM()
+  [[cPeriod::GoBOM()]]
 
-  [[cPeriod::GoBOQ()
+  [[cPeriod::GoBOQ()]]
 
-  [[cPeriod::GoBOW()
+  [[cPeriod::GoBOW()]]
 
-  [[cPeriod::GoBOY()
+  [[cPeriod::GoBOY()]]
 
-  [[cPeriod::GoEOM()
+  [[cPeriod::GoEOM()]]
 
-  [[cPeriod::GoEOQ()
+  [[cPeriod::GoEOQ()]]
 
-  [[cPeriod::GoEOW()
+  [[cPeriod::GoEOW()]]
 
-  [[cPeriod::GoEOY()
+  [[cPeriod::GoEOY()]]
 
-  [[cPeriod::Inc()
+  [[cPeriod::Inc()]]
 
-  [[cPeriod::IsValid()
+  [[cPeriod::IsValid()]]
 
-  [[cPeriod::JustOneDay()
+  [[cPeriod::JustOneDay()]]
 
-  [[cPeriod::NthDay()
+  [[cPeriod::NthDay()]]
 
-  [[cPeriod::NthMonth()
+  [[cPeriod::NthMonth()]]
 
-  [[cPeriod::NthQuarter()
+  [[cPeriod::NthQuarter()]]
 
-  [[cPeriod::NthWeek()
+  [[cPeriod::NthWeek()]]
 
-  [[cPeriod::NthYear()
+  [[cPeriod::NthYear()]]
 
-  [[cPeriod::Overlaps()
+  [[cPeriod::Overlaps()]]
 
-  [[cPeriod::PassedMonths()
+  [[cPeriod::PassedMonths()]]
 
-  [[cPeriod::PassedQuarters()
+  [[cPeriod::PassedQuarters()]]
 
-  [[cPeriod::PassedWeeks()
+  [[cPeriod::PassedWeeks()]]
 
-  [[cPeriod::PassedYears()
+  [[cPeriod::PassedYears()]]
 
-  [[cPeriod::PrintOn()
+  [[cPeriod::PrintOn()]]
 
-  [[cPeriod::SameEnd()
+  [[cPeriod::SameEnd()]]
 
-  [[cPeriod::SameStart()
+  [[cPeriod::SameStart()]]
 
-  [[cPeriod::ScanFrom()
+  [[cPeriod::ScanFrom()]]
 
-  [[cPeriod::Set()
+  [[cPeriod::Set()]]
 
-  [[cPeriod::SetFirst()
+  [[cPeriod::SetFirst()]]
 
-  [[cPeriod::SetLast()
+  [[cPeriod::SetLast()]]
 
-  [[cPeriod::SetLen()
+  [[cPeriod::SetLen()]]
 
-  [[cPeriod::SetToday()
+  [[cPeriod::SetToday()]]
 
-  [[cPeriod::Skip()
+  [[cPeriod::Skip()]]
 
-  [[cPeriod::StartsAfter()
+  [[cPeriod::StartsAfter()]]
 
-  [[cPeriod::StartsBefore()
+  [[cPeriod::StartsBefore()]]
 
-  [[cPeriod::__construct()
+  [[cPeriod::__construct()]]
 
