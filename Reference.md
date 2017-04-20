@@ -10,6 +10,7 @@
   - The class **[cDateStrategyMonthlyFixed](#the-class-cdatestrategymonthlyfixed)** calculates recurring 
   - The class **[cDateStrategyNoInterval](#the-class-cdatestrategynointerval)** calculates irregular days in a year
   - The class **[cDateStrategySimpleDate](#the-class-cdatestrategysimpledate)** manages simple dates
+  - The class **[cDateStrategySimpleInterval](#the-class-cdatestrategysimpleinterval)** calculates dates, which are recurring after a fix number of days
   - The class **[cPeriod](#the-class-cperiod)** manages a period of time
 
 ## The class cDate<a name="the-class-cdate"></a>
@@ -560,7 +561,29 @@
 
   [[cDateStrategySimpleDate::__construct()]]
 
-  
+  ## The class cDateStrategySimpleInterval<a name="the-class-cdatestrategysimpleinterval"></a>
+
+  [[cDateStrategySimpleInterval::AsString()]]
+
+  [[cDateStrategySimpleInterval::FillForm()]]
+
+  [[cDateStrategySimpleInterval::FromForm()]]
+
+  [[cDateStrategySimpleInterval::FromString()]]
+
+  [[cDateStrategySimpleInterval::GetFirstDate()]]
+
+  [[cDateStrategySimpleInterval::GetFollower()]]
+
+  [[cDateStrategySimpleInterval::GetPeriodLen()]]
+
+  [[cDateStrategySimpleInterval::IsValid()]]
+
+  [[cDateStrategySimpleInterval::Reset()]]
+
+  [[cDateStrategySimpleInterval::SetPeriodLen()]]
+
+  [[cDateStrategySimpleInterval::__construct()
 
   
 ## The class cPeriod<a name="the-class-cperiod"></a>
