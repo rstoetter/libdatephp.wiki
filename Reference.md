@@ -259,7 +259,7 @@
 
   [[cDateStrategy::cDateStrategy()]]
 
-The class **cDateStrategyDaily**
+## The class **cDateStrategyDaily**
 
   [[cDateStrategyDaily::AsString()]]
 
