@@ -422,8 +422,8 @@
   [[cDateStrategyMonthly::__construct()]]
 
   
+<a name="the-class-cperiod"></a>
 
-https://github.com/rstoetter/libdatephp/wiki/Reference#the-class-cperiod
 [#the-class-cperiod]
 
   [[cPeriod::AddMonths()]]
