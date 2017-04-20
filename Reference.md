@@ -4,12 +4,12 @@
 - The library consists of several classes:
   - The class **cDate** manages a single date value
   - The class **cDateStrategy** calculates recurringg dates
-  - The class **cDateStrategyDaily** calculates daily recurring dates  
-  - The class **cDateStrategyDailyFixed** calculates fix dates
-  - The class **cDateStrategyMonthly** calculates monthly recurring dates
+  - The class **[cDateStrategyDaily](#the-class-cdatestrategydaily)** calculates daily recurring dates  
+  - The class **[cDateStrategyDailyFixed](#the-class-cdatestrategydailyfixed)** calculates fix dates
+  - The class **[cDateStrategyMonthly](#the-class-cdatestrategymonthly)** calculates monthly recurring dates
   - The class **[cPeriod](#the-class-cperiod)** manages a period of time
 
-## The class cDate
+## The class cDate<a name="the-class-cdate"></a>
 
   [[cDate::AddDays()]]
 
@@ -215,7 +215,7 @@
 
   [[cDate::lt()]]
 
-## The class **cDateStrategy**
+## The class **cDateStrategy**<a name="the-class-cdatestrategy"></a>
 
   [[cDateStrategy::AddCelebrity()]]
 
@@ -261,7 +261,7 @@
 
   [[cDateStrategy::cDateStrategy()]]
 
-## The class **cDateStrategyDaily**
+## The class **cDateStrategyDaily**<a name="the-class-cdatestrategydaily"></a>
 
   [[cDateStrategyDaily::AsString()]]
 
@@ -281,7 +281,7 @@
 
   [[cDateStrategyDaily::__construct()]]
 
-## The class **cDateStrategyDailyFixed**
+## The class **cDateStrategyDailyFixed**<a name="the-class-cdatestrategydailyfixed"></a>
 
   [[cDateStrategyDailyFixed::AsString()]]
 
@@ -311,7 +311,7 @@
 
   [[cDateStrategyDailyFixed::__construct()]]
 
-## The class **cDateStrategyMonthly**
+## The class **cDateStrategyMonthly**<a name="the-class-cdatestrategymonthly"></a>
 
   [[cDateStrategyMonthly::AsString()]]
 
