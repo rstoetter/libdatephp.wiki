@@ -424,7 +424,7 @@
   
 
 
-(#the-class-cperiod)
+(#the-class-cPeriod)
 
   [[cPeriod::AddMonths()]]
 
