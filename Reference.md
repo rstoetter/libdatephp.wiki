@@ -3,7 +3,7 @@
 - The namespace of the library libdatephp is **libdatephp**. 
 - The library consists of several classes:
   - The class **cDate** manages a single date value
-  - The class **cDateStrategy ** calculates returning dates
+  - The class **cDateStrategy** calculates returning dates
   - The class **cPeriod** manages a period of time
 
 ## The class **cDate**
