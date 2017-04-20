@@ -3,6 +3,7 @@
 - The namespace of the library libdatephp is **libdatephp**. 
 - The library consists of several classes:
   - The class **cDate** manages a single date value
+  - The class **cDateStrategy ** calculates returning dates
   - The class **cPeriod** manages a period of time
 
 ## The class **cDate**
@@ -210,6 +211,53 @@
   [[cDate::le()]]
 
   [[cDate::lt()]]
+
+## The class** cDateStrategy**
+
+  [[cDateStrategy::AddCelebrity()]]
+
+  [[cDateStrategy::AsString()]]
+
+  [[cDateStrategy::FillForm()]]
+
+  [[cDateStrategy::FromForm()]]
+
+  [[cDateStrategy::FromString()]]
+
+  [[cDateStrategy::GetFirstDate()]]
+
+  [[cDateStrategy::GetFollower()]]
+
+  [[cDateStrategy::GetNextDate()]]
+
+  [[cDateStrategy::HasEndDate()]]
+
+  [[cDateStrategy::IsCelebrity()]]
+
+  [[cDateStrategy::IsTerminDate()]]
+
+  [[cDateStrategy::IsValid()]]
+
+  [[cDateStrategy::MoveDateIfNecessary()]]
+
+  [[cDateStrategy::Reset()]]
+
+  [[cDateStrategy::SetEndDate()]]
+
+  [[cDateStrategy::SetLanguage()]]
+
+  [[cDateStrategy::SetStartDate()]]
+
+  [[cDateStrategy::StrategyCelebrity()]]
+
+  [[cDateStrategy::StrategyImpossible()]]
+
+  [[cDateStrategy::StrategySaturday()]]
+
+  [[cDateStrategy::StrategySunday()]]
+
+  [[cDateStrategy::cDateStrategy()]]
+
 
 ## The class **cPeriod**
 
