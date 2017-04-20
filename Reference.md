@@ -11,6 +11,7 @@
   - The class **[cDateStrategyNoInterval](#the-class-cdatestrategynointerval)** calculates irregular days in a year
   - The class **[cDateStrategySimpleDate](#the-class-cdatestrategysimpledate)** manages simple dates
   - The class **[cDateStrategySimpleInterval](#the-class-cdatestrategysimpleinterval)** calculates dates, which are recurring after a fix number of days
+  - The class **[cDateStrategyWeekly](#the-class-cdatestrategyweekly)** calculates weekly recurring dates
   - The class **[cPeriod](#the-class-cperiod)** manages a period of time
 
 ## The class cDate<a name="the-class-cdate"></a>
@@ -583,7 +584,60 @@
 
   [[cDateStrategySimpleInterval::SetPeriodLen()]]
 
-  [[cDateStrategySimpleInterval::__construct()
+  [[cDateStrategySimpleInterval::__construct()]]
+
+## The class cDateStrategyWeekly<a name="the-class-cdatestrategyweekly"></a>
+
+  [[cDateStrategyWeekly::AsString()]]
+
+  [[cDateStrategyWeekly::FillForm()]]
+
+  [[cDateStrategyWeekly::FromForm()]]
+
+  [[cDateStrategyWeekly::FromString()]]
+
+  [[cDateStrategyWeekly::GetFirstDate()]]
+
+  [[cDateStrategyWeekly::GetFollower()]]
+
+  [[cDateStrategyWeekly::GetFriday()]]
+
+  [[cDateStrategyWeekly::GetMonday()]]
+
+  [[cDateStrategyWeekly::GetSaturday()]]
+
+  [[cDateStrategyWeekly::GetSunday()]]
+
+  [[cDateStrategyWeekly::GetThursday()]]
+
+  [[cDateStrategyWeekly::GetTuesday()]]
+
+  [[cDateStrategyWeekly::GetWednesday()]]
+
+  [[cDateStrategyWeekly::GetWeeks()]]
+
+  [[cDateStrategyWeekly::IsValid()]]
+
+  [[cDateStrategyWeekly::Reset()]]
+
+  [[cDateStrategyWeekly::SetFriday()]]
+
+  [[cDateStrategyWeekly::SetMonday()]]
+
+  [[cDateStrategyWeekly::SetSaturday()]]
+
+  [[cDateStrategyWeekly::SetSunday()]]
+
+  [[cDateStrategyWeekly::SetThursday()]]
+
+  [[cDateStrategyWeekly::SetTuesday()]]
+
+  [[cDateStrategyWeekly::SetWednesday()]]
+
+  [[cDateStrategyWeekly::SetWeeks()]]
+
+  [[cDateStrategyWeekly::__construct()]]
+
 
   
 ## The class cPeriod<a name="the-class-cperiod"></a>
