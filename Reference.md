@@ -213,7 +213,7 @@
 
   [[cDate::lt()]]
 
-## The class** cDateStrategy**
+## The class **cDateStrategy**
 
   [[cDateStrategy::AddCelebrity()]]
 
