@@ -2,8 +2,8 @@
 
 - The namespace of the library libdatephp is **libdatephp**. 
 - The library consists of several classes:
-  - The class **cDate** manages a single date value
-  - The class **cDateStrategy** calculates recurringg dates
+  - The class **[cDate](#the-class-cdate)** manages a single date value
+  - The class **[cDateStrategy](#the-class-cdatestrategy)** calculates recurringg dates
   - The class **[cDateStrategyDaily](#the-class-cdatestrategydaily)** calculates daily recurring dates  
   - The class **[cDateStrategyDailyFixed](#the-class-cdatestrategydailyfixed)** calculates fix dates
   - The class **[cDateStrategyMonthly](#the-class-cdatestrategymonthly)** calculates monthly recurring dates
