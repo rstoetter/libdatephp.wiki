@@ -7,7 +7,7 @@
   - The class **cDateStrategyDaily** calculates daily recurring dates  
   - The class **cDateStrategyDailyFixed** calculates fix dates
   - The class **cDateStrategyMonthly** calculates monthly recurring dates
-  - The class **[cPeriod](#the-class-cPeriod)** manages a period of time
+  - The class **[cPeriod](#the-class-cperiod)** manages a period of time
 
 ## The class cDate
 
@@ -424,7 +424,7 @@
   
 
 
-(#the-class-cPeriod)
+(#the-class-cperiod)
 
   [[cPeriod::AddMonths()]]
 
