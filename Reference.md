@@ -7,7 +7,7 @@
   - The class **cDateStrategyDaily** calculates daily recurring dates  
   - The class **cDateStrategyDailyFixed** calculates fix dates
   - The class **cDateStrategyMonthly** calculates monthly recurring dates
-  - The class **[cPeriod](##The class cDate)** manages a period of time
+  - The class **[cPeriod](##The-class-cDate)** manages a period of time
 
 ## The class cDate
 
