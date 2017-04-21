@@ -12,3 +12,6 @@ $fh = fopen( 'tst.txt', 'w+' );
 
 $dt->PrintOn( $fh );
 
+Parameters
+
+$fptr resource the file handle to write to
