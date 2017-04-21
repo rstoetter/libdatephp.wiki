@@ -87,7 +87,7 @@ _____
   [[cDate::eq()]]  [[cDate::ge()]]  [[cDate::gt()]]  [[cDate::le()]]  [[cDate::lt()]]
 
 
-...
+_____
 
 ### Functional Groups of the class cPeriod<a name="functional-cperiod"></a>
 
@@ -158,7 +158,7 @@ _____
 
   [[cPeriod::PrintOn()]]  [[cPeriod::ScanFrom()]]
 
-...
+_____
 
 ## The class cDate<a name="the-class-cdate"></a>
 
@@ -376,7 +376,7 @@ _____
 
   [[cDate::lt()]]
 
-...
+_____
 
 ## The class **cDateStrategy**<a name="the-class-cdatestrategy"></a>
 
@@ -424,7 +424,7 @@ _____
 
   [[cDateStrategy::cDateStrategy()]]
 
-...
+_____
 
 ## The class **cDateStrategyDaily**<a name="the-class-cdatestrategydaily"></a>
 
@@ -446,7 +446,7 @@ _____
 
   [[cDateStrategyDaily::__construct()]]
 
-...
+_____
 
 ## The class **cDateStrategyDailyFixed**<a name="the-class-cdatestrategydailyfixed"></a>
 
@@ -478,7 +478,7 @@ _____
 
   [[cDateStrategyDailyFixed::__construct()]]
 
-...
+_____
 
 ## The class **cDateStrategyMonthly**<a name="the-class-cdatestrategymonthly"></a>
 
@@ -590,7 +590,7 @@ _____
 
   [[cDateStrategyMonthly::__construct()]]
 
-...
+_____
 
 ## The class cDateStrategyMonthlyFixed<a name="the-class-cdatestrategymonthlyfixed"></a>
 
@@ -670,7 +670,7 @@ _____
 
   [[cDateStrategyMonthlyFixed::__construct()]]
 
-...
+_____
 
 ## The class cDateStrategyNoInterval<a name="the-class-cdatestrategynointerval"></a>
 
@@ -700,7 +700,7 @@ _____
 
   [[cDateStrategyNoInterval::__construct()
 
-...
+_____
 
 ## The class cDateStrategySimpleDate<a name="the-class-cdatestrategysimpledate"></a>
 
@@ -732,7 +732,7 @@ _____
 
   [[cDateStrategySimpleDate::__construct()]]
 
-...
+_____
 
   ## The class cDateStrategySimpleInterval<a name="the-class-cdatestrategysimpleinterval"></a>
 
@@ -758,7 +758,7 @@ _____
 
   [[cDateStrategySimpleInterval::__construct()]]
 
-...
+_____
 
 ## The class cDateStrategyWeekly<a name="the-class-cdatestrategyweekly"></a>
 
@@ -812,7 +812,7 @@ _____
 
   [[cDateStrategyWeekly::__construct()]]
 
-...
+_____
 
 ## The class cDateTime<a name="the-class-cdatetime"></a>
 
@@ -856,7 +856,7 @@ _____
 
   [[cDateTime::__construct()]]
 
-...
+_____
 
 ## The class cPeriod<a name="the-class-cperiod"></a>
 
