@@ -14,4 +14,4 @@ $dt->ScanFrom( $fh );
 
 ## Parameters
 
-$fptr
+$fptr resource the file handle to read from
