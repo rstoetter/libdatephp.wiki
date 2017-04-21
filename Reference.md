@@ -20,6 +20,8 @@
   - The class **[cDateTime](#the-class-cdatetime)** manages a single datetime value (a timestamp)
   - The class **[cPeriod](#the-class-cperiod)** manages a period of time
 
+...
+
 ## The functional groups of the classes
 
 ### Functional Groups of the class cDate<a name="functional-cperiod"></a>
@@ -84,6 +86,8 @@
 
   [[cDate::eq()]]  [[cDate::ge()]]  [[cDate::gt()]]  [[cDate::le()]]  [[cDate::lt()]]
 
+
+...
 
 ### Functional Groups of the class cPeriod<a name="functional-cperiod"></a>
 
@@ -154,8 +158,7 @@
 
   [[cPeriod::PrintOn()]]  [[cPeriod::ScanFrom()]]
 
-
-
+...
 
 ## The class cDate<a name="the-class-cdate"></a>
 
@@ -373,6 +376,8 @@
 
   [[cDate::lt()]]
 
+...
+
 ## The class **cDateStrategy**<a name="the-class-cdatestrategy"></a>
 
   [[cDateStrategy::AddCelebrity()]]
@@ -419,6 +424,8 @@
 
   [[cDateStrategy::cDateStrategy()]]
 
+...
+
 ## The class **cDateStrategyDaily**<a name="the-class-cdatestrategydaily"></a>
 
   [[cDateStrategyDaily::AsString()]]
@@ -438,6 +445,8 @@
   [[cDateStrategyDaily::Reset()]]
 
   [[cDateStrategyDaily::__construct()]]
+
+...
 
 ## The class **cDateStrategyDailyFixed**<a name="the-class-cdatestrategydailyfixed"></a>
 
@@ -468,6 +477,8 @@
   [[cDateStrategyDailyFixed::SetPeriodType()]]
 
   [[cDateStrategyDailyFixed::__construct()]]
+
+...
 
 ## The class **cDateStrategyMonthly**<a name="the-class-cdatestrategymonthly"></a>
 
@@ -579,6 +590,8 @@
 
   [[cDateStrategyMonthly::__construct()]]
 
+...
+
 ## The class cDateStrategyMonthlyFixed<a name="the-class-cdatestrategymonthlyfixed"></a>
 
   [[cDateStrategyMonthlyFixed::AsString()]]
@@ -657,6 +670,8 @@
 
   [[cDateStrategyMonthlyFixed::__construct()]]
 
+...
+
 ## The class cDateStrategyNoInterval<a name="the-class-cdatestrategynointerval"></a>
 
   [[cDateStrategyNoInterval::AddDate()]]
@@ -684,6 +699,8 @@
   [[cDateStrategyNoInterval::Reset()]]
 
   [[cDateStrategyNoInterval::__construct()
+
+...
 
 ## The class cDateStrategySimpleDate<a name="the-class-cdatestrategysimpledate"></a>
 
@@ -715,6 +732,8 @@
 
   [[cDateStrategySimpleDate::__construct()]]
 
+...
+
   ## The class cDateStrategySimpleInterval<a name="the-class-cdatestrategysimpleinterval"></a>
 
   [[cDateStrategySimpleInterval::AsString()]]
@@ -738,6 +757,8 @@
   [[cDateStrategySimpleInterval::SetPeriodLen()]]
 
   [[cDateStrategySimpleInterval::__construct()]]
+
+...
 
 ## The class cDateStrategyWeekly<a name="the-class-cdatestrategyweekly"></a>
 
@@ -791,6 +812,8 @@
 
   [[cDateStrategyWeekly::__construct()]]
 
+...
+
 ## The class cDateTime<a name="the-class-cdatetime"></a>
 
   [[cDateTime::AsDMY()]]
@@ -832,6 +855,8 @@
   [[cDateTime::Year()]]
 
   [[cDateTime::__construct()]]
+
+...
 
 ## The class cPeriod<a name="the-class-cperiod"></a>
 
