@@ -73,6 +73,8 @@
 
   [[cDate::C_Weekday_Short_EN()]]
 
+  [[cDate::DOM()]]
+
   [[cDate::DOQ()]]
 
   [[cDate::DOW()]]
