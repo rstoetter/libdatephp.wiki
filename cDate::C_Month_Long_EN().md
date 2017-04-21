@@ -1,0 +1,16 @@
+C_Month_Long_EN() : string
+
+C_Month_Long_EN() returns the English long string representation of the name of the month
+
+## Example:
+
+use libdatephp;
+
+$dt = new cDate( 11, 23, 2016 );
+
+echo $dt->C_Month_Long_EN( );
+
+## Returns
+
+string —
+the English long representation of the month of the date
