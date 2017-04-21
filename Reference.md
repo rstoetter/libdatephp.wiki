@@ -20,7 +20,7 @@
   - The class **[cDateTime](#the-class-cdatetime)** manages a single datetime value (a timestamp)
   - The class **[cPeriod](#the-class-cperiod)** manages a period of time
 
-...
+_____
 
 ## The functional groups of the classes
 
