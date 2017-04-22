@@ -380,50 +380,38 @@ _____
 
 ## The class **cDateStrategy**<a name="the-class-cdatestrategy"></a>
 
-  [[cDateStrategy::AddCelebrity()]]
-
-  [[cDateStrategy::AsString()]]
-
-  [[cDateStrategy::FillForm()]]
-
-  [[cDateStrategy::FromForm()]]
-
-  [[cDateStrategy::FromString()]]
-
-  [[cDateStrategy::GetFirstDate()]]
-
-  [[cDateStrategy::GetFollower()]]
-
-  [[cDateStrategy::GetNextDate()]]
-
-  [[cDateStrategy::HasEndDate()]]
-
-  [[cDateStrategy::IsCelebrity()]]
-
-  [[cDateStrategy::IsTerminDate()]]
-
-  [[cDateStrategy::IsValid()]]
-
-  [[cDateStrategy::MoveDateIfNecessary()]]
-
-  [[cDateStrategy::Reset()]]
-
-  [[cDateStrategy::SetEndDate()]]
-
-  [[cDateStrategy::SetLanguage()]]
-
-  [[cDateStrategy::SetStartDate()]]
-
-  [[cDateStrategy::StrategyCelebrity()]]
-
-  [[cDateStrategy::StrategyImpossible()]]
-
-  [[cDateStrategy::StrategySaturday()]]
-
-  [[cDateStrategy::StrategySunday()]]
-
-  [[cDateStrategy::cDateStrategy()]]
-
+  [cDateStrategy::__construct()]
+  [cDateStrategy::AddCelebrity()]
+  [cDateStrategy::AddHoliday()]
+  [cDateStrategy::AsString()]
+  [cDateStrategy::FillForm()]
+  [cDateStrategy::FromForm()]
+  [cDateStrategy::FromString()]
+  [cDateStrategy::GetEndDate()]
+  [cDateStrategy::GetFirstDate()]
+  [cDateStrategy::GetFollower()]
+  [cDateStrategy::GetNextEventDate()]
+  [cDateStrategy::GetStartDate()]
+  [cDateStrategy::GetStrategyCelebrity()]
+  [cDateStrategy::GetStrategyImpossible()]
+  [cDateStrategy::GetStrategySaturday()]
+  [cDateStrategy::GetStrategySunday()]
+  [cDateStrategy::HasEndDate()]
+  [cDateStrategy::IsCelebrity()]
+  [cDateStrategy::IsEventDate()]
+  [cDateStrategy::IsHoliday()]
+  [cDateStrategy::IsValid()]
+  [cDateStrategy::MoveDateIfNecessary()]
+  [cDateStrategy::Reset()]
+  [cDateStrategy::ResetCelebrities()]
+  [cDateStrategy::ResetHolidays()]
+  [cDateStrategy::SetEndDate()]
+  [cDateStrategy::SetLanguage()]
+  [cDateStrategy::SetStartDate()]
+  [cDateStrategy::SetStrategyCelebrity()]
+  [cDateStrategy::SetStrategyImpossible()]
+  [cDateStrategy::SetStrategySaturday()]
+  [cDateStrategy::SetStrategySunday()]
 _____
 
 ## The class **cDateStrategyDaily**<a name="the-class-cdatestrategydaily"></a>
