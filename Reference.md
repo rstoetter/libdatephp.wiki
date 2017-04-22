@@ -379,7 +379,7 @@ _____
 _____
 
 ## The class **cDateStrategy**<a name="the-class-cdatestrategy"></a>
-
+  [[cDateStrategy]]
   [[cDateStrategy::__construct()]]
   [[cDateStrategy::AddCelebrity()]]
   [[cDateStrategy::AddHoliday()]]
