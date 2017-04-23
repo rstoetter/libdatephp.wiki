@@ -421,6 +421,8 @@ _____
 
   [[cDateStrategy::IsHoliday()]]
 
+  [[cDateStrategy::IsHolidayOrCelebrity()]]
+
   [[cDateStrategy::IsValid()]]
 
   [[cDateStrategy::MoveDateIfNecessary()]]
