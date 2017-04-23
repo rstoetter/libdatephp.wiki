@@ -403,6 +403,8 @@ _____
 
   [[cDateStrategy::GetNextEventDate()]]
 
+  [[cDateStrategy::GetPredecessor()]]
+
   [[cDateStrategy::GetStartDate()]]
 
   [[cDateStrategy::GetStrategyCelebrity()]]
