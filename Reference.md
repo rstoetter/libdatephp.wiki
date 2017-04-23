@@ -407,6 +407,8 @@ _____
 
   [[cDateStrategy::GetStrategyCelebrity()]]
 
+  [[cDateStrategy::GetStrategyHoliday()]]
+
   [[cDateStrategy::GetStrategyImpossible()]]
 
   [[cDateStrategy::GetStrategySaturday()]]
@@ -440,6 +442,8 @@ _____
   [[cDateStrategy::SetStartDate()]]
 
   [[cDateStrategy::SetStrategyCelebrity()]]
+
+  [[cDateStrategy::SetStrategyHoliday()]]
 
   [[cDateStrategy::SetStrategyImpossible()]]
 
