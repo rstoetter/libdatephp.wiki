@@ -1,4 +1,4 @@
-__construct(  $start_date = null,   $end_date = null,   $language = 'en_en',   $directionOnSaturday = self::STRATEGY_DIRECTION_LEAVE,   $directionOnSunday = self::STRATEGY_DIRECTION_LEAVE,   $directionOnCelebrity = self::STRATEGY_DIRECTION_LEAVE,   $directionOnImpossible = self::STRATEGY_DIRECTION_FORWARD) : \libdatephp\cDateStrategy
+__construct(  $start_date = null,   $end_date = null,   $language = 'en_en',   $directionOnSaturday = self::STRATEGY_DIRECTION_LEAVE,   $directionOnSunday = self::STRATEGY_DIRECTION_LEAVE,   $directionOnCelebrity = self::STRATEGY_DIRECTION_LEAVE, $m_directionOnHoliday = self::STRATEGY_DIRECTION_LEAVE,,  $directionOnImpossible = self::STRATEGY_DIRECTION_FORWARD) : \libdatephp\cDateStrategy
 
 The constructor of [[cDateStrategy]]
 
@@ -23,6 +23,10 @@ int controls how to proceed, when the algorithm encounters a sunday. It defaults
 
 $directionOnCelebrity	
 int controls how to proceed, when the algorithm encounters a celebrity. It defaults to self::STRATEGY_DIRECTION_LEAVE.
+
+$directionOnHoliday
+int controls how to proceed, when the algorithm encounters a holiday. It defaults to self::STRATEGY_DIRECTION_LEAVE.
+
 
 $directionOnImpossible	
 int controls how to proceed, when the algorithm encounters an impossible situation. It defaults to self::STRATEGY_DIRECTION_FORWARD.
