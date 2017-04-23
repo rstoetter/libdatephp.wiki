@@ -455,6 +455,8 @@ _____
 
 ## The class **cDateStrategyDaily**<a name="the-class-cdatestrategydaily"></a>
 
+  [[Example-cDateStrategyDaily]]
+
   [[cDateStrategyDaily::AsString()]]
 
   [[cDateStrategyDaily::FillForm()]]
