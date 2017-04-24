@@ -36,35 +36,17 @@ constants of class cDateStrategy
 
 
 
-- [[cDateStrategy::DIRECTION_BACKWARD]]
+- [[cDateStrategy::DIRECTION_BACKWARD]] 
 
-   const DIRECTION_BACKWARD = 1
+- [[cDateStrategy::DIRECTION_FORWARD]] 
 
+- [[cDateStrategy::STRATEGY_DIRECTION_ABOLISH]] 
 
-- [[cDateStrategy::DIRECTION_FORWARD]]
+- [[cDateStrategy::STRATEGY_DIRECTION_BACKWARD]] 
 
-   const DIRECTION_FORWARD = 0
+- [[cDateStrategy::STRATEGY_DIRECTION_FORWARD]] 
 
-
-- [[cDateStrategy::STRATEGY_DIRECTION_ABOLISH]]
-
-   const STRATEGY_DIRECTION_ABOLISH = 3
-
-
-- [[cDateStrategy::STRATEGY_DIRECTION_BACKWARD]]
-
-   const STRATEGY_DIRECTION_BACKWARD = 2
-
-
-- [[cDateStrategy::STRATEGY_DIRECTION_FORWARD]]
-
-   const STRATEGY_DIRECTION_FORWARD = 1
-
-
-- [[cDateStrategy::STRATEGY_DIRECTION_LEAVE]]
-
-   const STRATEGY_DIRECTION_LEAVE = 0
-
+- [[cDateStrategy::STRATEGY_DIRECTION_LEAVE]] 
 
 
 properties of class cDateStrategy
@@ -72,54 +54,34 @@ properties of class cDateStrategy
 
 
 
-- [[cDateStrategy::$m_a_celebrities]]
-
-  static   public  $m_a_celebrities = array()
+-   static  [[cDateStrategy::$m_a_celebrities]]
 
 
-- [[cDateStrategy::$m_a_holidays]]
-
-   public  $m_a_holidays = array()
+-   [[cDateStrategy::$m_a_holidays]]
 
 
-- [[cDateStrategy::$m_directionOnCelebrity]]
-
-   protected  $m_directionOnCelebrity = self::STRATEGY_DIRECTION_LEAVE
+-   [[cDateStrategy::$m_directionOnCelebrity]]
 
 
-- [[cDateStrategy::$m_directionOnHoliday]]
-
-   protected  $m_directionOnHoliday = self::STRATEGY_DIRECTION_LEAVE
+-   [[cDateStrategy::$m_directionOnHoliday]]
 
 
-- [[cDateStrategy::$m_directionOnImpossible]]
-
-   protected  $m_directionOnImpossible = self::STRATEGY_DIRECTION_FORWARD
+-   [[cDateStrategy::$m_directionOnImpossible]]
 
 
-- [[cDateStrategy::$m_directionOnSaturday]]
-
-   protected  $m_directionOnSaturday = self::STRATEGY_DIRECTION_LEAVE
+-   [[cDateStrategy::$m_directionOnSaturday]]
 
 
-- [[cDateStrategy::$m_directionOnSunday]]
-
-   protected  $m_directionOnSunday = self::STRATEGY_DIRECTION_LEAVE
+-   [[cDateStrategy::$m_directionOnSunday]]
 
 
-- [[cDateStrategy::$m_end_date]]
-
-   protected  $m_end_date = null
+-   [[cDateStrategy::$m_end_date]]
 
 
-- [[cDateStrategy::$m_language]]
-
-  static   protected  $m_language = "en_en"
+-   static  [[cDateStrategy::$m_language]]
 
 
-- [[cDateStrategy::$m_start_date]]
-
-   protected  $m_start_date
+-   [[cDateStrategy::$m_start_date]]
 
 
 
