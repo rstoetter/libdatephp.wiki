@@ -24,7 +24,7 @@ _____
 
 ## The API documentation
 
-- If you want to use the classes in your projects, then use the user reference: [[ApiIndex]}
+- If you want to use the classes in your projects, then use the user reference: [[ApiIndex]]
 - If you want to help to maintain the classes in your projects, then use the developer reference: [[DevApiIndex]]
 
 _____
