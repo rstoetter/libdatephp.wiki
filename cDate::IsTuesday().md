@@ -1,16 +1,21 @@
-IsTuesday() : boolean
+Method IsTuesday( )
+===============
+ public   boolean libdatephp\cDate::IsTuesday()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 IsTuesday() returns true, if the date is a tuesday
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-if ( $dt->IsTuesday( ) ) do_someting( ) ;
+if ( $dt-&gt;IsTuesday( ) ) do_someting( ) ;
 
-## Returns
 
-boolean —
-true, if the date is a tuesday
+
+
+

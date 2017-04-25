@@ -1,16 +1,21 @@
-TimeStamp() : integer
+Method TimeStamp( )
+===============
+ public   integer libdatephp\cDate::TimeStamp()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 TimeStamp() returns the timestamp of the date - same as AsTimeStamp( )
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-echo $dt->TimeStamp( );
+echo $dt-&gt;TimeStamp(  );
 
-## Returns
 
-integer —
-the timestamp
+
+
+

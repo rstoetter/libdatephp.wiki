@@ -1,16 +1,21 @@
-SetLen(  $len) 
+Method SetLen( )
+===============
+ public   mixed libdatephp\cPeriod::SetLen()
+
+* Namespace : libdatephp
+* Class name: cPeriod
 
 SetLen() sets the ending date of the period of time
 
-## Example:
+Example:
 
 use libdatephp;
 
 $p = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
 
-$p->SetLen( 14 );
+$p-&gt;SetLen( 14 );
 
-## Parameters
 
-$len	
-the new length of the period of time
+
+
+

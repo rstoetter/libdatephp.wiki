@@ -1,0 +1,23 @@
+Method FromString( )
+===============
+ public  abstract   mixed libdatephp\cDateStrategy::FromString()
+
+* Namespace : libdatephp
+* Class name: cDateStrategyMonthly
+* This is an **abstract** method
+
+The ABSTRACT method FromString( ) reads its specifications from the string $str
+Subclasses have to code this method before the class can be used
+
+
+
+
+
+See also
+----------
+
+
+- [[cDateStrategy::IsValid()]]
+- [[cDateStrategy::GetFollower()]]
+- [[cDateStrategy::GetFirstDate()]]
+- [[cDateStrategy::FromString()]]

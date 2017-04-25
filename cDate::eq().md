@@ -1,21 +1,21 @@
-eq(mixed  $cmp) : boolean
+Method eq( )
+===============
+ public   boolean libdatephp\cDate::eq()
 
-eq() aka "equals" returns true, if the date is the same as the date in the parameter
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+eq() aka &quot;equals&quot; returns true, if the date is the same as the date in the parameter
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-if ( $dt->eq( cDate( ) ) ) do_someting( );
+if ( $dt-&gt;eq( cDate( ) ) ) do_someting( );
 
-## Parameters
 
-mixed	$cmp	
-timestamp or cDate
 
-## Returns
 
-boolean —
-returns true, if both dates are equal
+

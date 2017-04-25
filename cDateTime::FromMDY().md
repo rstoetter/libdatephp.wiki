@@ -1,14 +1,19 @@
-FromMDY(string  $str) 
+Method FromMDY( )
+===============
+ public   mixed libdatephp\cDateTime::FromMDY()
+
+* Namespace : libdatephp
+* Class name: cDateTime
 
 FromMDY( ) sets the timestamp to the value represented by a string in Month/Day/Year notation.
 
-## Example:
+Example:
 
 use libdatephp;
 
-$dtm2 = new cDateTime( '12/22/2016 05:00:00' );
+$dtm2 = new cDateTime( &#039;12/22/2016 05:00:00&#039; );
 
-## Parameters
 
-string	$str	
-as a string representation of a timestamp
+
+
+

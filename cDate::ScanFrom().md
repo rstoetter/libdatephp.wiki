@@ -1,17 +1,23 @@
-ScanFrom(  $fptr) 
+Method ScanFrom( )
+===============
+ public   mixed libdatephp\cDate::ScanFrom()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 ScanFrom( ) reads the managed date from a file handle - serializing
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-$fh = fopen( 'tst.txt', 'r' );
+$fh = fopen( &#039;tst.txt&#039;, &#039;r&#039; );
 
-$dt->ScanFrom( $fh );
+$dt-&gt;ScanFrom( $fh );
 
-## Parameters
 
-$fptr resource the file handle to read from
+
+
+

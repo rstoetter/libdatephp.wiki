@@ -1,17 +1,23 @@
-PrintOn(  $fptr) 
+Method PrintOn( )
+===============
+ public   mixed libdatephp\cDate::PrintOn()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 PrintOn( ) prints the managed date to a file handle - serializing
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-$fh = fopen( 'tst.txt', 'w+' );
+$fh = fopen( &#039;tst.txt&#039;, &#039;w+&#039; );
 
-$dt->PrintOn( $fh );
+$dt-&gt;PrintOn( $fh );
 
-Parameters
 
-$fptr resource the file handle to write to
+
+
+

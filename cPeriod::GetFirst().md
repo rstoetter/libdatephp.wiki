@@ -1,16 +1,21 @@
-GetFirst() : \libdatephp\cDate
+Method GetFirst( )
+===============
+ public   \libdatephp\cDate libdatephp\cPeriod::GetFirst()
+
+* Namespace : libdatephp
+* Class name: cPeriod
 
 GetFirst() returns the starting date of the period of time
 
-## Example:
+Example:
 
 use libdatephp;
 
 $p = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
 
-echo $p->GetFirst( )->AsSQL( );
+echo $p-&gt;GetFirst( )-&gt;AsSQL( );
 
-## Returns
 
-\libdatephp\cDate —
-a cDate value
+
+
+

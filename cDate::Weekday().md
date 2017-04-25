@@ -1,16 +1,21 @@
-Weekday() : intege
-r
+Method Weekday( )
+===============
+ public   integer libdatephp\cDate::Weekday()
+
+* Namespace : libdatephp
+* Class name: cDate
+
 Weekday() returns the weekday of the date Is the same eas DOW( )
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-echo $dt->Weekday( );
+echo $dt-&gt;Weekday( );
 
-## Returns
 
-integer —
-the weekday
+
+
+

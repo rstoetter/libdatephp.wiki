@@ -1,13 +1,19 @@
-FromTimestamp(integer  $tm) 
+Method FromTimestamp( )
+===============
+ public   mixed libdatephp\cDateTime::FromTimestamp()
 
-FromTimestamp() sets the timestamp to the value represented by the timestamp
+* Namespace : libdatephp
+* Class name: cDateTime
 
-## Example:
+FromTimestamp()  sets the timestamp to the value represented by the timestamp
+
+Example:
 
 use libdatephp;
 
 $dtm = new cDateTime( 20178 );
 
-## Parameters
 
-integer	$tm	a cDate value
+
+
+

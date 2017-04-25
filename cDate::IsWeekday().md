@@ -1,16 +1,21 @@
-IsWeekday() : boolean
+Method IsWeekday( )
+===============
+ public   boolean libdatephp\cDate::IsWeekday()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 IsWeekday() returns true, if the date is a weekday
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-if ( $dt->IsWeekday( ) ) do_someting( );
+if ( $dt-&gt;IsWeekday( ) ) do_someting( );
 
-## Returns
 
-boolean —
-true, if the date is a weekday
+
+
+

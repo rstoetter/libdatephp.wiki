@@ -1,16 +1,21 @@
-IsDST() : boolean
+Method IsDST( )
+===============
+ public   boolean libdatephp\cDate::IsDST()
 
-IsDST() returns true, if the date is in DST Same as IsSommerzeit( ).
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+IsDST() returns true, if the date is in DST  Same as IsSommerzeit( ).
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-if ( $dt->IsDST( ) ) do_someting( );
+if ( $dt-&gt;IsDST( ) ) do_someting( );
 
-## Returns
 
-boolean —
-true if the date is in DST
+
+
+

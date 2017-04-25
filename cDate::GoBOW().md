@@ -1,11 +1,21 @@
-GoBOW() 
+Method GoBOW( )
+===============
+ public   mixed libdatephp\cDate::GoBOW()
 
-GoBOW() aka "Go to bottom of week" sets the date to the start ( sunday ) of the week of the managed date
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+GoBOW() aka &quot;Go to bottom of week&quot; sets the date to the start ( sunday ) of the week of the managed date
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-$dt->GoBOW( );
+$dt-&gt;GoBOW( );
+
+
+
+
+

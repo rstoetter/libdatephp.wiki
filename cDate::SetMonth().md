@@ -1,16 +1,21 @@
-SetMonth(integer  $m) 
+Method SetMonth( )
+===============
+ public   mixed libdatephp\cDate::SetMonth()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 SetMonth() sets the month part of the date
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-$dt->SetMonth( 11 );
+$dt-&gt;SetMonth( 11 );
 
-## Parameters
 
-integer	$m	
-the month part
+
+
+

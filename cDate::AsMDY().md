@@ -1,16 +1,21 @@
-AsMDY() : string
+Method AsMDY( )
+===============
+ public   string libdatephp\cDate::AsMDY()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 AsMDY() returns the MDY (month, day, year) representation of the date without leading zeroes
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-echo $dt->AsMDY( );
+echo $dt-&gt;AsMDY( );
 
-## Returns
 
-string —
-the MDY string
+
+
+

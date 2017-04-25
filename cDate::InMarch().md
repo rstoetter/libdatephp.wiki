@@ -1,16 +1,21 @@
-InMarch() : boolean
+Method InMarch( )
+===============
+ public   boolean libdatephp\cDate::InMarch()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 InMarch() returns true, if the date lies in a March
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-if ( $dt->InJanuary( ) ) do_someting( ) ;
+if ( $dt-&gt;InJanuary( ) ) do_someting( ) ;
 
-## Returns
 
-boolean —
-true, if the date is a day in March
+
+
+

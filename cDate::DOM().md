@@ -1,16 +1,21 @@
-DOM() : integer
+Method DOM( )
+===============
+ public   integer libdatephp\cDate::DOM()
 
-DOM() aka "Day Of Month" returns the day number of the date in the month
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+DOM() aka &quot;Day Of Month&quot; returns the day number of the date in the month
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-echo $dt->DOM( );
+echo $dt-&gt;DOM( );
 
-## Returns
 
-integer —
-the number of he day in the month
+
+
+

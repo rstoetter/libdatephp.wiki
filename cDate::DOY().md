@@ -1,16 +1,21 @@
-DOY() : integer
+Method DOY( )
+===============
+ public   integer libdatephp\cDate::DOY()
 
-DOY() aka "Day Of Year" returns the day number of the date in the year
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+DOY() aka &quot;Day Of Year&quot; returns the day number of the date in the year
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-echo $dt->DOY( );
+echo $dt-&gt;DOY( );
 
-## Returns
 
-integer —
-the number of he day in the year
+
+
+

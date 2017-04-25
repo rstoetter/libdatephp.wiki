@@ -1,17 +1,21 @@
-FromTimestamp(  $ts) 
+Method FromTimestamp( )
+===============
+ public   mixed libdatephp\cDate::FromTimestamp()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 FromTimestamp() sets the internal day according to a timestamp
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-$dt->FromDate( 20187 );
+$dt-&gt;FromDate( 20187 );
 
-## Parameters
 
-$ts	
-int the timestamp to copy from
+
+
 

@@ -1,16 +1,21 @@
-Month() : integer
+Method Month( )
+===============
+ public   integer libdatephp\cDateTime::Month()
+
+* Namespace : libdatephp
+* Class name: cDateTime
 
 Month( ) returns the month part of the timestam
 
-## Example:
+Example:
 
 use libdatephp;
 
-$dtm = new cDateTime( '2016-12-22 05:00:00' );
+$dtm = new cDateTime( &#039;2016-12-22 05:00:00&#039; );
 
-echo $dtm->Month( );
+echo $dtm-&gt;Month( );
 
-## Returns
 
-integer —
-the month part of the timestamp
+
+
+

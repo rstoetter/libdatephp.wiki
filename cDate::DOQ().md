@@ -1,16 +1,21 @@
-DOQ() : integer
+Method DOQ( )
+===============
+ public   integer libdatephp\cDate::DOQ()
 
-DOQ() aka "Day Of Quarter" returns the day number of the date in the quarter
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+DOQ() aka &quot;Day Of Quarter&quot; returns the day number of the date in the quarter
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-echo $dt->DOQ( );
+echo $dt-&gt;DOQ( );
 
-## Returns
 
-integer —
-the number of he day in the quarter
+
+
+

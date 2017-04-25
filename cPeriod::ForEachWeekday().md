@@ -1,16 +1,28 @@
-ForEachWeekday(  $func) 
+Method ForEachWeekday( )
+===============
+ public   mixed libdatephp\cPeriod::ForEachWeekday()
+
+* Namespace : libdatephp
+* Class name: cPeriod
 
 ForEachDate() execute the function $func on each weekday in the managed period of time
 
-## Example:
+Example:
 
 use libdatephp;
 
-function myfunc( $dt ) { echo "\n" . $dt->AsSQL( ); }
+function myfunc( $dt ) {
+  echo &quot;\n&quot; . $dt-&gt;AsSQL( );
+}
 
-$p1 = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) ); $func = "myfunc"; $p1->ForEachDate( $func );
+$p1 = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
+$func = &quot;myfunc&quot;;
+$p1-&gt;ForEachDate( $func );
 
-## Parameters
 
-$func	
-string the function pointer
+
+See also
+----------
+
+
+- [[cPeriod::ForEachDate()]]

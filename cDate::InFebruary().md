@@ -1,16 +1,21 @@
-InFebruary() : boolean
+Method InFebruary( )
+===============
+ public   boolean libdatephp\cDate::InFebruary()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 InFebruary() returns true, if the date lies in a February
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-if ( $dt->InFebruary( ) ) do_someting( ) ;
+if ( $dt-&gt;InFebruary( ) ) do_someting( ) ;
 
-## Returns
 
-boolean —
-true, if the date is a day in February
+
+
+

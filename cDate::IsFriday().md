@@ -1,16 +1,21 @@
-IsFriday() : boolean
+Method IsFriday( )
+===============
+ public   boolean libdatephp\cDate::IsFriday()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 IsFriday() returns true, if the date is a friday
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-if ( $dt->IsFriday( ) ) do_someting( ) ;
+if ( $dt-&gt;IsFriday( ) ) do_someting( ) ;
 
-## Returns
 
-boolean —
-true, if the date is a friday
+
+
+

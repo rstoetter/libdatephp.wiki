@@ -1,16 +1,21 @@
-AsUTC() : string
+Method AsUTC( )
+===============
+ public   string libdatephp\cDate::AsUTC()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 AsUTC() returns the UTC representation of the date - with an offset of the timezone in seconds
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-echo $dt->AsUTC( );
+echo $dt-&gt;AsUTC( );
 
-## Returns
 
-string —
-the date string with the UTC
+
+
+

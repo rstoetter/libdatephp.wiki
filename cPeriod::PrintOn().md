@@ -1,18 +1,26 @@
-PrintOn(  $fptr) 
+Method PrintOn( )
+===============
+ public   mixed libdatephp\cPeriod::PrintOn()
+
+* Namespace : libdatephp
+* Class name: cPeriod
 
 PrintOn() writes the starting and the ending date to the file pointer $fptr
 
-## Example:
+Example:
 
 use libdatephp;
 
 $p1 = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
 
-$fptr = fopen( 'test.txt', 'w+' );
+$fptr = fopen( &#039;test.txt&#039;, &#039;w+&#039; );
 
-$p1->printOn( $fptr );
+$p1-&gt;printOn( $fptr );
 
-## Parameters
 
-$fptr	
-resource the file handle of the output file
+
+See also
+----------
+
+
+- [[cPeriod::ScanFrom()]]

@@ -1,11 +1,21 @@
-GoEOW() 
+Method GoEOW( )
+===============
+ public   mixed libdatephp\cDate::GoEOW()
 
-GoEOW() aka "Go to end of week" sets the date to the start ( saturday ) of the week of the managed date
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+GoEOW() aka &quot;Go to end of week&quot; sets the date to the start ( saturday ) of the week of the managed date
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-$dt->GoEOW( );
+$dt-&gt;GoEOW( );
+
+
+
+
+

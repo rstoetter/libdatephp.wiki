@@ -1,21 +1,21 @@
-gt(mixed  $cmp) : boolean
+Method gt( )
+===============
+ public   boolean libdatephp\cDate::gt()
 
-gt() aka "greater than" returns true, if the date is after $cmp
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+gt() aka &quot;greater than&quot; returns true, if the date is after $cmp
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-if ( $dt->gt( cDate( ) ) ) do_someting( );
+if ( $dt-&gt;gt( cDate( ) ) ) do_someting( );
 
-## Parameters
 
-mixed	$cmp	
-timestamp or cDate
 
-## Returns
 
-boolean —
-returns true, if the managed date comes after $cmp
+

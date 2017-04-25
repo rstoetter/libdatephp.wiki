@@ -1,16 +1,21 @@
-IsMonday() : boolean
+Method IsMonday( )
+===============
+ public   boolean libdatephp\cDate::IsMonday()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 IsMonday() returns true, if the date is a monday
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-if ( $dt->IsMonday( ) ) do_someting( ) ;
+if ( $dt-&gt;IsMonday( ) ) do_someting( ) ;
 
-## Returns
 
-boolean —
-true, if the date is a monday
+
+
+

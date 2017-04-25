@@ -1,0 +1,24 @@
+Method IsUnderflow( )
+===============
+ protected   boolean libdatephp\cDateStrategy::IsUnderflow($dt)
+
+* Namespace : libdatephp
+* Class name: cDateStrategyNoInterval
+
+The method IsUnderflow( ) returns true, when the cDate $dt is lesser than the starting date
+
+
+
+
+
+See also
+----------
+
+
+- [[cDateStrategy::IsUnderflow()]]
+- [[cDateStrategy::IsOverflow()]]
+- [[cDateStrategy::IsBetweenLimits()]]
+- [[cDateStrategy::SetStartDate()]]
+- [[cDateStrategy::GetStartDate()]]
+- [[cDateStrategy::SetEndDate()]]
+- [[cDateStrategy::GetEndDate()]]

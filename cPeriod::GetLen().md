@@ -1,18 +1,25 @@
-GetLen()
+Method GetLen( )
+===============
+ public   integer libdatephp\cPeriod::GetLen()
 
-GetLen() : integer
+* Namespace : libdatephp
+* Class name: cPeriod
 
-GetLen() returns the days between the starting and the ending date The function returns 1, if both dates have the same date
+GetLen() returns the days between the starting and the ending date
+The function returns 1, if both dates have the same date
 
-## Example:
+Example:
 
 use libdatephp;
 
 $p = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
 
-echo $p->GetLen( );
+echo $p-&gt;GetLen( );
 
-## Returns
 
-integer —
-the length of the period of time in days
+
+See also
+----------
+
+
+- [[cPeriod::GetDiff()]]

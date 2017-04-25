@@ -1,16 +1,21 @@
-LOQ() : integer
+Method LOQ( )
+===============
+ public   integer libdatephp\cDate::LOQ()
 
-LOQ( ) aka "Length of quarter" returns the number of days in the quarter the managed date is in
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+LOQ( ) aka &quot;Length of quarter&quot; returns the number of days in the quarter the managed date is in
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-echo $dt->LOQ( );
+echo $dt-&gt;LOQ( );
 
-## Returns
 
-integer —
-the number of days in the quarter of the managed date
+
+
+

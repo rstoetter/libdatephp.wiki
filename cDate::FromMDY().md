@@ -1,16 +1,21 @@
-FromMDY(  $str) 
+Method FromMDY( )
+===============
+ public   mixed libdatephp\cDate::FromMDY()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 FromMDY() sets the internal day according to a MDY (month, day, year) date string
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-$dt->FromMDY( '12-22-2016' );
+$dt-&gt;FromMDY( &#039;12-22-2016&#039; );
 
-## Parameters
 
-$str	
-string the MDY string
+
+
+

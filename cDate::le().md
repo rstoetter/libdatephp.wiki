@@ -1,21 +1,21 @@
-le(mixed  $cmp) : boolean
+Method le( )
+===============
+ public   boolean libdatephp\cDate::le()
 
-le() aka "lesser equal" returns true, if the date is the same as $cmp or comes before $cmp
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+le() aka &quot;lesser equal&quot; returns true, if the date is the same as $cmp or comes before $cmp
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-if ( $dt->le( cDate( ) ) ) do_someting( );
+if ( $dt-&gt;le( cDate( ) ) ) do_someting( );
 
-## Parameters
 
-mixed	$cmp	
-timestamp or cDate
 
-## Returns
 
-boolean —
-returns true, if the managed date is the same as $cmp or comes before $cmp
+

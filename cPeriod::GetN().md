@@ -1,21 +1,22 @@
-GetN(  $n) : \libdatephp\cDate
+Method GetN( )
+===============
+ public   \libdatephp\cDate libdatephp\cPeriod::GetN()
+
+* Namespace : libdatephp
+* Class name: cPeriod
 
 GetN() returns the n-th day of the managed period of time
 
-## Example:
+Example:
 
 use libdatephp;
 
-$p1 = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) ); $p2 = new cPeriod( new cDate( 11, 24, 2016 ), new cDate( 11, 27, 2016 ) );
+$p1 = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
+$p2 = new cPeriod( new cDate( 11, 24, 2016 ), new cDate( 11, 27, 2016 ) );
 
-echo $p1->GetN( 3 );
+echo $p1-&gt;GetN( 3 );
 
-## Parameters
 
-$n	
-int the zero based index of the wanted day
 
-## Returns
 
-\libdatephp\cDate —
-the nth day of the managed period of time
+

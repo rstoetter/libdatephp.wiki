@@ -1,16 +1,21 @@
-Hour() : integer
+Method Hour( )
+===============
+ public   integer libdatephp\cDateTime::Hour()
+
+* Namespace : libdatephp
+* Class name: cDateTime
 
 Hour( ) returns the hour part of the timestamp
 
-## Example:
+Example:
 
 use libdatephp;
 
-$dtm = new cDateTime( '2016-12-22 05:00:00' );
+$dtm = new cDateTime( &#039;2016-12-22 05:00:00&#039; );
 
-echo $dtm->Hour( );
+echo $dtm-&gt;Hour( );
 
-## Returns
 
-integer —
-the hour part of the timestamp
+
+
+

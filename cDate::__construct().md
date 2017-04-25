@@ -1,28 +1,37 @@
-__construct(mixed  $m = -1, mixed  $d = -1, integer  $y = -1) : \libdatephp\cDate
+Method __construct( )
+===============
+ public   \libdatephp\cDate libdatephp\cDate::__construct()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 The constructor for the cDate class
 
-## Example:
+Example:
 
-$p = new cDate( 11, 22, 2016, 11, 23, 2016 ); from month, day, year
+ $p = new cDate( 11, 22, 2016, 11, 23, 2016 );
+ from month, day, year
 
-$p = new cDate( ); a date with today's date
+ $p = new cDate( &#039;2017-02-28&#039; );
+ from SQL string
 
-$dtm = new cPeriod( new cDate( 11, 22, 2016 ) ); a copy constructor
+ $p = new cDate( &#039;28.02.2017&#039; );
+ from DMY string
 
-$dtm = new cPeriod( 20516 ); from a timestamp
+ $p = new cDate( &#039;02-28-2017&#039; );
+ from MDY string
 
-## Parameters
+ $p = new cDate(  );
+ a date with today&#039;s date
 
-mixed	$m	
-can be an int as month or a timestamp or a cDate
+ $dtm = new cDate( new cDate( 11, 22, 2016 ) );
+ a copy constructor
 
-mixed	$d	
-can be a date or an int as day or a cDate
 
-integer	$y	
-the year of the first date
+ $dtm = new cPeriod( 20516 );
+ from a timestamp
 
-## Returns
 
-\libdatephp\cDate
+
+
+

@@ -1,16 +1,24 @@
-EOM() : \libdatephp\cDate
+Method EOM( )
+===============
+ public   \libdatephp\cDate libdatephp\cDate::EOM()
 
-EOM() aka "end of month" returns the cDate value of the day which is the last day of the month the managed date is in
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+EOM() aka &quot;end of month&quot; returns the cDate value of the day which is the last day of the month the managed date is in
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-echo $dt->EOM( )->AsSQL( );
+echo $dt-&gt;EOM( )-&gt;AsSQL( );
 
-## Returns
 
-\libdatephp\cDate —
-the last day of the month of the managed date
+
+See also
+----------
+
+
+- [[cDate::BOM()]]

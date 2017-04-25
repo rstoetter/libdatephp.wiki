@@ -1,16 +1,21 @@
-InDecember() : boolean
+Method InDecember( )
+===============
+ public   boolean libdatephp\cDate::InDecember()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 InDecember() returns true, if the date lies in a December
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-if ( $dt->InDecember( ) ) do_someting( ) ;
+if ( $dt-&gt;InDecember( ) ) do_someting( ) ;
 
-## Returns
 
-boolean —
-true, if the date is a day in December
+
+
+

@@ -1,16 +1,21 @@
-SkipSeconds(integer  $secs) 
+Method SkipSeconds( )
+===============
+ public   mixed libdatephp\cDateTime::SkipSeconds()
+
+* Namespace : libdatephp
+* Class name: cDateTime
 
 SkipSeconds( ) adds $secs seconds to the timestamp
 
-## Example:
+Example:
 
 use libdatephp;
 
-$dtm = new cDateTime( '2016-12-22 05:00:00' );
+$dtm = new cDateTime( &#039;2016-12-22 05:00:00&#039; );
 
-$dtm->SkipSeconds( 11 60 60 );
+$dtm-&gt;SkipSeconds( 11 * 60 * 60  );
 
-## Parameters
 
-integer	$secs	
-the number of seconds to add / subtract from the timestamp
+
+
+

@@ -1,16 +1,21 @@
-InJune() : boolean
+Method InJune( )
+===============
+ public   boolean libdatephp\cDate::InJune()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 InJune() returns true, if the date lies in a June
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-if ( $dt->InJune( ) ) do_someting( ) ;
+if ( $dt-&gt;InJune( ) ) do_someting( ) ;
 
-## Returns
 
-boolean —
-true, if the date is a day in June
+
+
+

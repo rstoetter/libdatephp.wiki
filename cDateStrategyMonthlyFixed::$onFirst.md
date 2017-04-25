@@ -1,0 +1,15 @@
+Property $onFirst( )
+===============
+ protected   protected mixed $onFirst
+
+* Namespace : libdatephp
+* Class name: cDateStrategyMonthlyFixed
+
+
+
+
+
+
+
+
+

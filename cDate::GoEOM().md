@@ -1,11 +1,21 @@
-GoEOM() 
+Method GoEOM( )
+===============
+ public   mixed libdatephp\cDate::GoEOM()
 
-GoEOM() aka "Go to bottom of month" sets the date to the end ( last day) of the month of the managed date
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+GoEOM() aka &quot;Go to bottom of month&quot; sets the date to the end ( last day) of the month of the managed date
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-$dt->GoEOM( );
+$dt-&gt;GoEOM( );
+
+
+
+
+

@@ -1,11 +1,21 @@
-GoEOY() 
+Method GoEOY( )
+===============
+ public   mixed libdatephp\cDate::GoEOY()
 
-GoEOY() aka "Go to end of year" sets the date to the end ( December 31nd ) of the year of the managed date
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+GoEOY()  aka &quot;Go to end of year&quot; sets the date to the end ( December 31nd ) of the year of the managed date
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-$dt->GoEOY( );
+$dt-&gt;GoEOY( );
+
+
+
+
+

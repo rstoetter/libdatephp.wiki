@@ -1,16 +1,21 @@
-Year() : integer
+Method Year( )
+===============
+ public   integer libdatephp\cDate::Year()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 Year() returns the year part of the date
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-echo $dt->Year( );
+echo $dt-&gt;Year(  );
 
-## Returns
 
-integer —
-the year part
+
+
+

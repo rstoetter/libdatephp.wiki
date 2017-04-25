@@ -1,16 +1,21 @@
-AsSQL() : string
+Method AsSQL( )
+===============
+ public   string libdatephp\cDateTime::AsSQL()
+
+* Namespace : libdatephp
+* Class name: cDateTime
 
 AsSQL( ) returns the timestamp as a string in year-month-day notation
 
-## Example:
+Example:
 
 use libdatephp;
 
-$dtm = new cDateTime( '2016-12-22 05:00:00' );
+$dtm = new cDateTime( &#039;2016-12-22 05:00:00&#039; );
 
-echo $dtm->AsSQL( );
+echo $dtm-&gt;AsSQL( );
 
-# Returns
 
-string —
-the string representation of the timestamp
+
+
+

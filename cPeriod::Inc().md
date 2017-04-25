@@ -1,11 +1,21 @@
-Inc() 
+Method Inc( )
+===============
+ public   mixed libdatephp\cPeriod::Inc()
+
+* Namespace : libdatephp
+* Class name: cPeriod
 
 Inc() increases the boundaries for 1 day. Starting date and ending date are moved
 
-## Example:
+Example:
 
 use libdatephp;
 
 $p1 = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
 
-echo $p1->Inc( );
+echo $p1-&gt;Inc( );
+
+
+
+
+

@@ -1,16 +1,21 @@
-C_Weekday_Long_EN() : string
+Method C_Weekday_Long_EN( )
+===============
+ public   string libdatephp\cDate::C_Weekday_Long_EN()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 C_Weekday_Long_EN() returns the English long string representation of the date
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-echo $dt->C_Weekday_Long_EN( );
+echo $dt-&gt;C_Weekday_Long_EN( );
 
-## Returns
 
-string —
-the English long representation of the weekday of the date
+
+
+

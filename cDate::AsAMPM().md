@@ -1,16 +1,21 @@
-As_ampm() : string
+Method AsAMPM( )
+===============
+ public   string libdatephp\cDate::AsAMPM()
 
-As_AMPM() returns the representation of the date - with AM (ante meridiem) / PM (post meridiem) in lowercase
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+AsAMPM() returns the representation of the date - with AM (ante meridiem) / PM (post meridiem) in uppercase
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-echo $dt->As_ampm( );
+echo $dt-&gt;AsAMPM( );
 
-## Returns
 
-string —
-the date string with am/pm
+
+
+

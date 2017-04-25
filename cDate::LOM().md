@@ -1,16 +1,21 @@
-LOM() : integer
+Method LOM( )
+===============
+ public   integer libdatephp\cDate::LOM()
 
-LOW( ) aka "Length of month" returns the number of days in the month the managed date is in
+* Namespace : libdatephp
+* Class name: cDate
 
-## Example:
+LOW( ) aka &quot;Length of month&quot; returns the number of days in the month the managed date is in
+
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-echo $dt->LOM( );
+echo $dt-&gt;LOM( );
 
-## Returns
 
-integer —
-the number of days in the month of the managed date
+
+
+

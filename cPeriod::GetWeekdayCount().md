@@ -1,16 +1,21 @@
-GetWeekdayCount() : integer
+Method GetWeekdayCount( )
+===============
+ public   integer libdatephp\cPeriod::GetWeekdayCount()
+
+* Namespace : libdatephp
+* Class name: cPeriod
 
 GetWeekdayCount() returns the number of weekdays between the starting and the ending date
 
-## Example:
+Example:
 
 use libdatephp;
 
 $p = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
 
-echo $p->GetWeekdayCount( );
+echo $p-&gt;GetWeekdayCount( );
 
-## Returns
 
-integer —
-the number of weekdays in the period of time in days
+
+
+

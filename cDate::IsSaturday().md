@@ -1,16 +1,21 @@
-IsSaturday() : boolean
+Method IsSaturday( )
+===============
+ public   boolean libdatephp\cDate::IsSaturday()
+
+* Namespace : libdatephp
+* Class name: cDate
 
 IsSaturday() returns true, if the date is a saturday
 
-## Example:
+Example:
 
 use libdatephp;
 
 $dt = new cDate( 11, 23, 2016 );
 
-if ( $dt->IsSaturday( ) ) do_someting( ) ;
+if ( $dt-&gt;IsSaturday( ) ) do_someting( ) ;
 
-## Returns
 
-boolean —
-true, if the date is a saturday
+
+
+
