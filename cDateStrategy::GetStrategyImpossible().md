@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Method GetStrategyImpossible( )
 ===============
  public   integer libdatephp\cDateStrategy::GetStrategyImpossible()
@@ -29,3 +30,13 @@ See also
 - [[cDateStrategy::STRATEGY_DIRECTION_BACKWARD]]
 - [[cDateStrategy::STRATEGY_DIRECTION_FORWARD]]
 - [[cDateStrategy::STRATEGY_DIRECTION_LEAVE]]
+=======
+GetStrategyImpossible() : integer
+
+The method GetStrategyImpossible( ) returns, what to do, if the algorithm encounters an impossible situation.
+
+## Returns
+
+integer —
+$direction the way, how the algorithm is calculating.
+>>>>>>> 5cfa67080da6e3e78b002cd28358d7b6c89dddb8

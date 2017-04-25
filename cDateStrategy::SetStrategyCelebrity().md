@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Method SetStrategyCelebrity( )
 ===============
  public   mixed libdatephp\cDateStrategy::SetStrategyCelebrity()
@@ -29,3 +30,13 @@ See also
 - [[cDateStrategy::STRATEGY_DIRECTION_BACKWARD]]
 - [[cDateStrategy::STRATEGY_DIRECTION_FORWARD]]
 - [[cDateStrategy::STRATEGY_DIRECTION_LEAVE]]
+=======
+SetStrategyCelebrity(integer  $direction = self::STRATEGY_DIRECTION_LEAVE) 
+
+The method SetStrategyCelebrity( ) controls, what to do if the algorithm encounters a celebrity / holiday
+
+## Parameters
+
+integer	$direction	
+the way, how to calculate. Defaults to STRATEGY_DIRECTION_LEAVE
+>>>>>>> 5cfa67080da6e3e78b002cd28358d7b6c89dddb8

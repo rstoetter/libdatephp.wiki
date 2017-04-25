@@ -20,7 +20,7 @@
   - The class **[cDateTime](#the-class-cdatetime)** manages a single datetime value (a timestamp)
   - The class **[cPeriod](#the-class-cperiod)** manages a period of time
 
-...
+_____
 
 ## The functional groups of the classes
 
@@ -87,7 +87,7 @@
   [[cDate::eq()]]  [[cDate::ge()]]  [[cDate::gt()]]  [[cDate::le()]]  [[cDate::lt()]]
 
 
-...
+_____
 
 ### Functional Groups of the class cPeriod<a name="functional-cperiod"></a>
 
@@ -158,7 +158,7 @@
 
   [[cPeriod::PrintOn()]]  [[cPeriod::ScanFrom()]]
 
-...
+_____
 
 ## The class cDate<a name="the-class-cdate"></a>
 
@@ -376,11 +376,16 @@
 
   [[cDate::lt()]]
 
-...
+_____
 
 ## The class **cDateStrategy**<a name="the-class-cdatestrategy"></a>
+  [[cDateStrategy]]
+
+  [[cDateStrategy::__construct()]]
 
   [[cDateStrategy::AddCelebrity()]]
+
+  [[cDateStrategy::AddHoliday()]]
 
   [[cDateStrategy::AsString()]]
 
@@ -390,17 +395,37 @@
 
   [[cDateStrategy::FromString()]]
 
+  [[cDateStrategy::GetEndDate()]]
+
   [[cDateStrategy::GetFirstDate()]]
 
   [[cDateStrategy::GetFollower()]]
 
-  [[cDateStrategy::GetNextDate()]]
+  [[cDateStrategy::GetNextEventDate()]]
+
+  [[cDateStrategy::GetPredecessor()]]
+
+  [[cDateStrategy::GetStartDate()]]
+
+  [[cDateStrategy::GetStrategyCelebrity()]]
+
+  [[cDateStrategy::GetStrategyHoliday()]]
+
+  [[cDateStrategy::GetStrategyImpossible()]]
+
+  [[cDateStrategy::GetStrategySaturday()]]
+
+  [[cDateStrategy::GetStrategySunday()]]
 
   [[cDateStrategy::HasEndDate()]]
 
   [[cDateStrategy::IsCelebrity()]]
 
-  [[cDateStrategy::IsTerminDate()]]
+  [[cDateStrategy::IsEventDate()]]
+
+  [[cDateStrategy::IsHoliday()]]
+
+  [[cDateStrategy::IsHolidayOrCelebrity()]]
 
   [[cDateStrategy::IsValid()]]
 
@@ -408,25 +433,31 @@
 
   [[cDateStrategy::Reset()]]
 
+  [[cDateStrategy::ResetCelebrities()]]
+
+  [[cDateStrategy::ResetHolidays()]]
+
   [[cDateStrategy::SetEndDate()]]
 
   [[cDateStrategy::SetLanguage()]]
 
   [[cDateStrategy::SetStartDate()]]
 
-  [[cDateStrategy::StrategyCelebrity()]]
+  [[cDateStrategy::SetStrategyCelebrity()]]
 
-  [[cDateStrategy::StrategyImpossible()]]
+  [[cDateStrategy::SetStrategyHoliday()]]
 
-  [[cDateStrategy::StrategySaturday()]]
+  [[cDateStrategy::SetStrategyImpossible()]]
 
-  [[cDateStrategy::StrategySunday()]]
+  [[cDateStrategy::SetStrategySaturday()]]
 
-  [[cDateStrategy::cDateStrategy()]]
+  [[cDateStrategy::SetStrategySunday()]]
 
-...
+_____
 
 ## The class **cDateStrategyDaily**<a name="the-class-cdatestrategydaily"></a>
+
+  [[Example-cDateStrategyDaily]]
 
   [[cDateStrategyDaily::AsString()]]
 
@@ -446,7 +477,7 @@
 
   [[cDateStrategyDaily::__construct()]]
 
-...
+_____
 
 ## The class **cDateStrategyDailyFixed**<a name="the-class-cdatestrategydailyfixed"></a>
 
@@ -478,7 +509,7 @@
 
   [[cDateStrategyDailyFixed::__construct()]]
 
-...
+_____
 
 ## The class **cDateStrategyMonthly**<a name="the-class-cdatestrategymonthly"></a>
 
@@ -590,7 +621,7 @@
 
   [[cDateStrategyMonthly::__construct()]]
 
-...
+_____
 
 ## The class cDateStrategyMonthlyFixed<a name="the-class-cdatestrategymonthlyfixed"></a>
 
@@ -670,7 +701,7 @@
 
   [[cDateStrategyMonthlyFixed::__construct()]]
 
-...
+_____
 
 ## The class cDateStrategyNoInterval<a name="the-class-cdatestrategynointerval"></a>
 
@@ -700,7 +731,7 @@
 
   [[cDateStrategyNoInterval::__construct()
 
-...
+_____
 
 ## The class cDateStrategySimpleDate<a name="the-class-cdatestrategysimpledate"></a>
 
@@ -732,7 +763,7 @@
 
   [[cDateStrategySimpleDate::__construct()]]
 
-...
+_____
 
   ## The class cDateStrategySimpleInterval<a name="the-class-cdatestrategysimpleinterval"></a>
 
@@ -758,7 +789,7 @@
 
   [[cDateStrategySimpleInterval::__construct()]]
 
-...
+_____
 
 ## The class cDateStrategyWeekly<a name="the-class-cdatestrategyweekly"></a>
 
@@ -812,7 +843,7 @@
 
   [[cDateStrategyWeekly::__construct()]]
 
-...
+_____
 
 ## The class cDateTime<a name="the-class-cdatetime"></a>
 
@@ -856,7 +887,7 @@
 
   [[cDateTime::__construct()]]
 
-...
+_____
 
 ## The class cPeriod<a name="the-class-cperiod"></a>
 
