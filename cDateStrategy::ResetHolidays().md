@@ -1,6 +1,6 @@
 <<<<<<< HEAD
 Method ResetHolidays( )
-===============
+===
  public   mixed libdatephp\cDateStrategy::ResetHolidays()
 
 * Namespace : libdatephp
@@ -20,7 +20,7 @@ See also
 - [[cDateStrategy::ResetHolidays()]]
 - [[cDateStrategy::AddHoliday()]]
 - [[cDateStrategy::IsHolidayOrCelebrity()]]
-=======
+===
 ResetHolidays() 
 
 The method ResetHolidays( ) resets the holidays stored in $m_a_holidays
