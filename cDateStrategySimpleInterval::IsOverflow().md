@@ -1,11 +1,12 @@
 Method IsOverflow( )
-===============
- protected   boolean libdatephp\cDateStrategy::IsOverflow($dt)
+-----
+ protected   boolean libdatephp\cDateStrategy::IsOverflow()
 
 * Namespace : libdatephp
 * Class name: cDateStrategySimpleInterval
 
 The method IsOverflow( ) returns true, if the cDate $dt is greater than the ending date
+
 
 
 

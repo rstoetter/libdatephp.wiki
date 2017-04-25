@@ -36,24 +36,7 @@ constants of class cDate
 - [[cDate::SEEK_FORWARD]] 
 
 
-properties of class cDate
-----------
 
-
-
--   [[cDate::$m_day]]
-
-
--   [[cDate::$m_dow]]
-
-
--   [[cDate::$m_month]]
-
-
--   [[cDate::$m_timestamp]]
-
-
--   [[cDate::$m_year]]
 
 
 
@@ -63,22 +46,22 @@ methods of class cDate
 
 - [[cDate::AddDays()]]
 
- public   mixed libdatephp\cDate::AddDays()
+ public   mixed libdatephp\cDate::AddDays(integer $diff)
 
 
 - [[cDate::AddMonths()]]
 
- public   mixed libdatephp\cDate::AddMonths()
+ public   mixed libdatephp\cDate::AddMonths(integer $diff)
 
 
 - [[cDate::AddWeeks()]]
 
- public   mixed libdatephp\cDate::AddWeeks()
+ public   mixed libdatephp\cDate::AddWeeks(integer $diff)
 
 
 - [[cDate::AddYears()]]
 
- public   mixed libdatephp\cDate::AddYears()
+ public   mixed libdatephp\cDate::AddYears(integer $diff)
 
 
 - [[cDate::AsAMPM()]]
@@ -208,7 +191,7 @@ methods of class cDate
 
 - [[cDate::CheckDateParameter()]]
 
- public   mixed libdatephp\cDate::CheckDateParameter()
+ public   mixed libdatephp\cDate::CheckDateParameter(integer $month, integer $day, integer $year)
 
 
 - [[cDate::DOM()]]
@@ -268,32 +251,32 @@ methods of class cDate
 
 - [[cDate::FromAnyString()]]
 
- public   mixed libdatephp\cDate::FromAnyString()
+ public   mixed libdatephp\cDate::FromAnyString(string $str)
 
 
 - [[cDate::FromDMY()]]
 
- public   mixed libdatephp\cDate::FromDMY()
+ public   mixed libdatephp\cDate::FromDMY($str)
 
 
 - [[cDate::FromDate()]]
 
- public   mixed libdatephp\cDate::FromDate()
+ public   mixed libdatephp\cDate::FromDate($obj)
 
 
 - [[cDate::FromMDY()]]
 
- public   mixed libdatephp\cDate::FromMDY()
+ public   mixed libdatephp\cDate::FromMDY($str)
 
 
 - [[cDate::FromSQL()]]
 
- public   mixed libdatephp\cDate::FromSQL()
+ public   mixed libdatephp\cDate::FromSQL($str)
 
 
 - [[cDate::FromTimestamp()]]
 
- public   mixed libdatephp\cDate::FromTimestamp()
+ public   mixed libdatephp\cDate::FromTimestamp($ts)
 
 
 - [[cDate::GoBOM()]]
@@ -503,7 +486,7 @@ methods of class cDate
 
 - [[cDate::PrintOn()]]
 
- public   mixed libdatephp\cDate::PrintOn()
+ public   mixed libdatephp\cDate::PrintOn(resource $fptr)
 
 
 - [[cDate::Quarter()]]
@@ -513,32 +496,32 @@ methods of class cDate
 
 - [[cDate::ScanFrom()]]
 
- public   mixed libdatephp\cDate::ScanFrom()
+ public   mixed libdatephp\cDate::ScanFrom(resource $fptr)
 
 
 - [[cDate::SeekWeekday()]]
 
- public   mixed libdatephp\cDate::SeekWeekday()
+ public   mixed libdatephp\cDate::SeekWeekday(integer $weekday, integer $direction)
 
 
 - [[cDate::SetDate()]]
 
- public   mixed libdatephp\cDate::SetDate()
+ public   mixed libdatephp\cDate::SetDate(integer $m, integer $d, integer $y)
 
 
 - [[cDate::SetDay()]]
 
- public   mixed libdatephp\cDate::SetDay()
+ public   mixed libdatephp\cDate::SetDay(integer $d)
 
 
 - [[cDate::SetMonth()]]
 
- public   mixed libdatephp\cDate::SetMonth()
+ public   mixed libdatephp\cDate::SetMonth(integer $m)
 
 
 - [[cDate::SetTimeStamp()]]
 
- public   mixed libdatephp\cDate::SetTimeStamp()
+ public   mixed libdatephp\cDate::SetTimeStamp(integer $j)
 
 
 - [[cDate::SetToday()]]
@@ -548,12 +531,12 @@ methods of class cDate
 
 - [[cDate::SetYear()]]
 
- public   mixed libdatephp\cDate::SetYear()
+ public   mixed libdatephp\cDate::SetYear(integer $y)
 
 
 - [[cDate::Skip()]]
 
- public   mixed libdatephp\cDate::Skip()
+ public   mixed libdatephp\cDate::Skip(integer $count)
 
 
 - [[cDate::TimeStamp()]]
@@ -583,32 +566,32 @@ methods of class cDate
 
 - [[cDate::__construct()]]
 
- public   \libdatephp\cDate libdatephp\cDate::__construct()
+ public   \libdatephp\cDate libdatephp\cDate::__construct(mixed $m, mixed $d, integer $y)
 
 
 - [[cDate::eq()]]
 
- public   boolean libdatephp\cDate::eq()
+ public   boolean libdatephp\cDate::eq(mixed $cmp)
 
 
 - [[cDate::ge()]]
 
- public   boolean libdatephp\cDate::ge()
+ public   boolean libdatephp\cDate::ge(mixed $cmp)
 
 
 - [[cDate::gt()]]
 
- public   boolean libdatephp\cDate::gt()
+ public   boolean libdatephp\cDate::gt(mixed $cmp)
 
 
 - [[cDate::le()]]
 
- public   boolean libdatephp\cDate::le()
+ public   boolean libdatephp\cDate::le(mixed $cmp)
 
 
 - [[cDate::lt()]]
 
- public   boolean libdatephp\cDate::lt()
+ public   boolean libdatephp\cDate::lt(mixed $cmp)
 
 
 - [[cDate::mdy2ts()]]

@@ -1,5 +1,5 @@
 Method NthQuarter( )
-===============
+-----
  public   integer libdatephp\cPeriod::NthQuarter()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $p1 = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
 
 echo $p1-&gt;NthQuarter( );
+
 
 
 

@@ -1,5 +1,5 @@
 Method AsString( )
-===============
+-----
  public  abstract   string libdatephp\cDateStrategy::AsString()
 
 * Namespace : libdatephp
@@ -8,6 +8,7 @@ Method AsString( )
 
 The ABSTRACT method AsString( ) returns its specifications as a string
 Subclasses have to code this method before the class can be used
+
 
 
 

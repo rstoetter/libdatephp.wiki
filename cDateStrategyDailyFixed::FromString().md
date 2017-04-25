@@ -1,6 +1,6 @@
 Method FromString( )
-===============
- public  abstract   mixed libdatephp\cDateStrategy::FromString()
+-----
+ public  abstract   mixed libdatephp\cDateStrategy::FromString(string $str)
 
 * Namespace : libdatephp
 * Class name: cDateStrategyDailyFixed
@@ -12,6 +12,9 @@ Subclasses have to code this method before the class can be used
 
 
 
+
+#### Arguments
+* $str **string** - &lt;p&gt;the specifications as string&lt;/p&gt;
 
 See also
 ----------

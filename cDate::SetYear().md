@@ -1,6 +1,6 @@
 Method SetYear( )
-===============
- public   mixed libdatephp\cDate::SetYear()
+-----
+ public   mixed libdatephp\cDate::SetYear(integer $y)
 
 * Namespace : libdatephp
 * Class name: cDate
@@ -16,6 +16,9 @@ $dt = new cDate( 11, 23, 2016 );
 $dt-&gt;SetYear( 1996 );
 
 
+
+#### Arguments
+* $y **integer** - &lt;p&gt;the year part&lt;/p&gt;
 
 
 

@@ -1,6 +1,6 @@
 Method ge( )
-===============
- public   boolean libdatephp\cDate::ge()
+-----
+ public   boolean libdatephp\cDate::ge(mixed $cmp)
 
 * Namespace : libdatephp
 * Class name: cDate
@@ -16,6 +16,9 @@ $dt = new cDate( 11, 23, 2016 );
 if ( $dt-&gt;ge( cDate( ) ) ) do_someting( );
 
 
+
+#### Arguments
+* $cmp **mixed** - &lt;p&gt;timestamp or cDate&lt;/p&gt;
 
 
 

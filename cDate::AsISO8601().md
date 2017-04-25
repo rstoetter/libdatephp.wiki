@@ -1,5 +1,5 @@
 Method AsISO8601( )
-===============
+-----
  public   string libdatephp\cDate::AsISO8601()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dt = new cDate( 11, 23, 2016 );
 
 echo $dt-&gt;AsISO8601( );
+
 
 
 

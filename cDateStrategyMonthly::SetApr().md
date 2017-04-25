@@ -1,6 +1,6 @@
 Method SetApr( )
-===============
- public   mixed libdatephp\cDateStrategyMonthly::SetApr()
+-----
+ public   mixed libdatephp\cDateStrategyMonthly::SetApr($set)
 
 * Namespace : libdatephp
 * Class name: cDateStrategyMonthly
@@ -10,6 +10,9 @@ Method SetApr( )
 
 
 
+
+#### Arguments
+* $set **mixed**
 
 
 

@@ -16,12 +16,7 @@ represents a timestamp (a datetime obect)
 
 
 
-properties of class cDateTime
-----------
 
-
-
--   [[cDateTime::$m_time]]
 
 
 
@@ -31,12 +26,12 @@ methods of class cDateTime
 
 - [[cDateTime::AsDMY()]]
 
- public   string libdatephp\cDateTime::AsDMY()
+ public   string libdatephp\cDateTime::AsDMY(boolean $withouttime)
 
 
 - [[cDateTime::AsMDY()]]
 
- public   string libdatephp\cDateTime::AsMDY()
+ public   string libdatephp\cDateTime::AsMDY(boolean $withouttime)
 
 
 - [[cDateTime::AsSQL()]]
@@ -51,37 +46,37 @@ methods of class cDateTime
 
 - [[cDateTime::FromAnyString()]]
 
- public   mixed libdatephp\cDateTime::FromAnyString()
+ public   mixed libdatephp\cDateTime::FromAnyString($str)
 
 
 - [[cDateTime::FromDMY()]]
 
- public   mixed libdatephp\cDateTime::FromDMY()
+ public   mixed libdatephp\cDateTime::FromDMY(string $str)
 
 
 - [[cDateTime::FromDate()]]
 
- public   mixed libdatephp\cDateTime::FromDate()
+ public   mixed libdatephp\cDateTime::FromDate(\libdatephp\cDate $dt)
 
 
 - [[cDateTime::FromDateTime()]]
 
- public   mixed libdatephp\cDateTime::FromDateTime()
+ public   mixed libdatephp\cDateTime::FromDateTime(\libdatephp\cDateTime $dt)
 
 
 - [[cDateTime::FromMDY()]]
 
- public   mixed libdatephp\cDateTime::FromMDY()
+ public   mixed libdatephp\cDateTime::FromMDY(string $str)
 
 
 - [[cDateTime::FromSQL()]]
 
- public   mixed libdatephp\cDateTime::FromSQL()
+ public   mixed libdatephp\cDateTime::FromSQL(string $str)
 
 
 - [[cDateTime::FromTimestamp()]]
 
- public   mixed libdatephp\cDateTime::FromTimestamp()
+ public   mixed libdatephp\cDateTime::FromTimestamp(integer $tm)
 
 
 - [[cDateTime::Hour()]]
@@ -111,12 +106,12 @@ methods of class cDateTime
 
 - [[cDateTime::SkipDays()]]
 
- public   mixed libdatephp\cDateTime::SkipDays()
+ public   mixed libdatephp\cDateTime::SkipDays(integer $days)
 
 
 - [[cDateTime::SkipSeconds()]]
 
- public   mixed libdatephp\cDateTime::SkipSeconds()
+ public   mixed libdatephp\cDateTime::SkipSeconds(integer $secs)
 
 
 - [[cDateTime::Year()]]
@@ -126,5 +121,5 @@ methods of class cDateTime
 
 - [[cDateTime::__construct()]]
 
- public   \libdatephp\cDateTime libdatephp\cDateTime::__construct()
+ public   \libdatephp\cDateTime libdatephp\cDateTime::__construct(mixed $p1, integer $p2, integer $p3, integer $p4, integer $p5, integer $p6)
 

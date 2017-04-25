@@ -1,6 +1,6 @@
 Method SetDay22( )
-===============
- public   mixed libdatephp\cDateStrategyMonthly::SetDay22()
+-----
+ public   mixed libdatephp\cDateStrategyMonthly::SetDay22($set)
 
 * Namespace : libdatephp
 * Class name: cDateStrategyMonthly
@@ -10,6 +10,9 @@ Method SetDay22( )
 
 
 
+
+#### Arguments
+* $set **mixed**
 
 
 

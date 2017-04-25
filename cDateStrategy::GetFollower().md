@@ -1,7 +1,6 @@
-<<<<<<< HEAD
 Method GetFollower( )
-===============
- public  abstract   \libdatephp\cDate libdatephp\cDateStrategy::GetFollower()
+-----
+ public  abstract   \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_next, integer $direction)
 
 * Namespace : libdatephp
 * Class name: cDateStrategy
@@ -14,6 +13,11 @@ Subclasses have to code this method before the class can be used
 
 
 
+#### Arguments
+* $obj_date **[libdatephp\cDate](libdatephp-cDate.md)** - &lt;p&gt;a cDate object, which is the starting point for the next calculation&lt;/p&gt;
+* $dt_next **[libdatephp\cDate](libdatephp-cDate.md)** - &lt;p&gt;the date the next call of GetFollower( ) should start with&lt;/p&gt;
+* $direction **integer** - &lt;p&gt;the constant, which indicates the search direction. It defaults to DIRECTION_FORWARD&lt;/p&gt;
+
 See also
 ----------
 
@@ -22,17 +26,3 @@ See also
 - [[cDateStrategy::GetFollower()]]
 - [[cDateStrategy::GetFirstDate()]]
 - [[cDateStrategy::FromString()]]
-=======
-GetFollower(  $obj_date) : \libdatephp\cDate
-
-The ABSTRACT method GetFollower( ) returns the next date after $obj_date, which fits to the specifications Subclasses have to code this method before the class can be used
-
-Parameters
-
-$obj_date cDate	the date where the calculation should start
-
-## Returns
-
-\libdatephp\cDate —
-cDate object with the next fitting date or null, if no fitting date could be found ( overflow, underflow)
->>>>>>> 5cfa67080da6e3e78b002cd28358d7b6c89dddb8

@@ -1,5 +1,5 @@
 Method IsValid( )
-===============
+-----
  public  abstract   boolean libdatephp\cDateStrategy::IsValid()
 
 * Namespace : libdatephp
@@ -9,6 +9,7 @@ Method IsValid( )
 The ABSTRACT method IsValid( ) returns true, if the properties are okay and the algorithm is ready to start.
 
 Subclasses have to code this method before the class can be used
+
 
 
 

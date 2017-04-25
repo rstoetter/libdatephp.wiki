@@ -1,5 +1,5 @@
 Method IsValid( )
-===============
+-----
  public   Boolean libdatephp\cPeriod::IsValid()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $p = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
 
 if ( $p-&gt;IsValid( ) ) do_something( );
+
 
 
 

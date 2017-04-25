@@ -1,5 +1,5 @@
 Method SetNow( )
-===============
+-----
  public   mixed libdatephp\cDateTime::SetNow()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dtm = new cDateTime( &#039;22.12.2016 05:00:00&#039; );
 
 $dtm-&gt;SetNow( )
+
 
 
 

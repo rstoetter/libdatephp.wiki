@@ -1,6 +1,6 @@
 Method SetDec( )
-===============
- public   mixed libdatephp\cDateStrategyMonthly::SetDec()
+-----
+ public   mixed libdatephp\cDateStrategyMonthly::SetDec($set)
 
 * Namespace : libdatephp
 * Class name: cDateStrategyMonthly
@@ -10,6 +10,9 @@ Method SetDec( )
 
 
 
+
+#### Arguments
+* $set **mixed**
 
 
 

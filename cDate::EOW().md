@@ -1,5 +1,5 @@
 Method EOW( )
-===============
+-----
  public   \libdatephp\cDate libdatephp\cDate::EOW()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dt = new cDate( 11, 23, 2016 );
 
 echo $dt-&gt;EOW( )-&gt;AsSQL( );
+
 
 
 

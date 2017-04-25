@@ -1,5 +1,5 @@
 Method GetLast( )
-===============
+-----
  public   \libdatephp\cDate libdatephp\cPeriod::GetLast()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $p = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
 
 echo $p-&gt;GetLast( )-&gt;AsSQL( );
+
 
 
 

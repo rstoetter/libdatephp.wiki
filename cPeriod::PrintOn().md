@@ -1,6 +1,6 @@
 Method PrintOn( )
-===============
- public   mixed libdatephp\cPeriod::PrintOn()
+-----
+ public   mixed libdatephp\cPeriod::PrintOn(resource $fptr)
 
 * Namespace : libdatephp
 * Class name: cPeriod
@@ -18,6 +18,9 @@ $fptr = fopen( &#039;test.txt&#039;, &#039;w+&#039; );
 $p1-&gt;printOn( $fptr );
 
 
+
+#### Arguments
+* $fptr **resource** - &lt;p&gt;the file handle of the output file&lt;/p&gt;
 
 See also
 ----------

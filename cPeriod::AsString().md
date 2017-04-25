@@ -1,6 +1,6 @@
 Method AsString( )
-===============
- public   string libdatephp\cPeriod::AsString()
+-----
+ public   string libdatephp\cPeriod::AsString(integer $representation)
 
 * Namespace : libdatephp
 * Class name: cPeriod
@@ -16,6 +16,10 @@ $p = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
 echo $p-&gt;AsString( );
 
 
+
+#### Arguments
+* $representation **integer** - &lt;p&gt;how the output string should be formatted - defaults to self::Representation_DMY ( DMY
+notation). Can be set to Representation_MDY or Representation_SQL, too&lt;/p&gt;
 
 
 

@@ -1,11 +1,12 @@
 Method GetStrategySaturday( )
-===============
+-----
  public   integer libdatephp\cDateStrategy::GetStrategySaturday()
 
 * Namespace : libdatephp
 * Class name: cDateStrategySimpleInterval
 
 The method GetStrategySaturday( ) returns, what to do, if the algorithm encounters a saturday
+
 
 
 

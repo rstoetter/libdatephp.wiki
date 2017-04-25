@@ -1,5 +1,5 @@
 Method Month0( )
-===============
+-----
  public   string libdatephp\cDate::Month0()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dt = new cDate( 11, 23, 2016 );
 
 echo $dt-&gt;Month0(  );
+
 
 
 

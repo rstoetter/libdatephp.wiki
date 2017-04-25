@@ -1,6 +1,6 @@
 Method AddDays( )
-===============
- public   mixed libdatephp\cDate::AddDays()
+-----
+ public   mixed libdatephp\cDate::AddDays(integer $diff)
 
 * Namespace : libdatephp
 * Class name: cDate
@@ -16,6 +16,9 @@ $dt = new cDate( 11, 23, 2016 );
 $dt-&gt;AddDays( 12 )-&gt;AsSQL( );
 
 
+
+#### Arguments
+* $diff **integer** - &lt;p&gt;the number of days to add / subtract&lt;/p&gt;
 
 
 

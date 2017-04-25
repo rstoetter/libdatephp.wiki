@@ -1,5 +1,5 @@
 Method BOM( )
-===============
+-----
  public   \libdatephp\cDate libdatephp\cDate::BOM()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dt = new cDate( 11, 23, 2016 );
 
 echo $dt-&gt;BOM( )-&gt;AsSQL( );
+
 
 
 

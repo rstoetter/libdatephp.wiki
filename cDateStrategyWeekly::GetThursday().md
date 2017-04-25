@@ -1,6 +1,6 @@
 Method GetThursday( )
-===============
- public   mixed libdatephp\cDateStrategyWeekly::GetThursday()
+-----
+ public   mixed libdatephp\cDateStrategyWeekly::GetThursday($set)
 
 * Namespace : libdatephp
 * Class name: cDateStrategyWeekly
@@ -10,6 +10,9 @@ Method GetThursday( )
 
 
 
+
+#### Arguments
+* $set **mixed**
 
 
 

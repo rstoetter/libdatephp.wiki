@@ -1,6 +1,6 @@
 Method SetDate( )
-===============
- public   mixed libdatephp\cDate::SetDate()
+-----
+ public   mixed libdatephp\cDate::SetDate(integer $m, integer $d, integer $y)
 
 * Namespace : libdatephp
 * Class name: cDate
@@ -16,6 +16,11 @@ $dt = new cDate( 11, 23, 2016 );
 $dt-&gt;SetDate( 4, 21, 2012 );
 
 
+
+#### Arguments
+* $m **integer** - &lt;p&gt;the month [1..12]&lt;/p&gt;
+* $d **integer** - &lt;p&gt;the day [1..31]&lt;/p&gt;
+* $y **integer** - &lt;p&gt;the year&lt;/p&gt;
 
 
 

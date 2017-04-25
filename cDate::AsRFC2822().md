@@ -1,5 +1,5 @@
 Method AsRFC2822( )
-===============
+-----
  public   string libdatephp\cDate::AsRFC2822()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dt = new cDate( 11, 23, 2016 );
 
 echo $dt-&gt;AsRFC2822( );
+
 
 
 

@@ -1,5 +1,5 @@
 Method GoEOM( )
-===============
+-----
  public   mixed libdatephp\cDate::GoEOM()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dt = new cDate( 11, 23, 2016 );
 
 $dt-&gt;GoEOM( );
+
 
 
 

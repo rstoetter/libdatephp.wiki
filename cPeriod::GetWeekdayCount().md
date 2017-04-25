@@ -1,5 +1,5 @@
 Method GetWeekdayCount( )
-===============
+-----
  public   integer libdatephp\cPeriod::GetWeekdayCount()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $p = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
 
 echo $p-&gt;GetWeekdayCount( );
+
 
 
 

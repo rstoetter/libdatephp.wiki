@@ -1,6 +1,6 @@
 Method SameEnd( )
-===============
- public   boolean libdatephp\cPeriod::SameEnd()
+-----
+ public   boolean libdatephp\cPeriod::SameEnd(mixed $obj)
 
 * Namespace : libdatephp
 * Class name: cPeriod
@@ -17,6 +17,9 @@ $p2 = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 23, 2016 ) );
 if ( $p1-&gt;SameEnd( $p2 ) ) do_something( );
 
 
+
+#### Arguments
+* $obj **mixed** - &lt;p&gt;the other period of time or a cDate&lt;/p&gt;
 
 
 

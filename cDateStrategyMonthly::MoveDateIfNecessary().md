@@ -1,6 +1,6 @@
 Method MoveDateIfNecessary( )
-===============
- public   \libdatephp\cDate libdatephp\cDateStrategy::MoveDateIfNecessary()
+-----
+ public   \libdatephp\cDate libdatephp\cDateStrategy::MoveDateIfNecessary($date)
 
 * Namespace : libdatephp
 * Class name: cDateStrategyMonthly
@@ -22,6 +22,9 @@ STRATEGY_DIRECTION_FORWARD defines, that the calculated date should be placed on
 STRATEGY_DIRECTION_ABOLISH defines, that the calculated date should be abolished.
 
 
+
+#### Arguments
+* $date **mixed** - &lt;p&gt;cDate The date, which possibly has to be moved&lt;/p&gt;
 
 See also
 ----------

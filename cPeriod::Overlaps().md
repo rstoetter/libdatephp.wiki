@@ -1,6 +1,6 @@
 Method Overlaps( )
-===============
- public   boolean libdatephp\cPeriod::Overlaps()
+-----
+ public   boolean libdatephp\cPeriod::Overlaps(mixed $obj)
 
 * Namespace : libdatephp
 * Class name: cPeriod
@@ -18,6 +18,9 @@ $p2 = new cPeriod( new cDate( 11, 24, 2016 ), new cDate( 11, 27, 2016 ) );
 if ( $p1-&gt;Overlaps( $p2 ) ) do_something( );
 
 
+
+#### Arguments
+* $obj **mixed** - &lt;p&gt;the other period of time or a cDate&lt;/p&gt;
 
 
 

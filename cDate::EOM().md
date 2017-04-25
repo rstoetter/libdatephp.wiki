@@ -1,5 +1,5 @@
 Method EOM( )
-===============
+-----
  public   \libdatephp\cDate libdatephp\cDate::EOM()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dt = new cDate( 11, 23, 2016 );
 
 echo $dt-&gt;EOM( )-&gt;AsSQL( );
+
 
 
 

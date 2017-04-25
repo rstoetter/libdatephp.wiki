@@ -1,5 +1,5 @@
 Method SetToday( )
-===============
+-----
  public   mixed libdatephp\cDate::SetToday()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dt = new cDate( 11, 23, 2016 );
 
 $dt-&gt;SetToday( );
+
 
 
 

@@ -1,6 +1,6 @@
 Method cDateStrategySimpleDate( )
-===============
- public   mixed libdatephp\cDateStrategySimpleDate::cDateStrategySimpleDate()
+-----
+ public   mixed libdatephp\cDateStrategySimpleDate::cDateStrategySimpleDate($str)
 
 * Namespace : libdatephp
 * Class name: cDateStrategySimpleDate
@@ -10,6 +10,9 @@ Method cDateStrategySimpleDate( )
 
 
 
+
+#### Arguments
+* $str **mixed**
 
 
 

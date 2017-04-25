@@ -1,6 +1,6 @@
 Method SetOnFirst( )
-===============
- public   mixed libdatephp\cDateStrategyMonthlyFixed::SetOnFirst()
+-----
+ public   mixed libdatephp\cDateStrategyMonthlyFixed::SetOnFirst($set)
 
 * Namespace : libdatephp
 * Class name: cDateStrategyMonthlyFixed
@@ -10,6 +10,9 @@ Method SetOnFirst( )
 
 
 
+
+#### Arguments
+* $set **mixed**
 
 
 

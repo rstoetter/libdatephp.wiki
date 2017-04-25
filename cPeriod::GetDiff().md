@@ -1,5 +1,5 @@
 Method GetDiff( )
-===============
+-----
  public   integer libdatephp\cPeriod::GetDiff()
 
 * Namespace : libdatephp
@@ -15,6 +15,7 @@ use libdatephp;
 $p = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 25, 2016 ) );
 
 echo $p-&gt;GetDiff( );
+
 
 
 

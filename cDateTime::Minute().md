@@ -1,5 +1,5 @@
 Method Minute( )
-===============
+-----
  public   integer libdatephp\cDateTime::Minute()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dtm = new cDateTime( &#039;2016-12-22 05:00:00&#039; );
 
 echo $dtm-&gt;Minute( );
+
 
 
 

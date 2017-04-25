@@ -1,6 +1,6 @@
 Method __construct( )
-===============
- public   \libdatephp\cDateTime libdatephp\cDateTime::__construct()
+-----
+ public   \libdatephp\cDateTime libdatephp\cDateTime::__construct(mixed $p1, integer $p2, integer $p3, integer $p4, integer $p5, integer $p6)
 
 * Namespace : libdatephp
 * Class name: cDateTime
@@ -21,6 +21,14 @@ $dtm = new cDateTime( 11, 22, 2016, 5, 0, 0 );
  from a timestamp.
 
 
+
+#### Arguments
+* $p1 **mixed** - &lt;p&gt;can be an int as year or a timestamp, a cDateTime or a cDate or a string&lt;/p&gt;
+* $p2 **integer** - &lt;p&gt;the day or 0&lt;/p&gt;
+* $p3 **integer** - &lt;p&gt;the year or 0&lt;/p&gt;
+* $p4 **integer** - &lt;p&gt;the hour or 0&lt;/p&gt;
+* $p5 **integer** - &lt;p&gt;the minute or 0&lt;/p&gt;
+* $p6 **integer** - &lt;p&gt;the second or 0&lt;/p&gt;
 
 
 

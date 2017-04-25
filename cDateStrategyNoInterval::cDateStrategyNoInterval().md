@@ -1,6 +1,6 @@
 Method cDateStrategyNoInterval( )
-===============
- public   mixed libdatephp\cDateStrategyNoInterval::cDateStrategyNoInterval()
+-----
+ public   mixed libdatephp\cDateStrategyNoInterval::cDateStrategyNoInterval($str)
 
 * Namespace : libdatephp
 * Class name: cDateStrategyNoInterval
@@ -10,6 +10,9 @@ Method cDateStrategyNoInterval( )
 
 
 
+
+#### Arguments
+* $str **mixed**
 
 
 

@@ -1,6 +1,6 @@
 Method __construct( )
-===============
- public   \libdatephp\cDate libdatephp\cDate::__construct()
+-----
+ public   \libdatephp\cDate libdatephp\cDate::__construct(mixed $m, mixed $d, integer $y)
 
 * Namespace : libdatephp
 * Class name: cDate
@@ -32,6 +32,11 @@ Example:
  from a timestamp
 
 
+
+#### Arguments
+* $m **mixed** - &lt;p&gt;can be an int as month or a timestamp or a cDate&lt;/p&gt;
+* $d **mixed** - &lt;p&gt;can be a date or an int as day or a cDate&lt;/p&gt;
+* $y **integer** - &lt;p&gt;the year of the first date&lt;/p&gt;
 
 
 

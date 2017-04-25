@@ -1,9 +1,10 @@
 Method qsort_do( )
-===============
- private   mixed libdatephp\cDateStrategyNoInterval::qsort_do($a, $l, $r, $f)
+-----
+ private   mixed libdatephp\cDateStrategyNoInterval::qsort_do()
 
 * Namespace : libdatephp
 * Class name: cDateStrategyNoInterval
+
 
 
 

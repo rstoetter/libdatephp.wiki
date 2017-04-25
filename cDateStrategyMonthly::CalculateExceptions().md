@@ -1,6 +1,6 @@
 Method CalculateExceptions( )
-===============
- public   mixed libdatephp\cDateStrategyMonthly::CalculateExceptions()
+-----
+ public   mixed libdatephp\cDateStrategyMonthly::CalculateExceptions($year)
 
 * Namespace : libdatephp
 * Class name: cDateStrategyMonthly
@@ -10,6 +10,9 @@ Method CalculateExceptions( )
 
 
 
+
+#### Arguments
+* $year **mixed**
 
 
 

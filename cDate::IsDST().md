@@ -1,5 +1,5 @@
 Method IsDST( )
-===============
+-----
  public   boolean libdatephp\cDate::IsDST()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dt = new cDate( 11, 23, 2016 );
 
 if ( $dt-&gt;IsDST( ) ) do_someting( );
+
 
 
 

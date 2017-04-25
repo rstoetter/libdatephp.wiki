@@ -1,6 +1,6 @@
 Method FromMDY( )
-===============
- public   mixed libdatephp\cDate::FromMDY()
+-----
+ public   mixed libdatephp\cDate::FromMDY($str)
 
 * Namespace : libdatephp
 * Class name: cDate
@@ -16,6 +16,9 @@ $dt = new cDate( 11, 23, 2016 );
 $dt-&gt;FromMDY( &#039;12-22-2016&#039; );
 
 
+
+#### Arguments
+* $str **mixed** - &lt;p&gt;string the MDY string&lt;/p&gt;
 
 
 

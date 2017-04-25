@@ -24,15 +24,7 @@ constants of class cPeriod
 - [[cPeriod::Representation_SQL]] 
 
 
-properties of class cPeriod
-----------
 
-
-
--   [[cPeriod::$oEnd]]
-
-
--   [[cPeriod::$oStart]]
 
 
 
@@ -42,32 +34,32 @@ methods of class cPeriod
 
 - [[cPeriod::AddMonths()]]
 
- public   mixed libdatephp\cPeriod::AddMonths()
+ public   mixed libdatephp\cPeriod::AddMonths(integer $i)
 
 
 - [[cPeriod::AddWeeks()]]
 
- public   mixed libdatephp\cPeriod::AddWeeks()
+ public   mixed libdatephp\cPeriod::AddWeeks(integer $i)
 
 
 - [[cPeriod::AddYears()]]
 
- public   mixed libdatephp\cPeriod::AddYears()
+ public   mixed libdatephp\cPeriod::AddYears(integer $i)
 
 
 - [[cPeriod::Adjust()]]
 
- public   mixed libdatephp\cPeriod::Adjust()
+ public   mixed libdatephp\cPeriod::Adjust(mixed $p)
 
 
 - [[cPeriod::AsString()]]
 
- public   string libdatephp\cPeriod::AsString()
+ public   string libdatephp\cPeriod::AsString(integer $representation)
 
 
 - [[cPeriod::Contains()]]
 
- public   boolean libdatephp\cPeriod::Contains()
+ public   boolean libdatephp\cPeriod::Contains(mixed $obj)
 
 
 - [[cPeriod::Dec()]]
@@ -77,22 +69,22 @@ methods of class cPeriod
 
 - [[cPeriod::EndsAfter()]]
 
- public   boolean libdatephp\cPeriod::EndsAfter()
+ public   boolean libdatephp\cPeriod::EndsAfter(mixed $obj)
 
 
 - [[cPeriod::EndsBefore()]]
 
- public   boolean libdatephp\cPeriod::EndsBefore()
+ public   boolean libdatephp\cPeriod::EndsBefore(mixed $obj)
 
 
 - [[cPeriod::ForEachDate()]]
 
- public   mixed libdatephp\cPeriod::ForEachDate()
+ public   mixed libdatephp\cPeriod::ForEachDate(string $func)
 
 
 - [[cPeriod::ForEachWeekday()]]
 
- public   mixed libdatephp\cPeriod::ForEachWeekday()
+ public   mixed libdatephp\cPeriod::ForEachWeekday(string $func)
 
 
 - [[cPeriod::GetDiff()]]
@@ -117,7 +109,7 @@ methods of class cPeriod
 
 - [[cPeriod::GetN()]]
 
- public   \libdatephp\cDate libdatephp\cPeriod::GetN()
+ public   \libdatephp\cDate libdatephp\cPeriod::GetN(integer $n)
 
 
 - [[cPeriod::GetWeekdayCount()]]
@@ -207,7 +199,7 @@ methods of class cPeriod
 
 - [[cPeriod::Overlaps()]]
 
- public   boolean libdatephp\cPeriod::Overlaps()
+ public   boolean libdatephp\cPeriod::Overlaps(mixed $obj)
 
 
 - [[cPeriod::PassedMonths()]]
@@ -232,42 +224,42 @@ methods of class cPeriod
 
 - [[cPeriod::PrintOn()]]
 
- public   mixed libdatephp\cPeriod::PrintOn()
+ public   mixed libdatephp\cPeriod::PrintOn(resource $fptr)
 
 
 - [[cPeriod::SameEnd()]]
 
- public   boolean libdatephp\cPeriod::SameEnd()
+ public   boolean libdatephp\cPeriod::SameEnd(mixed $obj)
 
 
 - [[cPeriod::SameStart()]]
 
- public   boolean libdatephp\cPeriod::SameStart()
+ public   boolean libdatephp\cPeriod::SameStart(mixed $obj)
 
 
 - [[cPeriod::ScanFrom()]]
 
- public   mixed libdatephp\cPeriod::ScanFrom()
+ public   mixed libdatephp\cPeriod::ScanFrom(resource $fptr)
 
 
 - [[cPeriod::Set()]]
 
- public   mixed libdatephp\cPeriod::Set()
+ public   mixed libdatephp\cPeriod::Set(\libdatephp\cDate $oFirst, \libdatephp\cDate $oLast)
 
 
 - [[cPeriod::SetFirst()]]
 
- public   mixed libdatephp\cPeriod::SetFirst()
+ public   mixed libdatephp\cPeriod::SetFirst(\libdatephp\cDate $oFirst)
 
 
 - [[cPeriod::SetLast()]]
 
- public   mixed libdatephp\cPeriod::SetLast()
+ public   mixed libdatephp\cPeriod::SetLast($oLast)
 
 
 - [[cPeriod::SetLen()]]
 
- public   mixed libdatephp\cPeriod::SetLen()
+ public   mixed libdatephp\cPeriod::SetLen(integer $len)
 
 
 - [[cPeriod::SetToday()]]
@@ -277,20 +269,20 @@ methods of class cPeriod
 
 - [[cPeriod::Skip()]]
 
- public   mixed libdatephp\cPeriod::Skip()
+ public   mixed libdatephp\cPeriod::Skip(integer $i)
 
 
 - [[cPeriod::StartsAfter()]]
 
- public   boolean libdatephp\cPeriod::StartsAfter()
+ public   boolean libdatephp\cPeriod::StartsAfter(mixed $obj)
 
 
 - [[cPeriod::StartsBefore()]]
 
- public   boolean libdatephp\cPeriod::StartsBefore()
+ public   boolean libdatephp\cPeriod::StartsBefore(mixed $obj)
 
 
 - [[cPeriod::__construct()]]
 
- public   \libdatephp\cPeriod libdatephp\cPeriod::__construct()
+ public   \libdatephp\cPeriod libdatephp\cPeriod::__construct(mixed $a, mixed $b, integer $c, integer $d, integer $e, integer $f)
 

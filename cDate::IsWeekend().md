@@ -1,5 +1,5 @@
 Method IsWeekend( )
-===============
+-----
  public   boolean libdatephp\cDate::IsWeekend()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dt = new cDate( 11, 23, 2016 );
 
 if ( $dt-&gt;IsWeekend( ) ) do_someting( );
+
 
 
 

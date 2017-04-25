@@ -1,6 +1,6 @@
 Method SetOct( )
-===============
- public   mixed libdatephp\cDateStrategyMonthly::SetOct()
+-----
+ public   mixed libdatephp\cDateStrategyMonthly::SetOct($set)
 
 * Namespace : libdatephp
 * Class name: cDateStrategyMonthly
@@ -10,6 +10,9 @@ Method SetOct( )
 
 
 
+
+#### Arguments
+* $set **mixed**
 
 
 

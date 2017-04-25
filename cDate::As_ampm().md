@@ -1,5 +1,5 @@
 Method As_ampm( )
-===============
+-----
  public   string libdatephp\cDate::As_ampm()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dt = new cDate( 11, 23, 2016 );
 
 echo $dt-&gt;As_ampm( );
+
 
 
 

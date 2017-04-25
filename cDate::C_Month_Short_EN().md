@@ -1,5 +1,5 @@
 Method C_Month_Short_EN( )
-===============
+-----
  public   string libdatephp\cDate::C_Month_Short_EN()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dt = new cDate( 11, 23, 2016 );
 
 echo $dt-&gt;C_Month_Short_EN( );
+
 
 
 

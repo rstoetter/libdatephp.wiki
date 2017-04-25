@@ -1,5 +1,5 @@
 Method C_Weekday_Long_EN( )
-===============
+-----
  public   string libdatephp\cDate::C_Weekday_Long_EN()
 
 * Namespace : libdatephp
@@ -14,6 +14,7 @@ use libdatephp;
 $dt = new cDate( 11, 23, 2016 );
 
 echo $dt-&gt;C_Weekday_Long_EN( );
+
 
 
 

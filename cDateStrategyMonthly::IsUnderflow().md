@@ -1,11 +1,12 @@
 Method IsUnderflow( )
-===============
- protected   boolean libdatephp\cDateStrategy::IsUnderflow($dt)
+-----
+ protected   boolean libdatephp\cDateStrategy::IsUnderflow()
 
 * Namespace : libdatephp
 * Class name: cDateStrategyMonthly
 
 The method IsUnderflow( ) returns true, when the cDate $dt is lesser than the starting date
+
 
 
 

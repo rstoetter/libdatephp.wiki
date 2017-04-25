@@ -1,11 +1,12 @@
 Method GetStrategyImpossible( )
-===============
+-----
  public   integer libdatephp\cDateStrategy::GetStrategyImpossible()
 
 * Namespace : libdatephp
 * Class name: cDateStrategyMonthly
 
 The method GetStrategyImpossible( ) returns, what to do, if the algorithm encounters an impossible situation.
+
 
 
 

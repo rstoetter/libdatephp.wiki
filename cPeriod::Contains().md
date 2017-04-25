@@ -1,6 +1,6 @@
 Method Contains( )
-===============
- public   boolean libdatephp\cPeriod::Contains()
+-----
+ public   boolean libdatephp\cPeriod::Contains(mixed $obj)
 
 * Namespace : libdatephp
 * Class name: cPeriod
@@ -17,6 +17,9 @@ $p2 = new cPeriod( new cDate( 11, 23, 2016 ), new cDate( 11, 23, 2016 ) );
 if ( $p1-&gt;Contains( $p2 ) ) do_something( );
 
 
+
+#### Arguments
+* $obj **mixed** - &lt;p&gt;the other period of time or a cDate&lt;/p&gt;
 
 
 

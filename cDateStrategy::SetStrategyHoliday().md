@@ -1,7 +1,6 @@
-<<<<<<< HEAD
 Method SetStrategyHoliday( )
-===============
- public   mixed libdatephp\cDateStrategy::SetStrategyHoliday()
+-----
+ public   mixed libdatephp\cDateStrategy::SetStrategyHoliday(integer $direction)
 
 * Namespace : libdatephp
 * Class name: cDateStrategy
@@ -11,6 +10,9 @@ The method SetStrategyHoliday( ) controls, what to do if the algorithm encounter
 
 
 
+
+#### Arguments
+* $direction **integer** - &lt;p&gt;the way, how to calculate. Defaults to STRATEGY_DIRECTION_LEAVE&lt;/p&gt;
 
 See also
 ----------
@@ -30,13 +32,3 @@ See also
 - [[cDateStrategy::STRATEGY_DIRECTION_BACKWARD]]
 - [[cDateStrategy::STRATEGY_DIRECTION_FORWARD]]
 - [[cDateStrategy::STRATEGY_DIRECTION_LEAVE]]
-=======
-SetStrategyHoliday(integer  $direction = self::STRATEGY_DIRECTION_LEAVE) 
-
-The method SetStrategyHoliday( ) controls, what to do if the algorithm encounters a holiday
-
-## Parameters
-
-integer	$direction	
-the way, how to calculate. Defaults to STRATEGY_DIRECTION_LEAVE
->>>>>>> 5cfa67080da6e3e78b002cd28358d7b6c89dddb8
