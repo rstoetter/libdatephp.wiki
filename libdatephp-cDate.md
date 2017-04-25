@@ -1,5 +1,5 @@
 libdatephp\cDate
-===============
+-------
 
 
 * Class name: cDate
@@ -12,7 +12,7 @@ cDate represents a single date
 
 
 
-constants of class cDate
+## constants of class cDate
 ----------
 
 
@@ -40,7 +40,7 @@ constants of class cDate
 
 
 
-methods of class cDate
+## methods of class cDate
 -------
 
 
