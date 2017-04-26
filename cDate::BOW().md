@@ -3,7 +3,7 @@ Method BOW( )
  public   \libdatephp\cDate libdatephp\cDate::BOW()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 BOW() aka &quot;bottom of week&quot; returns the cDate value of the day which is the first day ( sunday ) of the week the managed date is in
 

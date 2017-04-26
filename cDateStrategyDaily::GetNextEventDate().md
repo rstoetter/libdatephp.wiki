@@ -1,9 +1,9 @@
 Method GetNextEventDate( )
 -----
- public   \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate($obj_date_start, $is_first_date)
+ public   \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate()
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyDaily](libdatephp::cDateStrategyDaily.md)
+* Class name: [cDateStrategyDaily](libdatephp-cDateStrategyDaily.md)
 
 The method GetNextEventDate( ) returns a cDate, if
 
@@ -11,9 +11,6 @@ The method GetNextEventDate( ) returns a cDate, if
 
 
 
-#### Arguments
-* $obj_date_start **mixed** - &lt;p&gt;cDate The date, from which the calculation should start&lt;/p&gt;
-* $is_first_date **mixed** - &lt;p&gt;bool true, if $obj_date_start is the first one out of a series. If it is true, and the starting date of the managed period of time is the same as $obj_date_start, the the starting date will be returned by the method. $is_first_date defaults to true&lt;/p&gt;
 
 See also
 ----------

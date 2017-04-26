@@ -1,9 +1,9 @@
 Method SetLanguage( )
 -----
- public   mixed libdatephp\cDateStrategy::SetLanguage($language)
+ public   mixed libdatephp\cDateStrategy::SetLanguage()
 
 * Namespace : libdatephp
-* Class name: [cDateStrategy](libdatephp::cDateStrategy.md)
+* Class name: [cDateStrategy](libdatephp-cDateStrategy.md)
 
 The static method SetLanguage( ) sets the language, in which the algorithm should interact
 
@@ -11,8 +11,6 @@ The static method SetLanguage( ) sets the language, in which the algorithm shoul
 
 
 
-#### Arguments
-* $language **mixed** - &lt;p&gt;string the language for messages. (&#039;de_de&#039;, &#039;en_en&#039; or &#039;fr_fr&#039;).&lt;/p&gt;
 
 
 

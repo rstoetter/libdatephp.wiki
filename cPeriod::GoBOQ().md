@@ -3,7 +3,7 @@ Method GoBOQ( )
  public   mixed libdatephp\cPeriod::GoBOQ()
 
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp::cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod.md)
 
 GoBOQ() moves the whole managed period of time to the beginning of the quarter (the first of the month ) of the
 starting date. Starting and ending date are changed  and the length of the period of time will be kept.

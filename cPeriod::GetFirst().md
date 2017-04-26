@@ -3,7 +3,7 @@ Method GetFirst( )
  public   \libdatephp\cDate libdatephp\cPeriod::GetFirst()
 
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp::cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod.md)
 
 GetFirst() returns the starting date of the period of time
 

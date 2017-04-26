@@ -3,7 +3,7 @@ Method IsLeapYear( )
  public   boolean libdatephp\cDate::IsLeapYear()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 IsLeapYear() returns true, if the date is a leap year.
 

@@ -1,9 +1,9 @@
 Method cDateStrategyNoInterval( )
 -----
- public   mixed libdatephp\cDateStrategyNoInterval::cDateStrategyNoInterval($str)
+ public   mixed libdatephp\cDateStrategyNoInterval::cDateStrategyNoInterval()
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyNoInterval](libdatephp::cDateStrategyNoInterval.md)
+* Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval.md)
 
 
 
@@ -11,8 +11,6 @@ Method cDateStrategyNoInterval( )
 
 
 
-#### Arguments
-* $str **mixed**
 
 
 

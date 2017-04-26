@@ -3,7 +3,7 @@ Method C_Month_Short_EN( )
  public   string libdatephp\cDate::C_Month_Short_EN()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 C_Month_Short_EN() returns the English short string representation of the name of the month
 

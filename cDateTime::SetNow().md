@@ -3,7 +3,7 @@ Method SetNow( )
  public   mixed libdatephp\cDateTime::SetNow()
 
 * Namespace : libdatephp
-* Class name: [cDateTime](libdatephp::cDateTime.md)
+* Class name: [cDateTime](libdatephp-cDateTime.md)
 
 sets the timestamp to the actual point of time.
 

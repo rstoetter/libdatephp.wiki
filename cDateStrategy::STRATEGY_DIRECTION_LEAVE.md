@@ -1,9 +1,9 @@
-Constant STRATEGY_DIRECTION_LEAVE( )
+Constant STRATEGY_DIRECTION_LEAVE
 ===============
     const STRATEGY_DIRECTION_LEAVE = 0
 
 * Namespace : libdatephp
-* Class name: [cDateStrategy](libdatephp::cDateStrategy.md)
+* Class name: [cDateStrategy](libdatephp-cDateStrategy.md)
 
 The STRATEGY_DIRECTION_XXX constants control the behaviour of the algorithm, when certain situations take place.
 

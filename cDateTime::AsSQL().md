@@ -3,7 +3,7 @@ Method AsSQL( )
  public   string libdatephp\cDateTime::AsSQL()
 
 * Namespace : libdatephp
-* Class name: [cDateTime](libdatephp::cDateTime.md)
+* Class name: [cDateTime](libdatephp-cDateTime.md)
 
 AsSQL( ) returns the timestamp as a string in year-month-day notation
 

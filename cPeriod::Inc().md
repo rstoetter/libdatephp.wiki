@@ -3,7 +3,7 @@ Method Inc( )
  public   mixed libdatephp\cPeriod::Inc()
 
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp::cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod.md)
 
 Inc() increases the boundaries for 1 day. Starting date and ending date are moved
 

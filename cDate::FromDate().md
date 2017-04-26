@@ -1,9 +1,9 @@
 Method FromDate( )
 -----
- public   mixed libdatephp\cDate::FromDate($obj)
+ public   mixed libdatephp\cDate::FromDate()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 FromDate() sets the internal day according to another cDate
 
@@ -17,8 +17,6 @@ $dt-&gt;FromDate( new cDate( 1, 11, 2014 ) );
 
 
 
-#### Arguments
-* $obj **mixed** - &lt;p&gt;cDate the cDate to copy from&lt;/p&gt;
 
 
 

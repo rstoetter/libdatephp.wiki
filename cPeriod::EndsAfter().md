@@ -1,9 +1,9 @@
 Method EndsAfter( )
 -----
- public   boolean libdatephp\cPeriod::EndsAfter(mixed $obj)
+ public   boolean libdatephp\cPeriod::EndsAfter()
 
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp::cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod.md)
 
 EndsAfter() returns true, if $obj ends before the starting date of the internal representation
 
@@ -18,8 +18,6 @@ if ( $p1-&gt;EndsAfter( $p2 ) ) do_something( );
 
 
 
-#### Arguments
-* $obj **mixed** - &lt;p&gt;the other period of time or a cDate&lt;/p&gt;
 
 
 

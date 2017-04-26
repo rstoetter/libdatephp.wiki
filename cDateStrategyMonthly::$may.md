@@ -1,9 +1,9 @@
-Property $may( )
+Property $may
 ===============
  protected   protected mixed $may
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
+* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
 
 
 

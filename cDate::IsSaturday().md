@@ -3,7 +3,7 @@ Method IsSaturday( )
  public   boolean libdatephp\cDate::IsSaturday()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 IsSaturday() returns true, if the date is a saturday
 

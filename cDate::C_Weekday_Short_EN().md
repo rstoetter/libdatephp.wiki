@@ -3,7 +3,7 @@ Method C_Weekday_Short_EN( )
  public   string libdatephp\cDate::C_Weekday_Short_EN()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 C_Weekday_Short_EN() returns the English short string representation of the date
 

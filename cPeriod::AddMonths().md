@@ -1,9 +1,9 @@
 Method AddMonths( )
 -----
- public   mixed libdatephp\cPeriod::AddMonths(integer $i)
+ public   mixed libdatephp\cPeriod::AddMonths()
 
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp::cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod.md)
 
 AddMonths() adds $i months to the boundaries. Starting date and ending date are moved
 
@@ -17,8 +17,6 @@ echo $p1-&gt;AddMonths( 3 );
 
 
 
-#### Arguments
-* $i **integer** - &lt;p&gt;how much months the managed period of time should be moved, can be negative. $i defaults to 1&lt;/p&gt;
 
 
 

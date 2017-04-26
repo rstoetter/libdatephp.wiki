@@ -1,9 +1,9 @@
-Property $feb( )
+Property $feb
 ===============
  protected   protected mixed $feb
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
+* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
 
 
 

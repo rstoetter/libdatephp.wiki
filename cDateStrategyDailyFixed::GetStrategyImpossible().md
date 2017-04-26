@@ -3,7 +3,7 @@ Method GetStrategyImpossible( )
  public   integer libdatephp\cDateStrategy::GetStrategyImpossible()
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyDailyFixed](libdatephp::cDateStrategyDailyFixed.md)
+* Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed.md)
 
 The method GetStrategyImpossible( ) returns, what to do, if the algorithm encounters an impossible situation.
 

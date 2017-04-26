@@ -1,9 +1,9 @@
 Method Overlaps( )
 -----
- public   boolean libdatephp\cPeriod::Overlaps(mixed $obj)
+ public   boolean libdatephp\cPeriod::Overlaps()
 
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp::cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod.md)
 
 Overlaps() returns true, if $obj overlaps of the managed period of time. Overlapping means, that a part of $obj
 lies within the boundaries of the managed period of time
@@ -19,8 +19,6 @@ if ( $p1-&gt;Overlaps( $p2 ) ) do_something( );
 
 
 
-#### Arguments
-* $obj **mixed** - &lt;p&gt;the other period of time or a cDate&lt;/p&gt;
 
 
 

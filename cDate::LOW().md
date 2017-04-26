@@ -3,7 +3,7 @@ Method LOW( )
  public   integer libdatephp\cDate::LOW()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 LOW( ) aka &quot;Length of week&quot; returns the number of adys in a week ( seven days )
 

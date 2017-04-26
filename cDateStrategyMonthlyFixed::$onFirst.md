@@ -1,9 +1,9 @@
-Property $onFirst( )
+Property $onFirst
 ===============
  protected   protected mixed $onFirst
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthlyFixed](libdatephp::cDateStrategyMonthlyFixed.md)
+* Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed.md)
 
 
 

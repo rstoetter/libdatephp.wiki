@@ -3,7 +3,7 @@ Method AsRFC2822( )
  public   string libdatephp\cDate::AsRFC2822()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 AsRFC2822() returns the RFC representation of the date
 

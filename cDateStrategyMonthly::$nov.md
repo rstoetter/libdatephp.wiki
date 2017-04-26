@@ -1,9 +1,9 @@
-Property $nov( )
+Property $nov
 ===============
  protected   protected mixed $nov
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
+* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
 
 
 

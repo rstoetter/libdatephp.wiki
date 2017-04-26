@@ -1,9 +1,9 @@
 Method FromDateTime( )
 -----
- public   mixed libdatephp\cDateTime::FromDateTime(\libdatephp\cDateTime $dt)
+ public   mixed libdatephp\cDateTime::FromDateTime()
 
 * Namespace : libdatephp
-* Class name: [cDateTime](libdatephp::cDateTime.md)
+* Class name: [cDateTime](libdatephp-cDateTime.md)
 
 FromDateTime() sets the timestamp to the value represented by the datetime value
 
@@ -17,8 +17,6 @@ $dtm2 = new cDateTime( $dtm1 );
 
 
 
-#### Arguments
-* $dt **[libdatephp\cDateTime](libdatephp-cDateTime.md)** - &lt;p&gt;a cDateTime value&lt;/p&gt;
 
 
 

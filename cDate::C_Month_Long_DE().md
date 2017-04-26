@@ -3,7 +3,7 @@ Method C_Month_Long_DE( )
  public   string libdatephp\cDate::C_Month_Long_DE()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 C_Month_Long_DE() returns the German long string representation of the name of the month
 

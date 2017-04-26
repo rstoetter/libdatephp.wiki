@@ -1,9 +1,9 @@
-Constant STRATEGY_DIRECTION_ABOLISH( )
+Constant STRATEGY_DIRECTION_ABOLISH
 ===============
     const STRATEGY_DIRECTION_ABOLISH = 3
 
 * Namespace : libdatephp
-* Class name: [cDateStrategySimpleDate](libdatephp::cDateStrategySimpleDate.md)
+* Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate.md)
 
 The STRATEGY_DIRECTION_XXX constants control the behaviour of the algorithm, when certain situations take place.
 

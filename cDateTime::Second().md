@@ -3,7 +3,7 @@ Method Second( )
  public   integer libdatephp\cDateTime::Second()
 
 * Namespace : libdatephp
-* Class name: [cDateTime](libdatephp::cDateTime.md)
+* Class name: [cDateTime](libdatephp-cDateTime.md)
 
 Second( ) returns the seconds part of the timestamp
 

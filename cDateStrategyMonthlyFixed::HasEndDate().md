@@ -3,7 +3,7 @@ Method HasEndDate( )
  public   boolean libdatephp\cDateStrategy::HasEndDate()
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthlyFixed](libdatephp::cDateStrategyMonthlyFixed.md)
+* Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed.md)
 
 The method HasEndDate( ) returns true, if the ending date is not null
 

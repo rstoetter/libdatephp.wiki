@@ -1,9 +1,9 @@
-Property $d22( )
+Property $d22
 ===============
  protected   protected mixed $d22
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
+* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
 
 
 

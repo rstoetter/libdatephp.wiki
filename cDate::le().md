@@ -1,9 +1,9 @@
 Method le( )
 -----
- public   boolean libdatephp\cDate::le(mixed $cmp)
+ public   boolean libdatephp\cDate::le()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 le() aka &quot;lesser equal&quot; returns true, if the date is the same as $cmp or comes before $cmp
 
@@ -17,8 +17,6 @@ if ( $dt-&gt;le( cDate( ) ) ) do_someting( );
 
 
 
-#### Arguments
-* $cmp **mixed** - &lt;p&gt;timestamp or cDate&lt;/p&gt;
 
 
 

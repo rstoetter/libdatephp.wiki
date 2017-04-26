@@ -3,7 +3,7 @@ Method Quarter( )
  public   integer libdatephp\cDate::Quarter()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 Quarter() returns the quarter of the year the date belongs to. Same as NOQ( )
 

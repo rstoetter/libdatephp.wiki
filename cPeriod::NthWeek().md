@@ -3,7 +3,7 @@ Method NthWeek( )
  public   integer libdatephp\cPeriod::NthWeek()
 
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp::cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod.md)
 
 NthWeek() returns the number of the week the ending date is calculated from the beginning of the period of time
 

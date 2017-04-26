@@ -1,9 +1,9 @@
-Property $daysPeriod( )
+Property $daysPeriod
 ===============
  protected   protected mixed $daysPeriod
 
 * Namespace : libdatephp
-* Class name: [cDateStrategySimpleInterval](libdatephp::cDateStrategySimpleInterval.md)
+* Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval.md)
 
 
 

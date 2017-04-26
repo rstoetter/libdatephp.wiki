@@ -3,7 +3,7 @@ Method PassedWeeks( )
  public   integer libdatephp\cPeriod::PassedWeeks()
 
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp::cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod.md)
 
 PassedWeeks() returns the full (!) weeks between starting date and ending date
 

@@ -1,9 +1,9 @@
 Method PrintOn( )
 -----
- public   mixed libdatephp\cDate::PrintOn(resource $fptr)
+ public   mixed libdatephp\cDate::PrintOn()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 PrintOn( ) prints the managed date to a file handle - serializing
 
@@ -19,8 +19,6 @@ $dt-&gt;PrintOn( $fh );
 
 
 
-#### Arguments
-* $fptr **resource** - &lt;p&gt;the file handle of the file to write to&lt;/p&gt;
 
 
 

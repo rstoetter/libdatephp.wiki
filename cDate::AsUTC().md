@@ -3,7 +3,7 @@ Method AsUTC( )
  public   string libdatephp\cDate::AsUTC()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 AsUTC() returns the UTC representation of the date - with an offset of the timezone in seconds
 

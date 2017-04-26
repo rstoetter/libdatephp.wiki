@@ -3,7 +3,7 @@ Method InSeptember( )
  public   boolean libdatephp\cDate::InSeptember()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 InSeptember() returns true, if the date lies in a September
 

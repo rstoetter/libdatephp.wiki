@@ -3,7 +3,7 @@ Method EOQ( )
  public   \libdatephp\cDate libdatephp\cDate::EOQ()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 EOQ() aka &quot;bottom of quarter&quot; returns the cDate value of the day which is the last day of the quarter the managed date is in
 

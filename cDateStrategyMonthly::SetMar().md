@@ -1,9 +1,9 @@
 Method SetMar( )
 -----
- public   mixed libdatephp\cDateStrategyMonthly::SetMar($set)
+ public   mixed libdatephp\cDateStrategyMonthly::SetMar()
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
+* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
 
 
 
@@ -11,8 +11,6 @@ Method SetMar( )
 
 
 
-#### Arguments
-* $set **mixed**
 
 
 

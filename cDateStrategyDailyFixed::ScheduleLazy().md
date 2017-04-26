@@ -1,9 +1,9 @@
 Method ScheduleLazy( )
 -----
- private   void libdatephp\cDateStrategyDailyFixed::ScheduleLazy()
+ private   void libdatephp\cDateStrategyDailyFixed::ScheduleLazy(\libdatephp\cDate $date_test, \libdatephp\cDate $date_start, integer $direction)
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyDailyFixed](libdatephp::cDateStrategyDailyFixed.md)
+* Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed.md)
 
 The private method ScheduleLazy( ) returns an event without caring for special situations
 
@@ -11,6 +11,10 @@ The private method ScheduleLazy( ) returns an event without caring for special s
 
 
 
+#### Arguments
+* $date_test **[libdatephp\cDate](libdatephp-cDate.md)** - &lt;p&gt;returns the calculated event date, the calculation did not mention special situations.&lt;/p&gt;
+* $date_start **[libdatephp\cDate](libdatephp-cDate.md)** - &lt;p&gt;the date to start with&lt;/p&gt;
+* $direction **integer** - &lt;p&gt;returns the calculated event date, the calculation did not mention special situations.&lt;/p&gt;
 
 
 

@@ -3,7 +3,7 @@ Method Dec( )
  public   mixed libdatephp\cPeriod::Dec()
 
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp::cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod.md)
 
 Dec() decreases the boundaries for 1 day. Starting date and ending date are moved
 

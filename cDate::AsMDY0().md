@@ -3,7 +3,7 @@ Method AsMDY0( )
  public   string libdatephp\cDate::AsMDY0()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 AsMDY0() returns the MDY (month, day, year) representation of the date with leading zeroes
 

@@ -1,9 +1,9 @@
 Method SetEndDate( )
 -----
- public   mixed libdatephp\cDateStrategy::SetEndDate($obj_date)
+ public   mixed libdatephp\cDateStrategy::SetEndDate()
 
 * Namespace : libdatephp
-* Class name: [cDateStrategySimpleDate](libdatephp::cDateStrategySimpleDate.md)
+* Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate.md)
 
 The method SetEndDate( ) sets the date, where the calculations should stop. It is null, then there is no stop date.
 
@@ -11,8 +11,6 @@ The method SetEndDate( ) sets the date, where the calculations should stop. It i
 
 
 
-#### Arguments
-* $obj_date **mixed** - &lt;p&gt;cDate the end date for the calculations&lt;/p&gt;
 
 
 

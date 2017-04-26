@@ -1,9 +1,9 @@
 Method SetStrategySunday( )
 -----
- public   mixed libdatephp\cDateStrategy::SetStrategySunday(integer $direction)
+ public   mixed libdatephp\cDateStrategy::SetStrategySunday()
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyWeekly](libdatephp::cDateStrategyWeekly.md)
+* Class name: [cDateStrategyWeekly](libdatephp-cDateStrategyWeekly.md)
 
 The method SetStrategySunday( ) controls, what to do if the algorithm encounters a sunday
 
@@ -11,8 +11,6 @@ The method SetStrategySunday( ) controls, what to do if the algorithm encounters
 
 
 
-#### Arguments
-* $direction **integer** - &lt;p&gt;the way, how to calculate. Defaults to STRATEGY_DIRECTION_LEAVE&lt;/p&gt;
 
 See also
 ----------

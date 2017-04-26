@@ -1,9 +1,9 @@
-Property $m_a_celebrities( )
+Property $m_a_celebrities
 ===============
  public  static   public array $m_a_celebrities = array()
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyDaily](libdatephp::cDateStrategyDaily.md)
+* Class name: [cDateStrategyDaily](libdatephp-cDateStrategyDaily.md)
 
 The STATIC member variable m_a_celebrities is an array consisting of cDate variables, which are used to identify celebrities
 

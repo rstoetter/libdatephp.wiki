@@ -1,9 +1,9 @@
 Method SkipDays( )
 -----
- public   mixed libdatephp\cDateTime::SkipDays(integer $days)
+ public   mixed libdatephp\cDateTime::SkipDays()
 
 * Namespace : libdatephp
-* Class name: [cDateTime](libdatephp::cDateTime.md)
+* Class name: [cDateTime](libdatephp-cDateTime.md)
 
 SkipDays( ) adds $days days to the timestamp
 
@@ -17,8 +17,6 @@ $dtm-&gt;SkipDays( 14 );
 
 
 
-#### Arguments
-* $days **integer** - &lt;p&gt;the number of days to add / subtract from the timestamp&lt;/p&gt;
 
 
 

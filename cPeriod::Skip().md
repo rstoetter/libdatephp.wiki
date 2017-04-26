@@ -1,9 +1,9 @@
 Method Skip( )
 -----
- public   mixed libdatephp\cPeriod::Skip(integer $i)
+ public   mixed libdatephp\cPeriod::Skip()
 
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp::cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod.md)
 
 Skip() moves the boundaries for $i days. Starting date and ending date are moved
 
@@ -17,8 +17,6 @@ echo $p1-&gt;Skip( -14 );
 
 
 
-#### Arguments
-* $i **integer** - &lt;p&gt;how much days the managed period of time should be moved, can be negative. $i defaults to 1 day&lt;/p&gt;
 
 
 

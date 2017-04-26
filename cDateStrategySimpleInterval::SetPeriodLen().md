@@ -1,9 +1,9 @@
 Method SetPeriodLen( )
 -----
- public   mixed libdatephp\cDateStrategySimpleInterval::SetPeriodLen($days)
+ public   mixed libdatephp\cDateStrategySimpleInterval::SetPeriodLen()
 
 * Namespace : libdatephp
-* Class name: [cDateStrategySimpleInterval](libdatephp::cDateStrategySimpleInterval.md)
+* Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval.md)
 
 
 
@@ -11,8 +11,6 @@ Method SetPeriodLen( )
 
 
 
-#### Arguments
-* $days **mixed**
 
 
 

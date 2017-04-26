@@ -3,7 +3,7 @@ Method IsFriday( )
  public   boolean libdatephp\cDate::IsFriday()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 IsFriday() returns true, if the date is a friday
 

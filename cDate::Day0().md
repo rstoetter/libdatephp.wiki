@@ -3,7 +3,7 @@ Method Day0( )
  public   string libdatephp\cDate::Day0()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 Day0() returns the day part of the date with leading zeroes
 

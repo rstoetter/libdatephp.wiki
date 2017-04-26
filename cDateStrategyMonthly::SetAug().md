@@ -1,9 +1,9 @@
 Method SetAug( )
 -----
- public   mixed libdatephp\cDateStrategyMonthly::SetAug($set)
+ public   mixed libdatephp\cDateStrategyMonthly::SetAug()
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
+* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
 
 
 
@@ -11,8 +11,6 @@ Method SetAug( )
 
 
 
-#### Arguments
-* $set **mixed**
 
 
 

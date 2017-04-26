@@ -1,9 +1,9 @@
-Constant STRATEGY_DIRECTION_FORWARD( )
+Constant STRATEGY_DIRECTION_FORWARD
 ===============
     const STRATEGY_DIRECTION_FORWARD = 1
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
+* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
 
 The STRATEGY_DIRECTION_XXX constants control the behaviour of the algorithm, when certain situations take place.
 

@@ -1,9 +1,9 @@
 Method SetDate( )
 -----
- public   mixed libdatephp\cDate::SetDate(integer $m, integer $d, integer $y)
+ public   mixed libdatephp\cDate::SetDate()
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 SetDate() sets the date
 
@@ -17,10 +17,6 @@ $dt-&gt;SetDate( 4, 21, 2012 );
 
 
 
-#### Arguments
-* $m **integer** - &lt;p&gt;the month [1..12]&lt;/p&gt;
-* $d **integer** - &lt;p&gt;the day [1..31]&lt;/p&gt;
-* $y **integer** - &lt;p&gt;the year&lt;/p&gt;
 
 
 

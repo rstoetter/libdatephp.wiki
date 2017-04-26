@@ -1,9 +1,9 @@
-Constant DOW_WEDNESDAY( )
+Constant DOW_WEDNESDAY
 ===============
     const DOW_WEDNESDAY = 3
 
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp::cDate.md)
+* Class name: [cDate](libdatephp-cDate.md)
 
 
 

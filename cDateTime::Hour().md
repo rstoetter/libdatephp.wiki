@@ -3,7 +3,7 @@ Method Hour( )
  public   integer libdatephp\cDateTime::Hour()
 
 * Namespace : libdatephp
-* Class name: [cDateTime](libdatephp::cDateTime.md)
+* Class name: [cDateTime](libdatephp-cDateTime.md)
 
 Hour( ) returns the hour part of the timestamp
 
