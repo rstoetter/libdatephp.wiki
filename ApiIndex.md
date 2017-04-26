@@ -14,5 +14,7 @@ API Index
     * [cDateStrategyWeekly](libdatephp_cDateStrategyWeekly.md)
     * [cDateTime](libdatephp_cDateTime.md)
     * [cPeriod](libdatephp_cPeriod.md)
-[[libdatephp_cPeriod.md]]
+
+
+[[libdatephp_cPeriod]]
 
