@@ -1,6 +1,6 @@
 Method SkipSeconds( )
 -----
- public   mixed libdatephp\cDateTime::SkipSeconds(integer $secs)
+ public   mixed libdatephp\cDateTime::SkipSeconds()
 
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime.md)
@@ -17,8 +17,6 @@ $dtm-&gt;SkipSeconds( 11 * 60 * 60  );
 
 
 
-#### Arguments
-* $secs **integer** - &lt;p&gt;the number of seconds to add / subtract from the timestamp&lt;/p&gt;
 
 
 

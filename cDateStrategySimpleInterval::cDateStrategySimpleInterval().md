@@ -1,6 +1,6 @@
 Method cDateStrategySimpleInterval( )
 -----
- public   mixed libdatephp\cDateStrategySimpleInterval::cDateStrategySimpleInterval($str)
+ public   mixed libdatephp\cDateStrategySimpleInterval::cDateStrategySimpleInterval()
 
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval.md)
@@ -11,8 +11,6 @@ Method cDateStrategySimpleInterval( )
 
 
 
-#### Arguments
-* $str **mixed**
 
 
 

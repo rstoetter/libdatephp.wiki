@@ -1,6 +1,6 @@
 Method lt( )
 -----
- public   boolean libdatephp\cDate::lt(mixed $cmp)
+ public   boolean libdatephp\cDate::lt()
 
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
@@ -17,8 +17,6 @@ if ( $dt-&gt;lt( cDate( ) ) ) do_someting( );
 
 
 
-#### Arguments
-* $cmp **mixed** - &lt;p&gt;timestamp or cDate&lt;/p&gt;
 
 
 

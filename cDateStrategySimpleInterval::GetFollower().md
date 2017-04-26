@@ -1,6 +1,6 @@
 Method GetFollower( )
 -----
- public  abstract   \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_next, integer $direction)
+ public  abstract   \libdatephp\cDate libdatephp\cDateStrategy::GetFollower()
 
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval.md)
@@ -13,10 +13,6 @@ Subclasses have to code this method before the class can be used
 
 
 
-#### Arguments
-* $obj_date **[libdatephp\cDate](libdatephp-cDate.md)** - &lt;p&gt;a cDate object, which is the starting point for the next calculation&lt;/p&gt;
-* $dt_next **[libdatephp\cDate](libdatephp-cDate.md)** - &lt;p&gt;the date the next call of GetFollower( ) should start with&lt;/p&gt;
-* $direction **integer** - &lt;p&gt;the constant, which indicates the search direction. It defaults to DIRECTION_FORWARD&lt;/p&gt;
 
 See also
 ----------

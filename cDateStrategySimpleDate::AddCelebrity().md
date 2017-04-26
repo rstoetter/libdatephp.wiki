@@ -1,6 +1,6 @@
 Method AddCelebrity( )
 -----
- public  static   mixed libdatephp\cDateStrategy::AddCelebrity($obj_date)
+ public  static   mixed libdatephp\cDateStrategy::AddCelebrity()
 
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate.md)
@@ -11,8 +11,6 @@ The method AddCelebrity( ) adds $obj_date to the celebrities
 
 
 
-#### Arguments
-* $obj_date **mixed** - &lt;p&gt;cDate The date, which should be added to the celebrities&lt;/p&gt;
 
 See also
 ----------

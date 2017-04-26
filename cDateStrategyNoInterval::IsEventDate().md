@@ -1,6 +1,6 @@
 Method IsEventDate( )
 -----
- public   boolean libdatephp\cDateStrategy::IsEventDate($obj_date)
+ public   boolean libdatephp\cDateStrategy::IsEventDate()
 
 * Namespace : libdatephp
 * Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval.md)
@@ -11,8 +11,6 @@ The method IsEventDate( ) returns true, if the date $obj_date is a date which co
 
 
 
-#### Arguments
-* $obj_date **mixed** - &lt;p&gt;cDate The date, which is tested&lt;/p&gt;
 
 See also
 ----------

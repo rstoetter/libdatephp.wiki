@@ -36,7 +36,24 @@ Objects of the class cDate represent single dates
 - [[cDate::SEEK_FORWARD]] 
 
 
+## properties of class cDater
+----------
 
+
+
+-   [[cDate::$m_day]]
+
+
+-   [[cDate::$m_dow]]
+
+
+-   [[cDate::$m_month]]
+
+
+-   [[cDate::$m_timestamp]]
+
+
+-   [[cDate::$m_year]]
 
 
 
@@ -46,22 +63,22 @@ Objects of the class cDate represent single dates
 
 - [[cDate::AddDays()]]
 
-     public  mixed libdatephp\cDate::AddDays(integer $diff)
+     public  mixed libdatephp\cDate::AddDays()
     
 
 - [[cDate::AddMonths()]]
 
-     public  mixed libdatephp\cDate::AddMonths(integer $diff)
+     public  mixed libdatephp\cDate::AddMonths()
     
 
 - [[cDate::AddWeeks()]]
 
-     public  mixed libdatephp\cDate::AddWeeks(integer $diff)
+     public  mixed libdatephp\cDate::AddWeeks()
     
 
 - [[cDate::AddYears()]]
 
-     public  mixed libdatephp\cDate::AddYears(integer $diff)
+     public  mixed libdatephp\cDate::AddYears()
     
 
 - [[cDate::AsAMPM()]]
@@ -191,7 +208,7 @@ Objects of the class cDate represent single dates
 
 - [[cDate::CheckDateParameter()]]
 
-     public  mixed libdatephp\cDate::CheckDateParameter(integer $month, integer $day, integer $year)
+     public  mixed libdatephp\cDate::CheckDateParameter()
     
 
 - [[cDate::DOM()]]
@@ -251,32 +268,32 @@ Objects of the class cDate represent single dates
 
 - [[cDate::FromAnyString()]]
 
-     public  mixed libdatephp\cDate::FromAnyString(string $str)
+     public  mixed libdatephp\cDate::FromAnyString()
     
 
 - [[cDate::FromDMY()]]
 
-     public  mixed libdatephp\cDate::FromDMY($str)
+     public  mixed libdatephp\cDate::FromDMY()
     
 
 - [[cDate::FromDate()]]
 
-     public  mixed libdatephp\cDate::FromDate($obj)
+     public  mixed libdatephp\cDate::FromDate()
     
 
 - [[cDate::FromMDY()]]
 
-     public  mixed libdatephp\cDate::FromMDY($str)
+     public  mixed libdatephp\cDate::FromMDY()
     
 
 - [[cDate::FromSQL()]]
 
-     public  mixed libdatephp\cDate::FromSQL($str)
+     public  mixed libdatephp\cDate::FromSQL()
     
 
 - [[cDate::FromTimestamp()]]
 
-     public  mixed libdatephp\cDate::FromTimestamp($ts)
+     public  mixed libdatephp\cDate::FromTimestamp()
     
 
 - [[cDate::GoBOM()]]
@@ -486,7 +503,7 @@ Objects of the class cDate represent single dates
 
 - [[cDate::PrintOn()]]
 
-     public  mixed libdatephp\cDate::PrintOn(resource $fptr)
+     public  mixed libdatephp\cDate::PrintOn()
     
 
 - [[cDate::Quarter()]]
@@ -496,32 +513,32 @@ Objects of the class cDate represent single dates
 
 - [[cDate::ScanFrom()]]
 
-     public  mixed libdatephp\cDate::ScanFrom(resource $fptr)
+     public  mixed libdatephp\cDate::ScanFrom()
     
 
 - [[cDate::SeekWeekday()]]
 
-     public  mixed libdatephp\cDate::SeekWeekday(integer $weekday, integer $direction)
+     public  mixed libdatephp\cDate::SeekWeekday()
     
 
 - [[cDate::SetDate()]]
 
-     public  mixed libdatephp\cDate::SetDate(integer $m, integer $d, integer $y)
+     public  mixed libdatephp\cDate::SetDate()
     
 
 - [[cDate::SetDay()]]
 
-     public  mixed libdatephp\cDate::SetDay(integer $d)
+     public  mixed libdatephp\cDate::SetDay()
     
 
 - [[cDate::SetMonth()]]
 
-     public  mixed libdatephp\cDate::SetMonth(integer $m)
+     public  mixed libdatephp\cDate::SetMonth()
     
 
 - [[cDate::SetTimeStamp()]]
 
-     public  mixed libdatephp\cDate::SetTimeStamp(integer $j)
+     public  mixed libdatephp\cDate::SetTimeStamp()
     
 
 - [[cDate::SetToday()]]
@@ -531,12 +548,12 @@ Objects of the class cDate represent single dates
 
 - [[cDate::SetYear()]]
 
-     public  mixed libdatephp\cDate::SetYear(integer $y)
+     public  mixed libdatephp\cDate::SetYear()
     
 
 - [[cDate::Skip()]]
 
-     public  mixed libdatephp\cDate::Skip(integer $count)
+     public  mixed libdatephp\cDate::Skip()
     
 
 - [[cDate::TimeStamp()]]
@@ -566,32 +583,32 @@ Objects of the class cDate represent single dates
 
 - [[cDate::__construct()]]
 
-     public  \libdatephp\cDate libdatephp\cDate::__construct(mixed $m, mixed $d, integer $y)
+     public  \libdatephp\cDate libdatephp\cDate::__construct()
     
 
 - [[cDate::eq()]]
 
-     public  boolean libdatephp\cDate::eq(mixed $cmp)
+     public  boolean libdatephp\cDate::eq()
     
 
 - [[cDate::ge()]]
 
-     public  boolean libdatephp\cDate::ge(mixed $cmp)
+     public  boolean libdatephp\cDate::ge()
     
 
 - [[cDate::gt()]]
 
-     public  boolean libdatephp\cDate::gt(mixed $cmp)
+     public  boolean libdatephp\cDate::gt()
     
 
 - [[cDate::le()]]
 
-     public  boolean libdatephp\cDate::le(mixed $cmp)
+     public  boolean libdatephp\cDate::le()
     
 
 - [[cDate::lt()]]
 
-     public  boolean libdatephp\cDate::lt(mixed $cmp)
+     public  boolean libdatephp\cDate::lt()
     
 
 - [[cDate::mdy2ts()]]

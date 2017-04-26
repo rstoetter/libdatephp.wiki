@@ -1,6 +1,6 @@
 Method StartsBefore( )
 -----
- public   boolean libdatephp\cPeriod::StartsBefore(mixed $obj)
+ public   boolean libdatephp\cPeriod::StartsBefore()
 
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
@@ -18,8 +18,6 @@ if ( $p1-&gt;StartsBefore( $p2 ) ) do_something( );
 
 
 
-#### Arguments
-* $obj **mixed** - &lt;p&gt;the other period of time or a cDate&lt;/p&gt;
 
 
 
