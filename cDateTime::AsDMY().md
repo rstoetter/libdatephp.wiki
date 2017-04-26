@@ -3,7 +3,7 @@ Method AsDMY( )
  public   string libdatephp\cDateTime::AsDMY(boolean $withouttime)
 
 * Namespace : libdatephp
-* Class name: cDateTime
+* Class name: [cDateTime](libdatephp::cDateTime.md)
 
 AsDMY( ) returns the timestamp as a string in day.month.year notation
 

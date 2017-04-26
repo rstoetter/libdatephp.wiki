@@ -3,7 +3,7 @@ Method Day( )
  public   integer libdatephp\cDate::Day()
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 Day() returns the day part of the date without leading zeroes
 

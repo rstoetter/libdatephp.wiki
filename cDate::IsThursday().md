@@ -3,7 +3,7 @@ Method IsThursday( )
  public   boolean libdatephp\cDate::IsThursday()
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 IsThursday() returns true, if the date is a thursday
 

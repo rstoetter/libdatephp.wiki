@@ -3,7 +3,7 @@ Method PrintOn( )
  public   mixed libdatephp\cDate::PrintOn(resource $fptr)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 PrintOn( ) prints the managed date to a file handle - serializing
 

@@ -3,7 +3,7 @@ Method SameEnd( )
  public   boolean libdatephp\cPeriod::SameEnd(mixed $obj)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 SameEnd() returns true, if $obj has the same ending date
 

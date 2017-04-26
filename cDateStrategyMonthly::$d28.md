@@ -3,7 +3,7 @@ Property $d28( )
  protected   protected mixed $d28
 
 * Namespace : libdatephp
-* Class name: cDateStrategyMonthly
+* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
 
 
 

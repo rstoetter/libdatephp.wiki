@@ -3,7 +3,7 @@ Method SkipSeconds( )
  public   mixed libdatephp\cDateTime::SkipSeconds(integer $secs)
 
 * Namespace : libdatephp
-* Class name: cDateTime
+* Class name: [cDateTime](libdatephp::cDateTime.md)
 
 SkipSeconds( ) adds $secs seconds to the timestamp
 

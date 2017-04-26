@@ -3,7 +3,7 @@ Constant FIX_DAY_YEAR( )
     const FIX_DAY_YEAR = 2
 
 * Namespace : libdatephp
-* Class name: cDateStrategyDailyFixed
+* Class name: [cDateStrategyDailyFixed](libdatephp::cDateStrategyDailyFixed.md)
 
 The FIX_XXX constants define the type of the period of time in which events should be searched
 

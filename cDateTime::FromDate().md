@@ -3,7 +3,7 @@ Method FromDate( )
  public   mixed libdatephp\cDateTime::FromDate(\libdatephp\cDate $dt)
 
 * Namespace : libdatephp
-* Class name: cDateTime
+* Class name: [cDateTime](libdatephp::cDateTime.md)
 
 FromDate() sets the timestamp to the value represented by the date value
 

@@ -3,7 +3,7 @@ Method InOctober( )
  public   boolean libdatephp\cDate::InOctober()
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 InOctober() returns true, if the date lies in an October
 

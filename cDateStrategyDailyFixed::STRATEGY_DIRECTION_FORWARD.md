@@ -3,7 +3,7 @@ Constant STRATEGY_DIRECTION_FORWARD( )
     const STRATEGY_DIRECTION_FORWARD = 1
 
 * Namespace : libdatephp
-* Class name: cDateStrategyDailyFixed
+* Class name: [cDateStrategyDailyFixed](libdatephp::cDateStrategyDailyFixed.md)
 
 The STRATEGY_DIRECTION_XXX constants control the behaviour of the algorithm, when certain situations take place.
 

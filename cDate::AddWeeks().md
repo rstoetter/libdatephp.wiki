@@ -3,7 +3,7 @@ Method AddWeeks( )
  public   mixed libdatephp\cDate::AddWeeks(integer $diff)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 AddWeeks() adds / subtracts $diff weeks to / from the managed date
 

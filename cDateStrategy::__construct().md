@@ -3,7 +3,7 @@ Method __construct( )
  public   \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct($start_date, $end_date, $language, $directionOnSaturday, $directionOnSunday, $directionOnCelebrity, $directionOnHoliday, $directionOnImpossible)
 
 * Namespace : libdatephp
-* Class name: cDateStrategy
+* Class name: [cDateStrategy](libdatephp::cDateStrategy.md)
 
 The constructor of cDateStrategy
 

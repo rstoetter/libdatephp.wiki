@@ -3,7 +3,7 @@ Method GetFollower( )
  public  abstract   \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_next, integer $direction)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyDailyFixed
+* Class name: [cDateStrategyDailyFixed](libdatephp::cDateStrategyDailyFixed.md)
 * This is an **abstract** method
 
 The ABSTRACT method GetFollower( ) returns the next date after $obj_date, which fits to the specifications

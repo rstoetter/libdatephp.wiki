@@ -3,7 +3,7 @@ Method SetTimeStamp( )
  public   mixed libdatephp\cDate::SetTimeStamp(integer $j)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 SetTimeStamp() sets the date according to a timestamp
 

@@ -3,7 +3,7 @@ Method AsString( )
  public   string libdatephp\cPeriod::AsString(integer $representation)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 AsString() returns a string of the period of time in day.month.year notation.
 

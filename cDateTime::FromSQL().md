@@ -3,7 +3,7 @@ Method FromSQL( )
  public   mixed libdatephp\cDateTime::FromSQL(string $str)
 
 * Namespace : libdatephp
-* Class name: cDateTime
+* Class name: [cDateTime](libdatephp::cDateTime.md)
 
 FromSQL( ) sets the timestamp to the value represented by a string in SQL notation (year-month-day)
 

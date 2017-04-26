@@ -3,7 +3,7 @@ Method FromMDY( )
  public   mixed libdatephp\cDate::FromMDY($str)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 FromMDY() sets the internal day according to a MDY (month, day, year) date string
 

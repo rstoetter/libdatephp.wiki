@@ -3,7 +3,7 @@ Method ScanFrom( )
  public   mixed libdatephp\cPeriod::ScanFrom(resource $fptr)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 SanPrintOn() reads the starting and the ending date from the file pointer $fptr
 

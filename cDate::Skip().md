@@ -3,7 +3,7 @@ Method Skip( )
  public   mixed libdatephp\cDate::Skip(integer $count)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 Skip() adds / subtracts $count days to / from  the managed date
 

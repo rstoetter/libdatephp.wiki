@@ -3,7 +3,7 @@ Method SameStart( )
  public   boolean libdatephp\cPeriod::SameStart(mixed $obj)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 SameStart() returns true, if $obj has the same starting date
 

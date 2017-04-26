@@ -3,7 +3,7 @@ Method TimeStamp( )
  public   integer libdatephp\cDate::TimeStamp()
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 TimeStamp() returns the timestamp of the date - same as AsTimeStamp( )
 

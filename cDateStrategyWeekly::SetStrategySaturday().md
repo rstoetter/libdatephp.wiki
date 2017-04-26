@@ -3,7 +3,7 @@ Method SetStrategySaturday( )
  public   mixed libdatephp\cDateStrategy::SetStrategySaturday(integer $direction)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyWeekly
+* Class name: [cDateStrategyWeekly](libdatephp::cDateStrategyWeekly.md)
 
 The method SetStrategySaturday( ) controls, what to do if the algorithm encounters a saturday
 

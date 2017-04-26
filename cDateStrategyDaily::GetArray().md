@@ -3,7 +3,7 @@ Method GetArray( )
  public   void libdatephp\cDateStrategy::GetArray(array $ary, \libdatephp\cDate $obj_date_start, mixed $obj_date_end, integer $direction, boolean $debug)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyDaily
+* Class name: [cDateStrategyDaily](libdatephp::cDateStrategyDaily.md)
 
 The method GetArray( ) returns a series of fitting dates between $obj_date_start and $obj_date_end or
 a bunch of first occurences in the given direction $direction. The resulting dates are added to the array $ary

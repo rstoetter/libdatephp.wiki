@@ -3,7 +3,7 @@ Property $oct( )
  protected   protected mixed $oct
 
 * Namespace : libdatephp
-* Class name: cDateStrategyMonthly
+* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
 
 
 

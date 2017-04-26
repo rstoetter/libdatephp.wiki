@@ -3,7 +3,7 @@ Method SetEndDate( )
  public   mixed libdatephp\cDateStrategy::SetEndDate($obj_date)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyWeekly
+* Class name: [cDateStrategyWeekly](libdatephp::cDateStrategyWeekly.md)
 
 The method SetEndDate( ) sets the date, where the calculations should stop. It is null, then there is no stop date.
 

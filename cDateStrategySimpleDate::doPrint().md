@@ -3,7 +3,7 @@ Method doPrint( )
  private   mixed libdatephp\cDateStrategy::doPrint()
 
 * Namespace : libdatephp
-* Class name: cDateStrategySimpleDate
+* Class name: [cDateStrategySimpleDate](libdatephp::cDateStrategySimpleDate.md)
 
 
 

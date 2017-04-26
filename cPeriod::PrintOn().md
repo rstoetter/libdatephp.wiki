@@ -3,7 +3,7 @@ Method PrintOn( )
  public   mixed libdatephp\cPeriod::PrintOn(resource $fptr)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 PrintOn() writes the starting and the ending date to the file pointer $fptr
 

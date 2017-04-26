@@ -3,7 +3,7 @@ Method SetFirst( )
  public   mixed libdatephp\cPeriod::SetFirst(\libdatephp\cDate $oFirst)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 SetFirst() sets the starting date of the period of time
 

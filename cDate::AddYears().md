@@ -3,7 +3,7 @@ Method AddYears( )
  public   mixed libdatephp\cDate::AddYears(integer $diff)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 AddYears() adds / subtracts $diff years to / from the managed date
 

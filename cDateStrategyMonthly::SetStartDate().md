@@ -3,7 +3,7 @@ Method SetStartDate( )
  public   mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyMonthly
+* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
 
 The method SetStartDate( ) sets the date, where the calculations should start
 

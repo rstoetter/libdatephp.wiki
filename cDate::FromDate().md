@@ -3,7 +3,7 @@ Method FromDate( )
  public   mixed libdatephp\cDate::FromDate($obj)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 FromDate() sets the internal day according to another cDate
 

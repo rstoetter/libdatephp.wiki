@@ -3,7 +3,7 @@ Method SeekWeekday( )
  public   mixed libdatephp\cDate::SeekWeekday(integer $weekday, integer $direction)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 SeekWeekday() seeks for the next searched weekday bidirectionally
 

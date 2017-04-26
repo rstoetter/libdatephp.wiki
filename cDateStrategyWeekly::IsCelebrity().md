@@ -3,7 +3,7 @@ Method IsCelebrity( )
  public  static   boolean libdatephp\cDateStrategy::IsCelebrity($obj_date)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyWeekly
+* Class name: [cDateStrategyWeekly](libdatephp::cDateStrategyWeekly.md)
 
 The method IsCelebrity( ) returns true, if the date $obj_date is a celebrity.
 

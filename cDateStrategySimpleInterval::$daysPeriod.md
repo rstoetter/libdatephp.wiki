@@ -3,7 +3,7 @@ Property $daysPeriod( )
  protected   protected mixed $daysPeriod
 
 * Namespace : libdatephp
-* Class name: cDateStrategySimpleInterval
+* Class name: [cDateStrategySimpleInterval](libdatephp::cDateStrategySimpleInterval.md)
 
 
 

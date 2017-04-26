@@ -3,7 +3,7 @@ Method IsEventDate( )
  public   boolean libdatephp\cDateStrategy::IsEventDate($obj_date)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyDailyFixed
+* Class name: [cDateStrategyDailyFixed](libdatephp::cDateStrategyDailyFixed.md)
 
 The method IsEventDate( ) returns true, if the date $obj_date is a date which corresponds to the specifications
 

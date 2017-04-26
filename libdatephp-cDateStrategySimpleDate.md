@@ -1,5 +1,5 @@
 libdatephp\cDateStrategySimpleDate
-===============
+-------
 
 
 * Class name: cDateStrategySimpleDate
@@ -31,7 +31,7 @@ abstract methods are:
 all objects have one calendar with celebrities in common and each object has its own calendar with holidays
 
 
-constants of class cDateStrategySimpleDate
+## constants of class cDateStrategySimpleDate
 ----------
 
 
@@ -49,7 +49,7 @@ constants of class cDateStrategySimpleDate
 - [[cDateStrategySimpleDate::STRATEGY_DIRECTION_LEAVE]] 
 
 
-properties of class cDateStrategySimpleDate
+## properties of class cDateStrategySimpleDater
 ----------
 
 
@@ -64,290 +64,290 @@ properties of class cDateStrategySimpleDate
 
 
 
-methods of class cDateStrategySimpleDate
+## methods of class cDateStrategySimpleDate
 -------
 
 
 - [[cDateStrategySimpleDate::AddCelebrity()]]
 
- public  static   mixed libdatephp\cDateStrategy::AddCelebrity($obj_date)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  static  mixed libdatephp\cDateStrategy::AddCelebrity($obj_date)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::AddHoliday()]]
 
- public   mixed libdatephp\cDateStrategy::AddHoliday($obj_date)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  mixed libdatephp\cDateStrategy::AddHoliday($obj_date)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::AsString()]]
 
- public  abstract   string libdatephp\cDateStrategy::AsString()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  abstract  string libdatephp\cDateStrategy::AsString()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::FillForm()]]
 
- public   mixed libdatephp\cDateStrategy::FillForm()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  mixed libdatephp\cDateStrategy::FillForm()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::FromForm()]]
 
- public   mixed libdatephp\cDateStrategy::FromForm()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  mixed libdatephp\cDateStrategy::FromForm()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::FromString()]]
 
- public  abstract   mixed libdatephp\cDateStrategy::FromString(string $str)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  abstract  mixed libdatephp\cDateStrategy::FromString(string $str)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::GetArray()]]
 
- public   void libdatephp\cDateStrategy::GetArray(array $ary, \libdatephp\cDate $obj_date_start, mixed $obj_date_end, integer $direction, boolean $debug)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  void libdatephp\cDateStrategy::GetArray(array $ary, \libdatephp\cDate $obj_date_start, mixed $obj_date_end, integer $direction, boolean $debug)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::GetDate()]]
 
- public   mixed libdatephp\cDateStrategySimpleDate::GetDate()
-
+     public  mixed libdatephp\cDateStrategySimpleDate::GetDate()
+    
 
 - [[cDateStrategySimpleDate::GetEndDate()]]
 
- public   \libdatephp\cDate libdatephp\cDateStrategy::GetEndDate()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  \libdatephp\cDate libdatephp\cDateStrategy::GetEndDate()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::GetFirstDate()]]
 
- public  abstract   \libdatephp\cDate libdatephp\cDateStrategy::GetFirstDate()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFirstDate()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::GetFollower()]]
 
- public  abstract   \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_next, integer $direction)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_next, integer $direction)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::GetNextEventDate()]]
 
- public   \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate($obj_date_start, $is_first_date)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate($obj_date_start, $is_first_date)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::GetPredecessor()]]
 
- public   \libdatephp\cDate libdatephp\cDateStrategy::GetPredecessor(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_prev)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  \libdatephp\cDate libdatephp\cDateStrategy::GetPredecessor(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_prev)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::GetPrevTerminDate()]]
 
- public   mixed libdatephp\cDateStrategySimpleDate::GetPrevTerminDate($datestart, $dateisfirst)
-
+     public  mixed libdatephp\cDateStrategySimpleDate::GetPrevTerminDate($datestart, $dateisfirst)
+    
 
 - [[cDateStrategySimpleDate::GetStartDate()]]
 
- public   \libdatephp\cDate libdatephp\cDateStrategy::GetStartDate()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  \libdatephp\cDate libdatephp\cDateStrategy::GetStartDate()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::GetStrategyCelebrity()]]
 
- public   integer libdatephp\cDateStrategy::GetStrategyCelebrity()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  integer libdatephp\cDateStrategy::GetStrategyCelebrity()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::GetStrategyHoliday()]]
 
- public   integer libdatephp\cDateStrategy::GetStrategyHoliday()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  integer libdatephp\cDateStrategy::GetStrategyHoliday()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::GetStrategyImpossible()]]
 
- public   integer libdatephp\cDateStrategy::GetStrategyImpossible()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  integer libdatephp\cDateStrategy::GetStrategyImpossible()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::GetStrategySaturday()]]
 
- public   integer libdatephp\cDateStrategy::GetStrategySaturday()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  integer libdatephp\cDateStrategy::GetStrategySaturday()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::GetStrategySunday()]]
 
- public   integer libdatephp\cDateStrategy::GetStrategySunday()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  integer libdatephp\cDateStrategy::GetStrategySunday()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::HasEndDate()]]
 
- public   boolean libdatephp\cDateStrategy::HasEndDate()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  boolean libdatephp\cDateStrategy::HasEndDate()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::IsBetweenLimits()]]
 
- protected   boolean libdatephp\cDateStrategy::IsBetweenLimits()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     protected  boolean libdatephp\cDateStrategy::IsBetweenLimits()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::IsCelebrity()]]
 
- public  static   boolean libdatephp\cDateStrategy::IsCelebrity($obj_date)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  static  boolean libdatephp\cDateStrategy::IsCelebrity($obj_date)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::IsEventDate()]]
 
- public   boolean libdatephp\cDateStrategy::IsEventDate($obj_date)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  boolean libdatephp\cDateStrategy::IsEventDate($obj_date)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::IsHoliday()]]
 
- public   boolean libdatephp\cDateStrategy::IsHoliday($obj_date)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  boolean libdatephp\cDateStrategy::IsHoliday($obj_date)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::IsHolidayOrCelebrity()]]
 
- public   boolean libdatephp\cDateStrategy::IsHolidayOrCelebrity($obj_date)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  boolean libdatephp\cDateStrategy::IsHolidayOrCelebrity($obj_date)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::IsOverflow()]]
 
- protected   boolean libdatephp\cDateStrategy::IsOverflow()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     protected  boolean libdatephp\cDateStrategy::IsOverflow()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::IsUnderflow()]]
 
- protected   boolean libdatephp\cDateStrategy::IsUnderflow()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     protected  boolean libdatephp\cDateStrategy::IsUnderflow()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::IsValid()]]
 
- public  abstract   boolean libdatephp\cDateStrategy::IsValid()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  abstract  boolean libdatephp\cDateStrategy::IsValid()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::MoveDateIfNecessary()]]
 
- public   \libdatephp\cDate libdatephp\cDateStrategy::MoveDateIfNecessary($date)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  \libdatephp\cDate libdatephp\cDateStrategy::MoveDateIfNecessary($date)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::Reset()]]
 
- public   mixed libdatephp\cDateStrategy::Reset()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  mixed libdatephp\cDateStrategy::Reset()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::ResetCelebrities()]]
 
- public  static   mixed libdatephp\cDateStrategy::ResetCelebrities()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  static  mixed libdatephp\cDateStrategy::ResetCelebrities()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::ResetHolidays()]]
 
- public   mixed libdatephp\cDateStrategy::ResetHolidays()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  mixed libdatephp\cDateStrategy::ResetHolidays()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::SetDate()]]
 
- public   mixed libdatephp\cDateStrategySimpleDate::SetDate($dateObj)
-
+     public  mixed libdatephp\cDateStrategySimpleDate::SetDate($dateObj)
+    
 
 - [[cDateStrategySimpleDate::SetEndDate()]]
 
- public   mixed libdatephp\cDateStrategy::SetEndDate($obj_date)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  mixed libdatephp\cDateStrategy::SetEndDate($obj_date)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::SetLanguage()]]
 
- public   mixed libdatephp\cDateStrategy::SetLanguage($language)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  mixed libdatephp\cDateStrategy::SetLanguage($language)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::SetSpecialDaysFromForm()]]
 
- protected   mixed libdatephp\cDateStrategy::SetSpecialDaysFromForm()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     protected  mixed libdatephp\cDateStrategy::SetSpecialDaysFromForm()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::SetStartDate()]]
 
- public   mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::SetStartEndDatesFromForm()]]
 
- protected   mixed libdatephp\cDateStrategy::SetStartEndDatesFromForm()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     protected  mixed libdatephp\cDateStrategy::SetStartEndDatesFromForm()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::SetStrategyCelebrity()]]
 
- public   mixed libdatephp\cDateStrategy::SetStrategyCelebrity(integer $direction)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  mixed libdatephp\cDateStrategy::SetStrategyCelebrity(integer $direction)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::SetStrategyHoliday()]]
 
- public   mixed libdatephp\cDateStrategy::SetStrategyHoliday(integer $direction)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  mixed libdatephp\cDateStrategy::SetStrategyHoliday(integer $direction)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::SetStrategyImpossible()]]
 
- public   mixed libdatephp\cDateStrategy::SetStrategyImpossible(integer $direction)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  mixed libdatephp\cDateStrategy::SetStrategyImpossible(integer $direction)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::SetStrategySaturday()]]
 
- public   mixed libdatephp\cDateStrategy::SetStrategySaturday(integer $direction)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  mixed libdatephp\cDateStrategy::SetStrategySaturday(integer $direction)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::SetStrategySunday()]]
 
- public   mixed libdatephp\cDateStrategy::SetStrategySunday(integer $direction)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  mixed libdatephp\cDateStrategy::SetStrategySunday(integer $direction)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::__construct()]]
 
- public   \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct($start_date, $end_date, $language, $directionOnSaturday, $directionOnSunday, $directionOnCelebrity, $directionOnHoliday, $directionOnImpossible)
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     public  \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct($start_date, $end_date, $language, $directionOnSaturday, $directionOnSunday, $directionOnCelebrity, $directionOnHoliday, $directionOnImpossible)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::cDateStrategySimpleDate()]]
 
- public   mixed libdatephp\cDateStrategySimpleDate::cDateStrategySimpleDate($str)
-
+     public  mixed libdatephp\cDateStrategySimpleDate::cDateStrategySimpleDate($str)
+    
 
 - [[cDateStrategySimpleDate::doPrint()]]
 
- private   mixed libdatephp\cDateStrategy::doPrint()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     private  mixed libdatephp\cDateStrategy::doPrint()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 
 
 - [[cDateStrategySimpleDate::id2msg()]]
 
- protected   string libdatephp\cDateStrategy::id2msg()
-* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+     protected  string libdatephp\cDateStrategy::id2msg()
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
 

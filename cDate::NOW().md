@@ -3,7 +3,7 @@ Method NOW( )
  public   integer libdatephp\cDate::NOW()
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 NOW() returns the Nuber of the week in the year the date belongs to. Same as WOY()
 

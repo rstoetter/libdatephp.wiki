@@ -3,7 +3,7 @@ Method GetStrategyCelebrity( )
  public   integer libdatephp\cDateStrategy::GetStrategyCelebrity()
 
 * Namespace : libdatephp
-* Class name: cDateStrategyDailyFixed
+* Class name: [cDateStrategyDailyFixed](libdatephp::cDateStrategyDailyFixed.md)
 
 The method GetStrategyCelebrity( ) returns, what to do, if the algorithm encounters a celebrity / holiday.
 

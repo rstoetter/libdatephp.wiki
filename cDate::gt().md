@@ -3,7 +3,7 @@ Method gt( )
  public   boolean libdatephp\cDate::gt(mixed $cmp)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 gt() aka &quot;greater than&quot; returns true, if the date is after $cmp
 

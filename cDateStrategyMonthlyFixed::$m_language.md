@@ -3,7 +3,7 @@ Property $m_language( )
  protected  static   protected string $m_language = "en_en"
 
 * Namespace : libdatephp
-* Class name: cDateStrategyMonthlyFixed
+* Class name: [cDateStrategyMonthlyFixed](libdatephp::cDateStrategyMonthlyFixed.md)
 
 The STATIC member variable $m_language defines the language of the interaction with the user
 

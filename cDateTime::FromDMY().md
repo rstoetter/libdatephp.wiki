@@ -3,7 +3,7 @@ Method FromDMY( )
  public   mixed libdatephp\cDateTime::FromDMY(string $str)
 
 * Namespace : libdatephp
-* Class name: cDateTime
+* Class name: [cDateTime](libdatephp::cDateTime.md)
 
 FromDMY( ) sets the timestamp to the value represented by a string in Day/Month/Year notation.
 

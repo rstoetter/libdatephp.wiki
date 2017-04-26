@@ -3,7 +3,7 @@ Method SetStrategyImpossible( )
  public   mixed libdatephp\cDateStrategy::SetStrategyImpossible(integer $direction)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyMonthlyFixed
+* Class name: [cDateStrategyMonthlyFixed](libdatephp::cDateStrategyMonthlyFixed.md)
 
 The method SetStrategyImpossible( ) controls, what to do if the algorithm encounters an impossible situation
 

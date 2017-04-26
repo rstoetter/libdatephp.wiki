@@ -3,7 +3,7 @@ Method JustOneDay( )
  public   boolean libdatephp\cPeriod::JustOneDay()
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 JustOneDay() returns true, if the starting and the ending date are the same
 

@@ -3,7 +3,7 @@ Method FromAnyString( )
  public   mixed libdatephp\cDate::FromAnyString(string $str)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 The method FromAnyString( ) sets the internal date according to the string $str. It recognizes the input format
 ( MDY, SQL, DMY ) automatically.

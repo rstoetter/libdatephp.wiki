@@ -3,7 +3,7 @@ Method GetStrategySunday( )
  public   integer libdatephp\cDateStrategy::GetStrategySunday()
 
 * Namespace : libdatephp
-* Class name: cDateStrategySimpleInterval
+* Class name: [cDateStrategySimpleInterval](libdatephp::cDateStrategySimpleInterval.md)
 
 The method GetStrategySunday( ) returns, what to do, if the algorithm encounters a sunday
 

@@ -3,7 +3,7 @@ Method ForEachWeekday( )
  public   mixed libdatephp\cPeriod::ForEachWeekday(string $func)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 ForEachDate() execute the function $func on each weekday in the managed period of time
 

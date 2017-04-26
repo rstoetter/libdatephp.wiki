@@ -3,7 +3,7 @@ Method lt( )
  public   boolean libdatephp\cDate::lt(mixed $cmp)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 lt() aka &quot;less than&quot; returns true, if the date is before the date $cmp
 

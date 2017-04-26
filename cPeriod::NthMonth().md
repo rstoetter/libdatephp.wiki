@@ -3,7 +3,7 @@ Method NthMonth( )
  public   integer libdatephp\cPeriod::NthMonth()
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 NthMonth() returns the number of the month the ending date is calculated from the beginning of the period of time
 

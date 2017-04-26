@@ -3,7 +3,7 @@ Method IsOverflow( )
  protected   boolean libdatephp\cDateStrategy::IsOverflow()
 
 * Namespace : libdatephp
-* Class name: cDateStrategyMonthlyFixed
+* Class name: [cDateStrategyMonthlyFixed](libdatephp::cDateStrategyMonthlyFixed.md)
 
 The method IsOverflow( ) returns true, if the cDate $dt is greater than the ending date
 

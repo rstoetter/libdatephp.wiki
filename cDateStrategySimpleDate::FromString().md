@@ -3,7 +3,7 @@ Method FromString( )
  public  abstract   mixed libdatephp\cDateStrategy::FromString(string $str)
 
 * Namespace : libdatephp
-* Class name: cDateStrategySimpleDate
+* Class name: [cDateStrategySimpleDate](libdatephp::cDateStrategySimpleDate.md)
 * This is an **abstract** method
 
 The ABSTRACT method FromString( ) reads its specifications from the string $str

@@ -3,7 +3,7 @@ Property $apr( )
  protected   protected mixed $apr
 
 * Namespace : libdatephp
-* Class name: cDateStrategyMonthly
+* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
 
 
 

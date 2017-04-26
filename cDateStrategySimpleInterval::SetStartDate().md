@@ -3,7 +3,7 @@ Method SetStartDate( )
  public   mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
 
 * Namespace : libdatephp
-* Class name: cDateStrategySimpleInterval
+* Class name: [cDateStrategySimpleInterval](libdatephp::cDateStrategySimpleInterval.md)
 
 The method SetStartDate( ) sets the date, where the calculations should start
 

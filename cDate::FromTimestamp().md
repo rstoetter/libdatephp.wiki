@@ -3,7 +3,7 @@ Method FromTimestamp( )
  public   mixed libdatephp\cDate::FromTimestamp($ts)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 FromTimestamp() sets the internal day according to a timestamp
 

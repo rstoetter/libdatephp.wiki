@@ -3,7 +3,7 @@ Method AddMonths( )
  public   mixed libdatephp\cDate::AddMonths(integer $diff)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 AddMonths() adds / subtracts $diff months to / from the managed date
 

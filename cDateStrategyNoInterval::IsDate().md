@@ -3,7 +3,7 @@ Method IsDate( )
  public   mixed libdatephp\cDateStrategyNoInterval::IsDate($dateObj)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyNoInterval
+* Class name: [cDateStrategyNoInterval](libdatephp::cDateStrategyNoInterval.md)
 
 
 

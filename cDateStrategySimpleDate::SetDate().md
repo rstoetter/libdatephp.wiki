@@ -3,7 +3,7 @@ Method SetDate( )
  public   mixed libdatephp\cDateStrategySimpleDate::SetDate($dateObj)
 
 * Namespace : libdatephp
-* Class name: cDateStrategySimpleDate
+* Class name: [cDateStrategySimpleDate](libdatephp::cDateStrategySimpleDate.md)
 
 
 

@@ -3,7 +3,7 @@ Method CheckDateParameter( )
  public   mixed libdatephp\cDate::CheckDateParameter(integer $month, integer $day, integer $year)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 The method CheckDateParameter( ) returns true, if the parameters are valid for a new cDate object
 

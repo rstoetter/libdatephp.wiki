@@ -3,7 +3,7 @@ Method SetStrategyCelebrity( )
  public   mixed libdatephp\cDateStrategy::SetStrategyCelebrity(integer $direction)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyNoInterval
+* Class name: [cDateStrategyNoInterval](libdatephp::cDateStrategyNoInterval.md)
 
 The method SetStrategyCelebrity( ) controls, what to do if the algorithm encounters a celebrity / holiday
 

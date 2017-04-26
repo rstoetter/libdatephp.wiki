@@ -3,7 +3,7 @@ Method StartsBefore( )
  public   boolean libdatephp\cPeriod::StartsBefore(mixed $obj)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 StartsBefore() returns true, if $obj starts after the starting date of the internal representation
 

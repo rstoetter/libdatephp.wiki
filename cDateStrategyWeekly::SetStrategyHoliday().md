@@ -3,7 +3,7 @@ Method SetStrategyHoliday( )
  public   mixed libdatephp\cDateStrategy::SetStrategyHoliday(integer $direction)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyWeekly
+* Class name: [cDateStrategyWeekly](libdatephp::cDateStrategyWeekly.md)
 
 The method SetStrategyHoliday( ) controls, what to do if the algorithm encounters a holiday
 

@@ -3,7 +3,7 @@ Method InJune( )
  public   boolean libdatephp\cDate::InJune()
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 InJune() returns true, if the date lies in a June
 

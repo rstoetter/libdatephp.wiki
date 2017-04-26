@@ -3,7 +3,7 @@ Method IsWednesday( )
  public   boolean libdatephp\cDate::IsWednesday()
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 IsWednesday() returns true, if the date is a wednesday
 

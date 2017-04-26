@@ -3,7 +3,7 @@ Method AsString( )
  public  abstract   string libdatephp\cDateStrategy::AsString()
 
 * Namespace : libdatephp
-* Class name: cDateStrategy
+* Class name: [cDateStrategy](libdatephp::cDateStrategy.md)
 * This is an **abstract** method
 
 The ABSTRACT method AsString( ) returns its specifications as a string

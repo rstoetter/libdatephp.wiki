@@ -3,7 +3,7 @@ Method ForEachDate( )
  public   mixed libdatephp\cPeriod::ForEachDate(string $func)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 ForEachDate() execute the function $func on each date in the managed period of time
 

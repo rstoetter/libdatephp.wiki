@@ -3,7 +3,7 @@ Method AddCelebrity( )
  public  static   mixed libdatephp\cDateStrategy::AddCelebrity($obj_date)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyMonthly
+* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
 
 The method AddCelebrity( ) adds $obj_date to the celebrities
 

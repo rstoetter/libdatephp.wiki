@@ -3,7 +3,7 @@ Method MoveDateIfNecessary( )
  public   \libdatephp\cDate libdatephp\cDateStrategy::MoveDateIfNecessary($date)
 
 * Namespace : libdatephp
-* Class name: cDateStrategySimpleDate
+* Class name: [cDateStrategySimpleDate](libdatephp::cDateStrategySimpleDate.md)
 
 The method MoveDateIfNecessary( ) moves the cDate $date, when a special situation happens.
 

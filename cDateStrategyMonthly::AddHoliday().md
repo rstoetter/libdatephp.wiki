@@ -3,7 +3,7 @@ Method AddHoliday( )
  public   mixed libdatephp\cDateStrategy::AddHoliday($obj_date)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyMonthly
+* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
 
 The method AddHoliday( ) adds $obj_date to the holidays
 

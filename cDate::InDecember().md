@@ -3,7 +3,7 @@ Method InDecember( )
  public   boolean libdatephp\cDate::InDecember()
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 InDecember() returns true, if the date lies in a December
 

@@ -3,7 +3,7 @@ Method ScanFrom( )
  public   mixed libdatephp\cDate::ScanFrom(resource $fptr)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 ScanFrom( ) reads the managed date from a file handle - serializing
 

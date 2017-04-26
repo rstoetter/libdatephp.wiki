@@ -3,7 +3,7 @@ Method SetPeriodType( )
  public   mixed libdatephp\cDateStrategyDailyFixed::SetPeriodType(integer $set)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyDailyFixed
+* Class name: [cDateStrategyDailyFixed](libdatephp::cDateStrategyDailyFixed.md)
 
 The method SetPeriodType( ) sets the period of time, in which the specific day number should be set.
 

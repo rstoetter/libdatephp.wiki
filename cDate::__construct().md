@@ -3,7 +3,7 @@ Method __construct( )
  public   \libdatephp\cDate libdatephp\cDate::__construct(mixed $m, mixed $d, integer $y)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 The constructor for the cDate class
 

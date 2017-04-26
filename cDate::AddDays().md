@@ -3,7 +3,7 @@ Method AddDays( )
  public   mixed libdatephp\cDate::AddDays(integer $diff)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 AddDays() adds / subtracts $diff days to / from the managed date
 

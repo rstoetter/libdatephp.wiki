@@ -3,7 +3,7 @@ Method AddWeeks( )
  public   mixed libdatephp\cPeriod::AddWeeks(integer $i)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 AddWeeks() adds $i weeks to the boundaries. Starting date and ending date are moved
 

@@ -3,7 +3,7 @@ Method PassedQuarters( )
  public   integer libdatephp\cPeriod::PassedQuarters()
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 PassedQuarters() returns the full (!) quarters between starting date and ending date
 

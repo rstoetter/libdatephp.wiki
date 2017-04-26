@@ -3,7 +3,7 @@ Method InFebruary( )
  public   boolean libdatephp\cDate::InFebruary()
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 InFebruary() returns true, if the date lies in a February
 

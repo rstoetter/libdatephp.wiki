@@ -3,7 +3,7 @@ Method GetN( )
  public   \libdatephp\cDate libdatephp\cPeriod::GetN(integer $n)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 GetN() returns the n-th day of the managed period of time
 

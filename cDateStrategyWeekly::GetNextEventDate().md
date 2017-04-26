@@ -3,7 +3,7 @@ Method GetNextEventDate( )
  public   \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate($obj_date_start, $is_first_date)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyWeekly
+* Class name: [cDateStrategyWeekly](libdatephp::cDateStrategyWeekly.md)
 
 The method GetNextEventDate( ) returns a cDate, if
 

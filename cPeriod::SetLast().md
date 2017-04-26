@@ -3,7 +3,7 @@ Method SetLast( )
  public   mixed libdatephp\cPeriod::SetLast($oLast)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 SetFirst() sets the ending date of the period of time
 

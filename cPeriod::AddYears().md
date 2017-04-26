@@ -3,7 +3,7 @@ Method AddYears( )
  public   mixed libdatephp\cPeriod::AddYears(integer $i)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 AddYears() adds $i years to the boundaries. Starting date and ending date are moved
 

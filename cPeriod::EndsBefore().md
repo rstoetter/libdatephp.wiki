@@ -3,7 +3,7 @@ Method EndsBefore( )
  public   boolean libdatephp\cPeriod::EndsBefore(mixed $obj)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 EndsBefore() returns true, if $obj ends after the ending date of the internal representation
 

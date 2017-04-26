@@ -3,7 +3,7 @@ Method FromSQL( )
  public   mixed libdatephp\cDate::FromSQL($str)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 FromSQL() sets the internal day according to a SQL date string
 

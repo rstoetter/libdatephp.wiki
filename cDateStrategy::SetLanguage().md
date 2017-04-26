@@ -3,7 +3,7 @@ Method SetLanguage( )
  public   mixed libdatephp\cDateStrategy::SetLanguage($language)
 
 * Namespace : libdatephp
-* Class name: cDateStrategy
+* Class name: [cDateStrategy](libdatephp::cDateStrategy.md)
 
 The static method SetLanguage( ) sets the language, in which the algorithm should interact
 

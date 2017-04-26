@@ -3,7 +3,7 @@ Method GetLast( )
  public   \libdatephp\cDate libdatephp\cPeriod::GetLast()
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 GetLast() returns the ending date of the period of time
 

@@ -3,7 +3,7 @@ Method SetDay( )
  public   mixed libdatephp\cDate::SetDay(integer $d)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 SetDay() sets the day part of the date
 

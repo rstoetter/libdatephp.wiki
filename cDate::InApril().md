@@ -3,7 +3,7 @@ Method InApril( )
  public   boolean libdatephp\cDate::InApril()
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 InApril() returns true, if the date lies in a April
 

@@ -3,7 +3,7 @@ Constant DIRECTION_FORWARD( )
     const DIRECTION_FORWARD = 0
 
 * Namespace : libdatephp
-* Class name: cDateStrategyNoInterval
+* Class name: [cDateStrategyNoInterval](libdatephp::cDateStrategyNoInterval.md)
 
 The DIRECTION_XXX constants control the behaviour of the algorithm in the method GetFollower( )
 

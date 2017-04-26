@@ -3,7 +3,7 @@ Constant DIRECTION_BACKWARD( )
     const DIRECTION_BACKWARD = 1
 
 * Namespace : libdatephp
-* Class name: cDateStrategyMonthlyFixed
+* Class name: [cDateStrategyMonthlyFixed](libdatephp::cDateStrategyMonthlyFixed.md)
 
 The DIRECTION_XXX constants control the behaviour of the algorithm in the method GetFollower( )
 

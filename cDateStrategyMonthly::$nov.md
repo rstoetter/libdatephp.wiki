@@ -3,7 +3,7 @@ Property $nov( )
  protected   protected mixed $nov
 
 * Namespace : libdatephp
-* Class name: cDateStrategyMonthly
+* Class name: [cDateStrategyMonthly](libdatephp::cDateStrategyMonthly.md)
 
 
 

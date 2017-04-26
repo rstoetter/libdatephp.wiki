@@ -3,7 +3,7 @@ Method eq( )
  public   boolean libdatephp\cDate::eq(mixed $cmp)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 eq() aka &quot;equals&quot; returns true, if the date is the same as the date in the parameter
 

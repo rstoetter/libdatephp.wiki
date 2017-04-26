@@ -3,7 +3,7 @@ Method le( )
  public   boolean libdatephp\cDate::le(mixed $cmp)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 le() aka &quot;lesser equal&quot; returns true, if the date is the same as $cmp or comes before $cmp
 

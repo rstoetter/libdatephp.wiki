@@ -3,7 +3,7 @@ Method SetMonth( )
  public   mixed libdatephp\cDate::SetMonth(integer $m)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 SetMonth() sets the month part of the date
 

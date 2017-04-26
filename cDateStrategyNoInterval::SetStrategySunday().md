@@ -3,7 +3,7 @@ Method SetStrategySunday( )
  public   mixed libdatephp\cDateStrategy::SetStrategySunday(integer $direction)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyNoInterval
+* Class name: [cDateStrategyNoInterval](libdatephp::cDateStrategyNoInterval.md)
 
 The method SetStrategySunday( ) controls, what to do if the algorithm encounters a sunday
 

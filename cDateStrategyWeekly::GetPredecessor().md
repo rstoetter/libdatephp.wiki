@@ -3,7 +3,7 @@ Method GetPredecessor( )
  public   \libdatephp\cDate libdatephp\cDateStrategy::GetPredecessor(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_prev)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyWeekly
+* Class name: [cDateStrategyWeekly](libdatephp::cDateStrategyWeekly.md)
 
 The method GetPredecessor( ) returns the previous date before $obj_date, which fits to the specifications
 

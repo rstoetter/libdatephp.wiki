@@ -3,7 +3,7 @@ Method SetDate( )
  public   mixed libdatephp\cDate::SetDate(integer $m, integer $d, integer $y)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 SetDate() sets the date
 

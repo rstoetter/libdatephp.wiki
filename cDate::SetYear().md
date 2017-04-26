@@ -3,7 +3,7 @@ Method SetYear( )
  public   mixed libdatephp\cDate::SetYear(integer $y)
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 SetYear() sets the year part of the date
 

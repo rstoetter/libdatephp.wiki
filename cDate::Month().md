@@ -3,7 +3,7 @@ Method Month( )
  public   integer libdatephp\cDate::Month()
 
 * Namespace : libdatephp
-* Class name: cDate
+* Class name: [cDate](libdatephp::cDate.md)
 
 Month() returns the month part of the date without leading zeroes
 

@@ -3,7 +3,7 @@ Method SetDayNumber( )
  public   mixed libdatephp\cDateStrategyDailyFixed::SetDayNumber(integer $set)
 
 * Namespace : libdatephp
-* Class name: cDateStrategyDailyFixed
+* Class name: [cDateStrategyDailyFixed](libdatephp::cDateStrategyDailyFixed.md)
 
 The method SetDayNumber( ) sets the specific day in the chosen period of time
 

@@ -3,7 +3,7 @@ Method cDateStrategySimpleDate( )
  public   mixed libdatephp\cDateStrategySimpleDate::cDateStrategySimpleDate($str)
 
 * Namespace : libdatephp
-* Class name: cDateStrategySimpleDate
+* Class name: [cDateStrategySimpleDate](libdatephp::cDateStrategySimpleDate.md)
 
 
 

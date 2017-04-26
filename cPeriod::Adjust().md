@@ -3,7 +3,7 @@ Method Adjust( )
  public   mixed libdatephp\cPeriod::Adjust(mixed $p)
 
 * Namespace : libdatephp
-* Class name: cPeriod
+* Class name: [cPeriod](libdatephp::cPeriod.md)
 
 Adjust() sets the boundaries of $p
 
