@@ -2,7 +2,7 @@ API Index
 =========
 
 * libdatephp
-    * [cDate](libdatephp-cDate.md)
+    * [cDate](libdatephp-cDate)
     * [cDateStrategy](libdatephp-cDateStrategy.md)
     * [cDateStrategyDaily](libdatephp-cDateStrategyDaily.md)
     * [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed.md)
