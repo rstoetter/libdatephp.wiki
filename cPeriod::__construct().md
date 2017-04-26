@@ -1,6 +1,6 @@
 Method __construct( )
 -----
- public   \libdatephp\cPeriod libdatephp\cPeriod::__construct()
+ public   \libdatephp\cPeriod libdatephp\cPeriod::__construct(mixed $a, mixed $b, integer $c, integer $d, integer $e, integer $f)
 
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
@@ -34,6 +34,13 @@ $p = new cPeriod( 11, 22, 2016, 11, 23, 2016 );
 
 
 
+#### Arguments
+* $a **mixed** - &lt;p&gt;can be an int as month or a timestamp or a cDate&lt;/p&gt;
+* $b **mixed** - &lt;p&gt;can be a date or an int as day or a cDate&lt;/p&gt;
+* $c **integer** - &lt;p&gt;the year of the first date&lt;/p&gt;
+* $d **integer** - &lt;p&gt;the month of the ending date&lt;/p&gt;
+* $e **integer** - &lt;p&gt;the day of the ending date&lt;/p&gt;
+* $f **integer** - &lt;p&gt;the year of the ending date&lt;/p&gt;
 
 
 

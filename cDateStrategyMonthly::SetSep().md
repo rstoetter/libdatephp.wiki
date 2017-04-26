@@ -1,6 +1,6 @@
 Method SetSep( )
 -----
- public   mixed libdatephp\cDateStrategyMonthly::SetSep()
+ public   mixed libdatephp\cDateStrategyMonthly::SetSep($set)
 
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
@@ -11,6 +11,8 @@ Method SetSep( )
 
 
 
+#### Arguments
+* $set **mixed**
 
 
 

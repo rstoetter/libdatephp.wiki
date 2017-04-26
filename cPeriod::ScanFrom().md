@@ -1,6 +1,6 @@
 Method ScanFrom( )
 -----
- public   mixed libdatephp\cPeriod::ScanFrom()
+ public   mixed libdatephp\cPeriod::ScanFrom(resource $fptr)
 
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
@@ -19,6 +19,8 @@ $p1-&gt;ScanFrom( $fptr );
 
 
 
+#### Arguments
+* $fptr **resource** - &lt;p&gt;the file handle of the input file&lt;/p&gt;
 
 
 

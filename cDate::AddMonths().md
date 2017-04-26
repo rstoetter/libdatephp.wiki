@@ -1,6 +1,6 @@
 Method AddMonths( )
 -----
- public   mixed libdatephp\cDate::AddMonths()
+ public   mixed libdatephp\cDate::AddMonths(integer $diff)
 
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
@@ -17,6 +17,8 @@ $dt-&gt;AddMonths( 3 )-&gt;AsSQL( );
 
 
 
+#### Arguments
+* $diff **integer** - &lt;p&gt;the number of months to add / subtract&lt;/p&gt;
 
 
 

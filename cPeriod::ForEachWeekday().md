@@ -1,6 +1,6 @@
 Method ForEachWeekday( )
 -----
- public   mixed libdatephp\cPeriod::ForEachWeekday()
+ public   mixed libdatephp\cPeriod::ForEachWeekday(string $func)
 
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
@@ -21,6 +21,8 @@ $p1-&gt;ForEachDate( $func );
 
 
 
+#### Arguments
+* $func **string** - &lt;p&gt;the function pointer&lt;/p&gt;
 
 See also
 ----------

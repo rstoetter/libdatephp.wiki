@@ -1,6 +1,6 @@
 Method SetLen( )
 -----
- public   mixed libdatephp\cPeriod::SetLen()
+ public   mixed libdatephp\cPeriod::SetLen(integer $len)
 
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
@@ -17,6 +17,8 @@ $p-&gt;SetLen( 14 );
 
 
 
+#### Arguments
+* $len **integer** - &lt;p&gt;the new ending date of the period of time&lt;/p&gt;
 
 
 

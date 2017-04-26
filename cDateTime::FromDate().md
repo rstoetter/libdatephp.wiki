@@ -1,6 +1,6 @@
 Method FromDate( )
 -----
- public   mixed libdatephp\cDateTime::FromDate()
+ public   mixed libdatephp\cDateTime::FromDate(\libdatephp\cDate $dt)
 
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime.md)
@@ -17,6 +17,8 @@ $dtm = new cDateTime( $dt );
 
 
 
+#### Arguments
+* $dt **[libdatephp\cDate](libdatephp_cDate.md)** - &lt;p&gt;a cDate value&lt;/p&gt;
 
 
 

@@ -1,6 +1,6 @@
 Method AddYears( )
 -----
- public   mixed libdatephp\cDate::AddYears()
+ public   mixed libdatephp\cDate::AddYears(integer $diff)
 
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
@@ -17,6 +17,8 @@ $dt-&gt;AddYears( - 2 )-&gt;AsSQL( );
 
 
 
+#### Arguments
+* $diff **integer** - &lt;p&gt;the number of years to add / subtract&lt;/p&gt;
 
 
 
