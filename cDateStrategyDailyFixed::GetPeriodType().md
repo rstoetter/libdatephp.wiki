@@ -1,7 +1,8 @@
 Method GetPeriodType( )
 -----
+```
  public   integer libdatephp\cDateStrategyDailyFixed::GetPeriodType()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed.md)
 

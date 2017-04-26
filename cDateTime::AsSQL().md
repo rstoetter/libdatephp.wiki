@@ -1,7 +1,8 @@
 Method AsSQL( )
 -----
+```
  public   string libdatephp\cDateTime::AsSQL()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime.md)
 

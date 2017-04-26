@@ -1,7 +1,8 @@
 Method GetDiff( )
 -----
+```
  public   integer libdatephp\cPeriod::GetDiff()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

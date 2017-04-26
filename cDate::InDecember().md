@@ -1,7 +1,8 @@
 Method InDecember( )
 -----
+```
  public   boolean libdatephp\cDate::InDecember()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

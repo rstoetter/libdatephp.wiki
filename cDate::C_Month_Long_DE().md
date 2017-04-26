@@ -1,7 +1,8 @@
 Method C_Month_Long_DE( )
 -----
+```
  public   string libdatephp\cDate::C_Month_Long_DE()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

@@ -1,7 +1,8 @@
 Method GetStartDate( )
 -----
+```
  public   \libdatephp\cDate libdatephp\cDateStrategy::GetStartDate()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval.md)
 

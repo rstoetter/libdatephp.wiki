@@ -1,7 +1,8 @@
 Method Dec( )
 -----
+```
  public   mixed libdatephp\cDate::Dec()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

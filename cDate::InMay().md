@@ -1,7 +1,8 @@
 Method InMay( )
 -----
+```
  public   boolean libdatephp\cDate::InMay()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

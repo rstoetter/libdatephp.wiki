@@ -1,7 +1,8 @@
 Method SetToday( )
 -----
+```
  public   mixed libdatephp\cPeriod::SetToday()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

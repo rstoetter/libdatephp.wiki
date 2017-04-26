@@ -1,7 +1,8 @@
 Method BOY( )
 -----
+```
  public   \libdatephp\cDate libdatephp\cDate::BOY()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

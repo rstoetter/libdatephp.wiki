@@ -1,7 +1,8 @@
 Method GetLast( )
 -----
+```
  public   \libdatephp\cDate libdatephp\cPeriod::GetLast()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

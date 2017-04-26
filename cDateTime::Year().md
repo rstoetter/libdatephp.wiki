@@ -1,7 +1,8 @@
 Method Year( )
 -----
+```
  public   integer libdatephp\cDateTime::Year()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime.md)
 

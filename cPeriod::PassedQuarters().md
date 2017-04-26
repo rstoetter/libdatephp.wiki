@@ -1,7 +1,8 @@
 Method PassedQuarters( )
 -----
+```
  public   integer libdatephp\cPeriod::PassedQuarters()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

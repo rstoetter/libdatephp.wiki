@@ -1,7 +1,8 @@
 Method NthQuarter( )
 -----
+```
  public   integer libdatephp\cPeriod::NthQuarter()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

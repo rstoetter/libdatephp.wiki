@@ -1,7 +1,8 @@
 Method GoEOM( )
 -----
+```
  public   mixed libdatephp\cPeriod::GoEOM()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

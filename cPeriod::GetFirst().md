@@ -1,7 +1,8 @@
 Method GetFirst( )
 -----
+```
  public   \libdatephp\cDate libdatephp\cPeriod::GetFirst()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

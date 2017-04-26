@@ -1,7 +1,8 @@
 Method EOQ( )
 -----
+```
  public   \libdatephp\cDate libdatephp\cDate::EOQ()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

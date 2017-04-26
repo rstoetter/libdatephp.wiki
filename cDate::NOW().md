@@ -1,7 +1,8 @@
 Method NOW( )
 -----
+```
  public   integer libdatephp\cDate::NOW()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

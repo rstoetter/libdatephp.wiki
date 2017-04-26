@@ -1,7 +1,8 @@
 Method GetWeekdayCount( )
 -----
+```
  public   integer libdatephp\cPeriod::GetWeekdayCount()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

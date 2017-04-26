@@ -1,7 +1,8 @@
 Method GoBOQ( )
 -----
+```
  public   mixed libdatephp\cPeriod::GoBOQ()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

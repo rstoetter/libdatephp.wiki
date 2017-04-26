@@ -1,7 +1,8 @@
 Method GetLen( )
 -----
+```
  public   integer libdatephp\cPeriod::GetLen()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

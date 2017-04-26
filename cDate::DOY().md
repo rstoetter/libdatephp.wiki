@@ -1,7 +1,8 @@
 Method DOY( )
 -----
+```
  public   integer libdatephp\cDate::DOY()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

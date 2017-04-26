@@ -1,7 +1,8 @@
 Method GetStrategyCelebrity( )
 -----
+```
  public   integer libdatephp\cDateStrategy::GetStrategyCelebrity()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDaily](libdatephp-cDateStrategyDaily.md)
 

@@ -1,7 +1,8 @@
 Method Day( )
 -----
+```
  public   integer libdatephp\cDate::Day()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

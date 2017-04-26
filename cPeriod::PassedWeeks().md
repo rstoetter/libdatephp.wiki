@@ -1,7 +1,8 @@
 Method PassedWeeks( )
 -----
+```
  public   integer libdatephp\cPeriod::PassedWeeks()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

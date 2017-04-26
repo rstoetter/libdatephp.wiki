@@ -1,7 +1,8 @@
 Method NthYear( )
 -----
+```
  public   integer libdatephp\cPeriod::NthYear()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

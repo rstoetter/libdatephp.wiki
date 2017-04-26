@@ -1,7 +1,8 @@
 Method LOQ( )
 -----
+```
  public   integer libdatephp\cDate::LOQ()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

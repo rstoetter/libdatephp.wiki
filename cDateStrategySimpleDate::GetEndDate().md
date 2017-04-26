@@ -1,7 +1,8 @@
 Method GetEndDate( )
 -----
+```
  public   \libdatephp\cDate libdatephp\cDateStrategy::GetEndDate()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate.md)
 

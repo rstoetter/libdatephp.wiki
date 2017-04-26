@@ -1,7 +1,8 @@
 Method C_Weekday_Long_DE( )
 -----
+```
  public   string libdatephp\cDate::C_Weekday_Long_DE()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

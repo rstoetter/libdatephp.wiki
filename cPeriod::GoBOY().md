@@ -1,7 +1,8 @@
 Method GoBOY( )
 -----
+```
  public   mixed libdatephp\cPeriod::GoBOY()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

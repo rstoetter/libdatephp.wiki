@@ -1,7 +1,8 @@
 Method AddDate( )
 -----
- public   mixed libdatephp\cDateStrategyNoInterval::AddDate($dateObj)
-
+```
+ public   mixed libdatephp\cDateStrategyNoInterval::AddDate()
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval.md)
 
@@ -11,8 +12,6 @@ Method AddDate( )
 
 
 
-#### Arguments
-* $dateObj **mixed**
 
 
 

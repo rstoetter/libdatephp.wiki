@@ -1,7 +1,8 @@
 Method SetDay( )
 -----
- public   mixed libdatephp\cDate::SetDay(integer $d)
-
+```
+ public   mixed libdatephp\cDate::SetDay()
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 
@@ -17,8 +18,6 @@ $dt-&gt;SetDay( 24 );
 
 
 
-#### Arguments
-* $d **integer** - &lt;p&gt;the day part&lt;/p&gt;
 
 
 

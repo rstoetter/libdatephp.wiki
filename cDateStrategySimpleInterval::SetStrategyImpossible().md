@@ -1,7 +1,8 @@
 Method SetStrategyImpossible( )
 -----
- public   mixed libdatephp\cDateStrategy::SetStrategyImpossible(integer $direction)
-
+```
+ public   mixed libdatephp\cDateStrategy::SetStrategyImpossible()
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval.md)
 
@@ -11,8 +12,6 @@ The method SetStrategyImpossible( ) controls, what to do if the algorithm encoun
 
 
 
-#### Arguments
-* $direction **integer** - &lt;p&gt;the way, how to calculate. Defaults to STRATEGY_DIRECTION_FORWARD&lt;/p&gt;
 
 See also
 ----------

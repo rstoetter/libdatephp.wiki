@@ -1,7 +1,8 @@
 Method Quarter( )
 -----
+```
  public   integer libdatephp\cDate::Quarter()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

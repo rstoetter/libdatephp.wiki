@@ -1,7 +1,8 @@
 Method WOM( )
 -----
+```
  public   integer libdatephp\cDate::WOM()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

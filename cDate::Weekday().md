@@ -1,7 +1,8 @@
 Method Weekday( )
 -----
+```
  public   integer libdatephp\cDate::Weekday()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

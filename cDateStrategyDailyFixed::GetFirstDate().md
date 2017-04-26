@@ -1,7 +1,8 @@
 Method GetFirstDate( )
 -----
+```
  public  abstract   \libdatephp\cDate libdatephp\cDateStrategy::GetFirstDate()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed.md)
 * This is an **abstract** method

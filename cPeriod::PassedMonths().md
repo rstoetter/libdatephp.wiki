@@ -1,7 +1,8 @@
 Method PassedMonths( )
 -----
+```
  public   integer libdatephp\cPeriod::PassedMonths()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

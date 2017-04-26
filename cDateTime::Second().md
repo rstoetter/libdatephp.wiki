@@ -1,7 +1,8 @@
 Method Second( )
 -----
+```
  public   integer libdatephp\cDateTime::Second()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime.md)
 

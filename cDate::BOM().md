@@ -1,7 +1,8 @@
 Method BOM( )
 -----
+```
  public   \libdatephp\cDate libdatephp\cDate::BOM()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

@@ -1,5 +1,5 @@
 API Index
------
+=========
 
 * libdatephp
     * [cDate](libdatephp-cDate.md)

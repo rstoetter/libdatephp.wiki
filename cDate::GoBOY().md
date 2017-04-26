@@ -1,7 +1,8 @@
 Method GoBOY( )
 -----
+```
  public   mixed libdatephp\cDate::GoBOY()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

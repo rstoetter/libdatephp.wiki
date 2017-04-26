@@ -1,7 +1,8 @@
 Method DOQ( )
 -----
+```
  public   integer libdatephp\cDate::DOQ()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

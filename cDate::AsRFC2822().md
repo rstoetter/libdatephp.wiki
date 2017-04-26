@@ -1,7 +1,8 @@
 Method AsRFC2822( )
 -----
+```
  public   string libdatephp\cDate::AsRFC2822()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

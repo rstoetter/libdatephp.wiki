@@ -1,7 +1,8 @@
 Method C_Month_Short_EN( )
 -----
+```
  public   string libdatephp\cDate::C_Month_Short_EN()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

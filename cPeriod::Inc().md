@@ -1,7 +1,8 @@
 Method Inc( )
 -----
+```
  public   mixed libdatephp\cPeriod::Inc()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

@@ -1,7 +1,8 @@
 Method AsString( )
 -----
+```
  public  abstract   string libdatephp\cDateStrategy::AsString()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed.md)
 * This is an **abstract** method

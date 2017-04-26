@@ -1,7 +1,8 @@
 Method GetN( )
 -----
- public   \libdatephp\cDate libdatephp\cPeriod::GetN(integer $n)
-
+```
+ public   \libdatephp\cDate libdatephp\cPeriod::GetN()
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 
@@ -18,8 +19,6 @@ echo $p1-&gt;GetN( 3 );
 
 
 
-#### Arguments
-* $n **integer** - &lt;p&gt;the zero based index of the wanted day&lt;/p&gt;
 
 
 

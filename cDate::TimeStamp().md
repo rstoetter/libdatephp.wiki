@@ -1,7 +1,8 @@
 Method TimeStamp( )
 -----
+```
  public   integer libdatephp\cDate::TimeStamp()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

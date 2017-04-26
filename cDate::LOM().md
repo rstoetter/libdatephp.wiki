@@ -1,7 +1,8 @@
 Method LOM( )
 -----
+```
  public   integer libdatephp\cDate::LOM()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

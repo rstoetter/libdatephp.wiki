@@ -1,7 +1,8 @@
 Method BOQ( )
 -----
+```
  public   \libdatephp\cDate libdatephp\cDate::BOQ()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

@@ -1,7 +1,8 @@
 Method ts2mdy( )
 -----
+```
  private   mixed libdatephp\cDate::ts2mdy()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

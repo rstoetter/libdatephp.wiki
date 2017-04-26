@@ -1,7 +1,8 @@
 Method Adjust( )
 -----
- public   mixed libdatephp\cPeriod::Adjust(mixed $p)
-
+```
+ public   mixed libdatephp\cPeriod::Adjust()
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 
@@ -18,8 +19,6 @@ echo $p1-&gt;Adjust( $p2 );
 
 
 
-#### Arguments
-* $p **mixed** - &lt;p&gt;the cDate or cPeriod where the new setting should be taken from&lt;/p&gt;
 
 
 

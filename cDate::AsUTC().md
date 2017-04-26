@@ -1,7 +1,8 @@
 Method AsUTC( )
 -----
+```
  public   string libdatephp\cDate::AsUTC()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

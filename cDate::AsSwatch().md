@@ -1,7 +1,8 @@
 Method AsSwatch( )
 -----
+```
  public   string libdatephp\cDate::AsSwatch()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

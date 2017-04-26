@@ -1,7 +1,8 @@
 Method LOY( )
 -----
+```
  public   integer libdatephp\cDate::LOY()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

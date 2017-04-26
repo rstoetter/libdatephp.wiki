@@ -1,7 +1,8 @@
 Method NthMonth( )
 -----
+```
  public   integer libdatephp\cPeriod::NthMonth()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

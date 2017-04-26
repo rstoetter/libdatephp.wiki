@@ -1,7 +1,8 @@
 Method GetStrategySunday( )
 -----
+```
  public   integer libdatephp\cDateStrategy::GetStrategySunday()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed.md)
 

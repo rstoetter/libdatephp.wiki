@@ -1,7 +1,8 @@
 Method ResetHolidays( )
 -----
+```
  public   mixed libdatephp\cDateStrategy::ResetHolidays()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategy](libdatephp-cDateStrategy.md)
 

@@ -1,7 +1,8 @@
 Method NOQ( )
 -----
+```
  public   integer libdatephp\cDate::NOQ()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

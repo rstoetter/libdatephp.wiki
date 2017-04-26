@@ -1,7 +1,8 @@
 Method Hour( )
 -----
+```
  public   integer libdatephp\cDateTime::Hour()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime.md)
 

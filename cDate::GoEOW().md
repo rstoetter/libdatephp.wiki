@@ -1,7 +1,8 @@
 Method GoEOW( )
 -----
+```
  public   mixed libdatephp\cDate::GoEOW()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

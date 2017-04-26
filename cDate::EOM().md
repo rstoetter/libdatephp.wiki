@@ -1,7 +1,8 @@
 Method EOM( )
 -----
+```
  public   \libdatephp\cDate libdatephp\cDate::EOM()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

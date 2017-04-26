@@ -1,7 +1,8 @@
 Method Month( )
 -----
+```
  public   integer libdatephp\cDateTime::Month()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime.md)
 

@@ -1,7 +1,8 @@
 Method IsDST( )
 -----
+```
  public   boolean libdatephp\cDate::IsDST()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

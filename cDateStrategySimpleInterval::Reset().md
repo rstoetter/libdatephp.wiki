@@ -1,7 +1,8 @@
 Method Reset( )
 -----
+```
  public   mixed libdatephp\cDateStrategy::Reset()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval.md)
 

@@ -1,7 +1,8 @@
 Method AsDMY0( )
 -----
+```
  public   string libdatephp\cDate::AsDMY0()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

@@ -1,7 +1,8 @@
 Method InApril( )
 -----
+```
  public   boolean libdatephp\cDate::InApril()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

@@ -1,7 +1,8 @@
 Method GoEOY( )
 -----
+```
  public   mixed libdatephp\cPeriod::GoEOY()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

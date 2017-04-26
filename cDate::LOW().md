@@ -1,7 +1,8 @@
 Method LOW( )
 -----
+```
  public   integer libdatephp\cDate::LOW()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

@@ -1,7 +1,8 @@
 Method AsAMPM( )
 -----
+```
  public   string libdatephp\cDate::AsAMPM()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

@@ -1,7 +1,8 @@
 Method Inc( )
 -----
+```
  public   mixed libdatephp\cDate::Inc()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

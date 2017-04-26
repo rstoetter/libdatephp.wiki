@@ -1,7 +1,8 @@
 Method GetDayNumber( )
 -----
+```
  public   integer libdatephp\cDateStrategyDailyFixed::GetDayNumber()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed.md)
 

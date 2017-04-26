@@ -1,7 +1,8 @@
 Method le( )
 -----
- public   boolean libdatephp\cDate::le(mixed $cmp)
-
+```
+ public   boolean libdatephp\cDate::le()
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 
@@ -17,8 +18,6 @@ if ( $dt-&gt;le( cDate( ) ) ) do_someting( );
 
 
 
-#### Arguments
-* $cmp **mixed** - &lt;p&gt;timestamp or cDate&lt;/p&gt;
 
 
 

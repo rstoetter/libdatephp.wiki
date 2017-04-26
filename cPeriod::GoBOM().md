@@ -1,7 +1,8 @@
 Method GoBOM( )
 -----
+```
  public   mixed libdatephp\cPeriod::GoBOM()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

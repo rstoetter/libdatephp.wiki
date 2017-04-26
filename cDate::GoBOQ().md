@@ -1,7 +1,8 @@
 Method GoBOQ( )
 -----
+```
  public   mixed libdatephp\cDate::GoBOQ()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

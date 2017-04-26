@@ -1,7 +1,8 @@
 Method SetNow( )
 -----
+```
  public   mixed libdatephp\cDateTime::SetNow()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime.md)
 

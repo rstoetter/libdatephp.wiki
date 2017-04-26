@@ -1,7 +1,8 @@
 Method Set( )
 -----
- public   mixed libdatephp\cPeriod::Set(\libdatephp\cDate $oFirst, \libdatephp\cDate $oLast)
-
+```
+ public   mixed libdatephp\cPeriod::Set()
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 
@@ -17,9 +18,6 @@ $p-&gt;Set( new cDate( 11, 23, 2017 ), new cDate( 11, 27, 2017 ) );
 
 
 
-#### Arguments
-* $oFirst **[libdatephp\cDate](libdatephp-cDate.md)** - &lt;p&gt;the starting point of the period of time&lt;/p&gt;
-* $oLast **[libdatephp\cDate](libdatephp-cDate.md)** - &lt;p&gt;the ending date of the period of time&lt;/p&gt;
 
 
 

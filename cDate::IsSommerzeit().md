@@ -1,7 +1,8 @@
 Method IsSommerzeit( )
 -----
+```
  public   boolean libdatephp\cDate::IsSommerzeit()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

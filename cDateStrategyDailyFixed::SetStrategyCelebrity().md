@@ -1,7 +1,8 @@
 Method SetStrategyCelebrity( )
 -----
- public   mixed libdatephp\cDateStrategy::SetStrategyCelebrity(integer $direction)
-
+```
+ public   mixed libdatephp\cDateStrategy::SetStrategyCelebrity()
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed.md)
 
@@ -11,8 +12,6 @@ The method SetStrategyCelebrity( ) controls, what to do if the algorithm encount
 
 
 
-#### Arguments
-* $direction **integer** - &lt;p&gt;the way, how to calculate. Defaults to STRATEGY_DIRECTION_LEAVE&lt;/p&gt;
 
 See also
 ----------

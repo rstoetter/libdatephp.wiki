@@ -1,7 +1,8 @@
 Method DOW( )
 -----
+```
  public   integer libdatephp\cDate::DOW()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

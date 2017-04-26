@@ -1,7 +1,8 @@
 Method GoBOW( )
 -----
+```
  public   mixed libdatephp\cDate::GoBOW()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

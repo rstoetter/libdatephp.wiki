@@ -1,7 +1,8 @@
 Method GetStrategyImpossible( )
 -----
+```
  public   integer libdatephp\cDateStrategy::GetStrategyImpossible()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed.md)
 

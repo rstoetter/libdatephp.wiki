@@ -1,7 +1,8 @@
 Method GetStrategyHoliday( )
 -----
+```
  public   integer libdatephp\cDateStrategy::GetStrategyHoliday()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval.md)
 

@@ -1,7 +1,8 @@
 Method JustOneDay( )
 -----
+```
  public   boolean libdatephp\cPeriod::JustOneDay()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

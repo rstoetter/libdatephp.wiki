@@ -1,7 +1,8 @@
 Method DOM( )
 -----
+```
  public   integer libdatephp\cDate::DOM()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

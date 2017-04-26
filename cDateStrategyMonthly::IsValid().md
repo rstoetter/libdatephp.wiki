@@ -1,7 +1,8 @@
 Method IsValid( )
 -----
+```
  public  abstract   boolean libdatephp\cDateStrategy::IsValid()
-
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
 * This is an **abstract** method

@@ -1,7 +1,8 @@
 Method NthWeek( )
 -----
+```
  public   integer libdatephp\cPeriod::NthWeek()
-
+```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
 

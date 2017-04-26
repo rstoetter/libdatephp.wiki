@@ -1,7 +1,8 @@
 Method cDateStrategyMonthlyFixed( )
 -----
- public   mixed libdatephp\cDateStrategyMonthlyFixed::cDateStrategyMonthlyFixed($str)
-
+```
+ public   mixed libdatephp\cDateStrategyMonthlyFixed::cDateStrategyMonthlyFixed()
+```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed.md)
 
@@ -11,8 +12,6 @@ Method cDateStrategyMonthlyFixed( )
 
 
 
-#### Arguments
-* $str **mixed**
 
 
 

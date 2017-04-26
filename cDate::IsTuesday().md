@@ -1,7 +1,8 @@
 Method IsTuesday( )
 -----
+```
  public   boolean libdatephp\cDate::IsTuesday()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 

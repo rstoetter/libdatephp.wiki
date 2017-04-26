@@ -1,7 +1,8 @@
 Method GoEOQ( )
 -----
+```
  public   mixed libdatephp\cDate::GoEOQ()
-
+```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
 
