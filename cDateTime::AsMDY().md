@@ -1,6 +1,6 @@
 Method AsMDY( )
 -----
- public   string libdatephp\cDateTime::AsMDY()
+ public   string libdatephp\cDateTime::AsMDY(boolean $withouttime)
 
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime.md)
@@ -17,6 +17,8 @@ echo $dtm-&gt;AsMDY( );
 
 
 
+#### Arguments
+* $withouttime **boolean** - &lt;p&gt;defaults to false. when true, then merely the date part of the timestamp will be returned&lt;/p&gt;
 
 
 

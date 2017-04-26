@@ -1,6 +1,6 @@
 Method ScanFrom( )
 -----
- public   mixed libdatephp\cDate::ScanFrom()
+ public   mixed libdatephp\cDate::ScanFrom(resource $fptr)
 
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
@@ -19,6 +19,8 @@ $dt-&gt;ScanFrom( $fh );
 
 
 
+#### Arguments
+* $fptr **resource** - &lt;p&gt;the file handle of the file to read from&lt;/p&gt;
 
 
 

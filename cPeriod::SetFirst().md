@@ -1,6 +1,6 @@
 Method SetFirst( )
 -----
- public   mixed libdatephp\cPeriod::SetFirst()
+ public   mixed libdatephp\cPeriod::SetFirst(\libdatephp\cDate $oFirst)
 
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
@@ -17,6 +17,8 @@ $p-&gt;SetFirst( new cDate( 11, 23, 2017 ) );
 
 
 
+#### Arguments
+* $oFirst **[libdatephp\cDate](libdatephp-cDate.md)** - &lt;p&gt;the new starting date of the period of time&lt;/p&gt;
 
 
 

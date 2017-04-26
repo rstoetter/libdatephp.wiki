@@ -1,6 +1,6 @@
 Method AddYears( )
 -----
- public   mixed libdatephp\cPeriod::AddYears()
+ public   mixed libdatephp\cPeriod::AddYears(integer $i)
 
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
@@ -17,6 +17,8 @@ echo $p1-&gt;AddYears( 3 );
 
 
 
+#### Arguments
+* $i **integer** - &lt;p&gt;how much years the managed period of time should be moved, can be negative. $i defaults to 1&lt;/p&gt;
 
 
 

@@ -1,6 +1,6 @@
 Method cDateStrategyWeekly( )
 -----
- public   mixed libdatephp\cDateStrategyWeekly::cDateStrategyWeekly()
+ public   mixed libdatephp\cDateStrategyWeekly::cDateStrategyWeekly($str)
 
 * Namespace : libdatephp
 * Class name: [cDateStrategyWeekly](libdatephp-cDateStrategyWeekly.md)
@@ -11,6 +11,8 @@ Method cDateStrategyWeekly( )
 
 
 
+#### Arguments
+* $str **mixed**
 
 
 
