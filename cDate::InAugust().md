@@ -4,7 +4,7 @@ Method InAugust( )
  public   boolean libdatephp\cDate::InAugust()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 InAugust() returns true, if the date lies in an August
 

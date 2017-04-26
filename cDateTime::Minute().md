@@ -4,7 +4,7 @@ Method Minute( )
  public   integer libdatephp\cDateTime::Minute()
 ```
 * Namespace : libdatephp
-* Class name: [cDateTime](libdatephp-cDateTime.md)
+* Class name: [cDateTime](libdatephp-cDateTime)
 
 Minute( ) returns the minutes part of the timestamp
 

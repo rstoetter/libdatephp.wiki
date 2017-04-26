@@ -1,10 +1,10 @@
 Method lt( )
 -----
 ```
- public   boolean libdatephp\cDate::lt()
+ public   boolean libdatephp\cDate::lt(mixed $cmp)
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 lt() aka &quot;less than&quot; returns true, if the date is before the date $cmp
 
@@ -18,6 +18,8 @@ if ( $dt-&gt;lt( cDate( ) ) ) do_someting( );
 
 
 
+#### Arguments
+* $cmp **mixed** - &lt;p&gt;timestamp or cDate&lt;/p&gt;
 
 
 

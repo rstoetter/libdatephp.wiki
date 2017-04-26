@@ -4,7 +4,7 @@ Method Day( )
  public   integer libdatephp\cDateTime::Day()
 ```
 * Namespace : libdatephp
-* Class name: [cDateTime](libdatephp-cDateTime.md)
+* Class name: [cDateTime](libdatephp-cDateTime)
 
 Day( ) returns the day part of the timestamp
 

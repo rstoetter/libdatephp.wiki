@@ -4,7 +4,7 @@ Method GoEOM( )
  public   mixed libdatephp\cDate::GoEOM()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 GoEOM() aka &quot;Go to bottom of month&quot; sets the date to the end ( last day) of the month of the managed date
 

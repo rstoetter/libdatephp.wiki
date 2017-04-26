@@ -4,7 +4,7 @@ Method InJanuary( )
  public   boolean libdatephp\cDate::InJanuary()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 InJanuary() returns true, if the date lies in a January
 

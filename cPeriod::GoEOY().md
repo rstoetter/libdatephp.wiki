@@ -4,7 +4,7 @@ Method GoEOY( )
  public   mixed libdatephp\cPeriod::GoEOY()
 ```
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp-cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod)
 
 GoEOY() moves the whole managed period of time to the end of the year (the 31th December ) of the
 starting date. Starting and ending date are changed and the length of the period of time will be kept.

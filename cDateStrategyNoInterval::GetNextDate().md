@@ -1,10 +1,10 @@
 Method GetNextDate( )
 -----
 ```
- public   mixed libdatephp\cDateStrategyNoInterval::GetNextDate()
+ public   mixed libdatephp\cDateStrategyNoInterval::GetNextDate($datestart, $dateisfirst)
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval.md)
+* Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval)
 
 
 
@@ -12,6 +12,9 @@ Method GetNextDate( )
 
 
 
+#### Arguments
+* $datestart **mixed**
+* $dateisfirst **mixed**
 
 
 

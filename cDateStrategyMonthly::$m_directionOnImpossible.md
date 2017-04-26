@@ -3,7 +3,7 @@ Property $m_directionOnImpossible
  protected   protected integer $m_directionOnImpossible = self::STRATEGY_DIRECTION_FORWARD
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
+* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
 
 The member variable m_directionOnImpossible controls the behaviour of the algorithm, when it encounters an impossible situation
 

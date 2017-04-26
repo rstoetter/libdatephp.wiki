@@ -4,7 +4,7 @@ Method PassedYears( )
  public   integer libdatephp\cPeriod::PassedYears()
 ```
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp-cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod)
 
 PassedYears() returns the full (!) years between starting date and ending date
 

@@ -1,10 +1,10 @@
 Method IsDate( )
 -----
 ```
- public   mixed libdatephp\cDateStrategyNoInterval::IsDate()
+ public   mixed libdatephp\cDateStrategyNoInterval::IsDate($dateObj)
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval.md)
+* Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval)
 
 
 
@@ -12,6 +12,8 @@ Method IsDate( )
 
 
 
+#### Arguments
+* $dateObj **mixed**
 
 
 

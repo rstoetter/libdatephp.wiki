@@ -4,7 +4,7 @@ Method SetToday( )
  public   mixed libdatephp\cDate::SetToday()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 SetToday() sets the date on today
 

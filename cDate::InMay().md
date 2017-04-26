@@ -4,7 +4,7 @@ Method InMay( )
  public   boolean libdatephp\cDate::InMay()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 InMay() returns true, if the date lies in May
 

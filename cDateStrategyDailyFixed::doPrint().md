@@ -1,10 +1,10 @@
 Method doPrint( )
 -----
 ```
- private   mixed libdatephp\cDateStrategy::doPrint($dt, $follower)
+ private   mixed libdatephp\cDateStrategy::doPrint()
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed.md)
+* Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
 
 
 
@@ -12,9 +12,6 @@ Method doPrint( )
 
 
 
-#### Arguments
-* $dt **mixed**
-* $follower **mixed**
 
 
 

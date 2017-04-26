@@ -4,7 +4,7 @@ Method InMarch( )
  public   boolean libdatephp\cDate::InMarch()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 InMarch() returns true, if the date lies in a March
 

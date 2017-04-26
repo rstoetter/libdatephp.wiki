@@ -4,7 +4,7 @@ Method Reset( )
  public   mixed libdatephp\cDateStrategy::Reset()
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval.md)
+* Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval)
 
 The method Reset( ) resets the start date to today and sets the and date to null
 

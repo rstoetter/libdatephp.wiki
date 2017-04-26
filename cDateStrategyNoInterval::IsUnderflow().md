@@ -1,10 +1,10 @@
 Method IsUnderflow( )
 -----
 ```
- protected   boolean libdatephp\cDateStrategy::IsUnderflow($dt)
+ protected   boolean libdatephp\cDateStrategy::IsUnderflow()
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval.md)
+* Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval)
 
 The method IsUnderflow( ) returns true, when the cDate $dt is lesser than the starting date
 
@@ -12,8 +12,6 @@ The method IsUnderflow( ) returns true, when the cDate $dt is lesser than the st
 
 
 
-#### Arguments
-* $dt **mixed** - &lt;p&gt;cDate the date, which should be checked, whether it is in the calculated period of time.&lt;/p&gt;
 
 See also
 ----------

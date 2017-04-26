@@ -4,7 +4,7 @@ Method HasEndDate( )
  public   boolean libdatephp\cDateStrategy::HasEndDate()
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategy](libdatephp-cDateStrategy.md)
+* Class name: [cDateStrategy](libdatephp-cDateStrategy)
 
 The method HasEndDate( ) returns true, if the ending date is not null
 

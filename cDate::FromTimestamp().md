@@ -1,10 +1,10 @@
 Method FromTimestamp( )
 -----
 ```
- public   mixed libdatephp\cDate::FromTimestamp()
+ public   mixed libdatephp\cDate::FromTimestamp($ts)
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 FromTimestamp() sets the internal day according to a timestamp
 
@@ -18,6 +18,8 @@ $dt-&gt;FromDate( 20187 );
 
 
 
+#### Arguments
+* $ts **mixed** - &lt;p&gt;int the timestamp to copy from&lt;/p&gt;
 
 
 

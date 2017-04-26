@@ -1,10 +1,10 @@
 Method IsBetweenLimits( )
 -----
 ```
- protected   boolean libdatephp\cDateStrategy::IsBetweenLimits($dt)
+ protected   boolean libdatephp\cDateStrategy::IsBetweenLimits()
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate.md)
+* Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate)
 
 The method IsBetweenLimits( ) returns true, when the cDate $dt is greater or equal the starting date and $dt is less or equal the ending date
 
@@ -12,8 +12,6 @@ The method IsBetweenLimits( ) returns true, when the cDate $dt is greater or equ
 
 
 
-#### Arguments
-* $dt **mixed** - &lt;p&gt;cDate the date, which should be checked, whether it is in the calculated period of time.&lt;/p&gt;
 
 See also
 ----------

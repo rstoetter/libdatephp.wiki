@@ -4,7 +4,7 @@ Method GetWeekdayCount( )
  public   integer libdatephp\cPeriod::GetWeekdayCount()
 ```
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp-cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod)
 
 GetWeekdayCount() returns the number of weekdays between the starting and the ending date
 

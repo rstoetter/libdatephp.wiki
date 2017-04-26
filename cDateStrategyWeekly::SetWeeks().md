@@ -1,10 +1,10 @@
 Method SetWeeks( )
 -----
 ```
- public   mixed libdatephp\cDateStrategyWeekly::SetWeeks()
+ public   mixed libdatephp\cDateStrategyWeekly::SetWeeks($set)
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyWeekly](libdatephp-cDateStrategyWeekly.md)
+* Class name: [cDateStrategyWeekly](libdatephp-cDateStrategyWeekly)
 
 
 
@@ -12,6 +12,8 @@ Method SetWeeks( )
 
 
 
+#### Arguments
+* $set **mixed**
 
 
 

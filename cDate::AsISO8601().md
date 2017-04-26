@@ -4,7 +4,7 @@ Method AsISO8601( )
  public   string libdatephp\cDate::AsISO8601()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 AsISO8601() returns the ISO representation of the date
 

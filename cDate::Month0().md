@@ -4,7 +4,7 @@ Method Month0( )
  public   string libdatephp\cDate::Month0()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 Month0() returns the month part of the date with leading zeroes
 

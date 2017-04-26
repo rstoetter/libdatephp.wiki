@@ -3,7 +3,7 @@ Property $m_directionOnCelebrity
  protected   protected integer $m_directionOnCelebrity = self::STRATEGY_DIRECTION_LEAVE
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyDaily](libdatephp-cDateStrategyDaily.md)
+* Class name: [cDateStrategyDaily](libdatephp-cDateStrategyDaily)
 
 The member variable m_directionOnCelebrity controls the behaviour of the algorithm, when it encounters a celebrity
 

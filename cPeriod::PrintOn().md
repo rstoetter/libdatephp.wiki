@@ -1,10 +1,10 @@
 Method PrintOn( )
 -----
 ```
- public   mixed libdatephp\cPeriod::PrintOn()
+ public   mixed libdatephp\cPeriod::PrintOn(resource $fptr)
 ```
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp-cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod)
 
 PrintOn() writes the starting and the ending date to the file pointer $fptr
 
@@ -20,6 +20,8 @@ $p1-&gt;printOn( $fptr );
 
 
 
+#### Arguments
+* $fptr **resource** - &lt;p&gt;the file handle of the output file&lt;/p&gt;
 
 See also
 ----------

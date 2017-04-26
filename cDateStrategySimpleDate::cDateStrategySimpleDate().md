@@ -1,10 +1,10 @@
 Method cDateStrategySimpleDate( )
 -----
 ```
- public   mixed libdatephp\cDateStrategySimpleDate::cDateStrategySimpleDate()
+ public   mixed libdatephp\cDateStrategySimpleDate::cDateStrategySimpleDate($str)
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate.md)
+* Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate)
 
 
 
@@ -12,6 +12,8 @@ Method cDateStrategySimpleDate( )
 
 
 
+#### Arguments
+* $str **mixed**
 
 
 

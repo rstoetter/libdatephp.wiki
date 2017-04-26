@@ -4,7 +4,7 @@ Method Month( )
  public   integer libdatephp\cDateTime::Month()
 ```
 * Namespace : libdatephp
-* Class name: [cDateTime](libdatephp-cDateTime.md)
+* Class name: [cDateTime](libdatephp-cDateTime)
 
 Month( ) returns the month part of the timestam
 

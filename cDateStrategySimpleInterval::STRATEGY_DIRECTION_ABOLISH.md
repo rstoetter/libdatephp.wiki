@@ -3,7 +3,7 @@ Constant STRATEGY_DIRECTION_ABOLISH
     const STRATEGY_DIRECTION_ABOLISH = 3
 
 * Namespace : libdatephp
-* Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval.md)
+* Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval)
 
 The STRATEGY_DIRECTION_XXX constants control the behaviour of the algorithm, when certain situations take place.
 

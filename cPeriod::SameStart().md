@@ -1,10 +1,10 @@
 Method SameStart( )
 -----
 ```
- public   boolean libdatephp\cPeriod::SameStart()
+ public   boolean libdatephp\cPeriod::SameStart(mixed $obj)
 ```
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp-cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod)
 
 SameStart() returns true, if $obj has the same starting date
 
@@ -19,6 +19,8 @@ if ( $p1-&gt;SameStart( $p2 ) ) do_something( );
 
 
 
+#### Arguments
+* $obj **mixed** - &lt;p&gt;the other period of time or a cDate&lt;/p&gt;
 
 
 

@@ -1,10 +1,10 @@
 Method SetStartDate( )
 -----
 ```
- public   mixed libdatephp\cDateStrategy::SetStartDate()
+ public   mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyDaily](libdatephp-cDateStrategyDaily.md)
+* Class name: [cDateStrategyDaily](libdatephp-cDateStrategyDaily)
 
 The method SetStartDate( ) sets the date, where the calculations should start
 
@@ -12,6 +12,8 @@ The method SetStartDate( ) sets the date, where the calculations should start
 
 
 
+#### Arguments
+* $obj_date **mixed** - &lt;p&gt;cDate the start date&lt;/p&gt;
 
 
 

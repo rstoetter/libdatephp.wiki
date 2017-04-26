@@ -4,7 +4,7 @@ Method WOY( )
  public   integer libdatephp\cDate::WOY()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 WOY() returns the Nuber of the week in the year the date belongs to. Same as NOW()
 

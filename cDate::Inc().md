@@ -4,7 +4,7 @@ Method Inc( )
  public   mixed libdatephp\cDate::Inc()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 Inc() increments the managed date ( sets the date to the next day)
 

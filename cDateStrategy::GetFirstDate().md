@@ -4,7 +4,7 @@ Method GetFirstDate( )
  public  abstract   \libdatephp\cDate libdatephp\cDateStrategy::GetFirstDate()
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategy](libdatephp-cDateStrategy.md)
+* Class name: [cDateStrategy](libdatephp-cDateStrategy)
 * This is an **abstract** method
 
 The ABSTRACT method GetFirstDate( ) returns the first valid date of the series to be calculated according to the specifications

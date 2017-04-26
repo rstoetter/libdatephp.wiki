@@ -4,7 +4,7 @@ Method SetToday( )
  public   mixed libdatephp\cPeriod::SetToday()
 ```
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp-cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod)
 
 SetToday() sets the starting and the ending date of the period of time to the actual dae
 

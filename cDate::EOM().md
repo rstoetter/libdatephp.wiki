@@ -4,7 +4,7 @@ Method EOM( )
  public   \libdatephp\cDate libdatephp\cDate::EOM()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 EOM() aka &quot;end of month&quot; returns the cDate value of the day which is the last day of the month the managed date is in
 

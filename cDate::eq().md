@@ -1,10 +1,10 @@
 Method eq( )
 -----
 ```
- public   boolean libdatephp\cDate::eq()
+ public   boolean libdatephp\cDate::eq(mixed $cmp)
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 eq() aka &quot;equals&quot; returns true, if the date is the same as the date in the parameter
 
@@ -18,6 +18,8 @@ if ( $dt-&gt;eq( cDate( ) ) ) do_someting( );
 
 
 
+#### Arguments
+* $cmp **mixed** - &lt;p&gt;timestamp or cDate&lt;/p&gt;
 
 
 

@@ -4,7 +4,7 @@ Method GoEOW( )
  public   mixed libdatephp\cDate::GoEOW()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 GoEOW() aka &quot;Go to end of week&quot; sets the date to the start ( saturday ) of the week of the managed date
 

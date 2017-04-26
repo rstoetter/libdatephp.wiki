@@ -1,10 +1,10 @@
 Method GetPrevTerminDate( )
 -----
 ```
- public   mixed libdatephp\cDateStrategySimpleDate::GetPrevTerminDate()
+ public   mixed libdatephp\cDateStrategySimpleDate::GetPrevTerminDate($datestart, $dateisfirst)
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate.md)
+* Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate)
 
 
 
@@ -12,6 +12,9 @@ Method GetPrevTerminDate( )
 
 
 
+#### Arguments
+* $datestart **mixed**
+* $dateisfirst **mixed**
 
 
 

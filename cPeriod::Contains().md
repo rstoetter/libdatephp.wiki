@@ -1,10 +1,10 @@
 Method Contains( )
 -----
 ```
- public   boolean libdatephp\cPeriod::Contains()
+ public   boolean libdatephp\cPeriod::Contains(mixed $obj)
 ```
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp-cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod)
 
 Contains() returns true, if $obj is part of the managed period of time
 
@@ -19,6 +19,8 @@ if ( $p1-&gt;Contains( $p2 ) ) do_something( );
 
 
 
+#### Arguments
+* $obj **mixed** - &lt;p&gt;the other period of time or a cDate&lt;/p&gt;
 
 
 

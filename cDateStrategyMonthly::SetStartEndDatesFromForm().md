@@ -4,7 +4,7 @@ Method SetStartEndDatesFromForm( )
  protected   mixed libdatephp\cDateStrategy::SetStartEndDatesFromForm()
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
+* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
 
 deprecated
 

@@ -4,7 +4,7 @@ Method GetStrategySaturday( )
  public   integer libdatephp\cDateStrategy::GetStrategySaturday()
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed.md)
+* Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed)
 
 The method GetStrategySaturday( ) returns, what to do, if the algorithm encounters a saturday
 

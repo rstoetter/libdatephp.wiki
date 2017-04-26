@@ -4,7 +4,7 @@ Method Year( )
  public   integer libdatephp\cDateTime::Year()
 ```
 * Namespace : libdatephp
-* Class name: [cDateTime](libdatephp-cDateTime.md)
+* Class name: [cDateTime](libdatephp-cDateTime)
 
 Year( ) returns the four-digit year part of the timestamp
 

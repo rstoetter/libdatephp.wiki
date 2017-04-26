@@ -4,7 +4,7 @@ Method IsDST( )
  public   boolean libdatephp\cDate::IsDST()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 IsDST() returns true, if the date is in DST  Same as IsSommerzeit( ).
 

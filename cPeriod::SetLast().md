@@ -1,10 +1,10 @@
 Method SetLast( )
 -----
 ```
- public   mixed libdatephp\cPeriod::SetLast()
+ public   mixed libdatephp\cPeriod::SetLast($oLast)
 ```
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp-cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod)
 
 SetFirst() sets the ending date of the period of time
 
@@ -18,6 +18,8 @@ $p-&gt;SetLast( new cDate( 12, 23, 2017 ) );
 
 
 
+#### Arguments
+* $oLast **mixed**
 
 
 

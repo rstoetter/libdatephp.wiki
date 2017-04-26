@@ -1,10 +1,10 @@
 Method AddHoliday( )
 -----
 ```
- public   mixed libdatephp\cDateStrategy::AddHoliday()
+ public   mixed libdatephp\cDateStrategy::AddHoliday($obj_date)
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate.md)
+* Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate)
 
 The method AddHoliday( ) adds $obj_date to the holidays
 
@@ -12,6 +12,8 @@ The method AddHoliday( ) adds $obj_date to the holidays
 
 
 
+#### Arguments
+* $obj_date **mixed** - &lt;p&gt;cDate The date, which should be added to the holidays&lt;/p&gt;
 
 See also
 ----------

@@ -4,7 +4,7 @@ Method ResetHolidays( )
  public   mixed libdatephp\cDateStrategy::ResetHolidays()
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyDaily](libdatephp-cDateStrategyDaily.md)
+* Class name: [cDateStrategyDaily](libdatephp-cDateStrategyDaily)
 
 The method ResetHolidays( ) resets the holidays stored in $m_a_holidays
 

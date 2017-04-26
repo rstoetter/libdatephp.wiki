@@ -4,7 +4,7 @@ Method GetEndDate( )
  public   \libdatephp\cDate libdatephp\cDateStrategy::GetEndDate()
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategy](libdatephp-cDateStrategy.md)
+* Class name: [cDateStrategy](libdatephp-cDateStrategy)
 
 The method GetEndDate( ) returns the date, where the calculations are stopping or null
 

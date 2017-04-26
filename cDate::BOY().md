@@ -4,7 +4,7 @@ Method BOY( )
  public   \libdatephp\cDate libdatephp\cDate::BOY()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 BOY() aka &quot;bottom of year&quot; returns the cDate value of the day which is the first day ( January 1st ) of the year the managed date is in
 

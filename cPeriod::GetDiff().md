@@ -4,7 +4,7 @@ Method GetDiff( )
  public   integer libdatephp\cPeriod::GetDiff()
 ```
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp-cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod)
 
 GetDiff() returns the difference between the starting and the ending date
 The function returns 0, if both dates have the same date

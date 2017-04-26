@@ -4,7 +4,7 @@ Method PassedMonths( )
  public   integer libdatephp\cPeriod::PassedMonths()
 ```
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp-cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod)
 
 PassedMonths() returns the full (!) months between starting date and ending date
 

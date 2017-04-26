@@ -3,7 +3,7 @@ Constant STRATEGY_DIRECTION_BACKWARD
     const STRATEGY_DIRECTION_BACKWARD = 2
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval.md)
+* Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval)
 
 The STRATEGY_DIRECTION_XXX constants control the behaviour of the algorithm, when certain situations take place.
 

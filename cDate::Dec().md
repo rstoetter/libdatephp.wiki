@@ -4,7 +4,7 @@ Method Dec( )
  public   mixed libdatephp\cDate::Dec()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 Dec() increments the managed date ( sets the date to the previous day)
 

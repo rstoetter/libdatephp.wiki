@@ -4,7 +4,7 @@ Method InNovember( )
  public   boolean libdatephp\cDate::InNovember()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 InNovember() returns true, if the date lies in a November
 

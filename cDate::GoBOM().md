@@ -4,7 +4,7 @@ Method GoBOM( )
  public   mixed libdatephp\cDate::GoBOM()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 GoBOM() aka &quot;Go to bottom of month&quot; sets the date to the start ( 1st) of the month of the managed date
 

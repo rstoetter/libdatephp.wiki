@@ -54,28 +54,13 @@ all objects have one calendar with celebrities in common and each object has its
 
 
 
--   [[cDateStrategyDaily::$m_directionOnCelebrity]]
+-   static  [[cDateStrategyDaily::$m_a_celebrities]]
 
 
--   [[cDateStrategyDaily::$m_directionOnHoliday]]
+-   [[cDateStrategyDaily::$m_a_holidays]]
 
 
--   [[cDateStrategyDaily::$m_directionOnImpossible]]
-
-
--   [[cDateStrategyDaily::$m_directionOnSaturday]]
-
-
--   [[cDateStrategyDaily::$m_directionOnSunday]]
-
-
--   [[cDateStrategyDaily::$m_end_date]]
-
-
--   static  [[cDateStrategyDaily::$m_language]]
-
-
--   [[cDateStrategyDaily::$m_start_date]]
+-   static  [[cDateStrategyDaily::$m_debug]]
 
 
 
@@ -85,14 +70,14 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyDaily::AddCelebrity()]]
 ```
-     public  static  mixed libdatephp\cDateStrategy::AddCelebrity()
+     public  static  mixed libdatephp\cDateStrategy::AddCelebrity($obj_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::AddHoliday()]]
 ```
-     public  mixed libdatephp\cDateStrategy::AddHoliday()
+     public  mixed libdatephp\cDateStrategy::AddHoliday($obj_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
@@ -120,14 +105,14 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyDaily::FromString()]]
 ```
-     public  abstract  mixed libdatephp\cDateStrategy::FromString()
+     public  abstract  mixed libdatephp\cDateStrategy::FromString(string $str)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::GetArray()]]
 ```
-     public  void libdatephp\cDateStrategy::GetArray()
+     public  void libdatephp\cDateStrategy::GetArray(array $ary, \libdatephp\cDate $obj_date_start, mixed $obj_date_end, integer $direction, boolean $debug)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
@@ -148,21 +133,21 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyDaily::GetFollower()]]
 ```
-     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower()
+     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_next, integer $direction)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::GetNextEventDate()]]
 ```
-     public  \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate()
+     public  \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate($obj_date_start, $is_first_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::GetPredecessor()]]
 ```
-     public  \libdatephp\cDate libdatephp\cDateStrategy::GetPredecessor()
+     public  \libdatephp\cDate libdatephp\cDateStrategy::GetPredecessor(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_prev)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
@@ -218,49 +203,49 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyDaily::IsBetweenLimits()]]
 ```
-     protected  boolean libdatephp\cDateStrategy::IsBetweenLimits($dt)
+     protected  boolean libdatephp\cDateStrategy::IsBetweenLimits()
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::IsCelebrity()]]
 ```
-     public  static  boolean libdatephp\cDateStrategy::IsCelebrity()
+     public  static  boolean libdatephp\cDateStrategy::IsCelebrity($obj_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::IsEventDate()]]
 ```
-     public  boolean libdatephp\cDateStrategy::IsEventDate()
+     public  boolean libdatephp\cDateStrategy::IsEventDate($obj_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::IsHoliday()]]
 ```
-     public  boolean libdatephp\cDateStrategy::IsHoliday()
+     public  boolean libdatephp\cDateStrategy::IsHoliday($obj_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::IsHolidayOrCelebrity()]]
 ```
-     public  boolean libdatephp\cDateStrategy::IsHolidayOrCelebrity()
+     public  boolean libdatephp\cDateStrategy::IsHolidayOrCelebrity($obj_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::IsOverflow()]]
 ```
-     protected  boolean libdatephp\cDateStrategy::IsOverflow($dt)
+     protected  boolean libdatephp\cDateStrategy::IsOverflow()
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::IsUnderflow()]]
 ```
-     protected  boolean libdatephp\cDateStrategy::IsUnderflow($dt)
+     protected  boolean libdatephp\cDateStrategy::IsUnderflow()
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
@@ -274,7 +259,7 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyDaily::MoveDateIfNecessary()]]
 ```
-     public  \libdatephp\cDate libdatephp\cDateStrategy::MoveDateIfNecessary()
+     public  \libdatephp\cDate libdatephp\cDateStrategy::MoveDateIfNecessary($date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
@@ -302,14 +287,14 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyDaily::SetEndDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetEndDate()
+     public  mixed libdatephp\cDateStrategy::SetEndDate($obj_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::SetLanguage()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetLanguage()
+     public  mixed libdatephp\cDateStrategy::SetLanguage($language)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
@@ -323,7 +308,7 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyDaily::SetStartDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStartDate()
+     public  mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
@@ -337,56 +322,56 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyDaily::SetStrategyCelebrity()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategyCelebrity()
+     public  mixed libdatephp\cDateStrategy::SetStrategyCelebrity(integer $direction)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::SetStrategyHoliday()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategyHoliday()
+     public  mixed libdatephp\cDateStrategy::SetStrategyHoliday(integer $direction)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::SetStrategyImpossible()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategyImpossible()
+     public  mixed libdatephp\cDateStrategy::SetStrategyImpossible(integer $direction)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::SetStrategySaturday()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategySaturday()
+     public  mixed libdatephp\cDateStrategy::SetStrategySaturday(integer $direction)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::SetStrategySunday()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategySunday()
+     public  mixed libdatephp\cDateStrategy::SetStrategySunday(integer $direction)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::__construct()]]
 ```
-     public  \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct()
+     public  \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct($start_date, $end_date, $language, $directionOnSaturday, $directionOnSunday, $directionOnCelebrity, $directionOnHoliday, $directionOnImpossible)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::doPrint()]]
 ```
-     private  mixed libdatephp\cDateStrategy::doPrint($dt, $follower)
+     private  mixed libdatephp\cDateStrategy::doPrint()
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyDaily::id2msg()]]
 ```
-     protected  string libdatephp\cDateStrategy::id2msg($id)
+     protected  string libdatephp\cDateStrategy::id2msg()
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 

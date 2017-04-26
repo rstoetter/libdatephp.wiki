@@ -4,7 +4,7 @@ Method AsSQL( )
  public   string libdatephp\cDate::AsSQL()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 AsSQL() returns the SQL representation of the date
 

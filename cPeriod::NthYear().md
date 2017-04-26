@@ -4,7 +4,7 @@ Method NthYear( )
  public   integer libdatephp\cPeriod::NthYear()
 ```
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp-cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod)
 
 NthYear() returns the number of the year the ending date is calculated from the beginning of the period of time
 

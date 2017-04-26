@@ -4,7 +4,7 @@ Method AsSwatch( )
  public   string libdatephp\cDate::AsSwatch()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 AsSwatch() returns the representation of the date as Swatch Internet time
 

@@ -4,7 +4,7 @@ Method IsMonday( )
  public   boolean libdatephp\cDate::IsMonday()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 IsMonday() returns true, if the date is a monday
 

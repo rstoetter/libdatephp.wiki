@@ -4,7 +4,7 @@ Method IsValid( )
  public   Boolean libdatephp\cPeriod::IsValid()
 ```
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp-cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod)
 
 IsValid() checks, whether the internal settings are valid
 

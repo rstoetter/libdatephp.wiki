@@ -4,7 +4,7 @@ Method IsValid( )
  public  abstract   boolean libdatephp\cDateStrategy::IsValid()
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed.md)
+* Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed)
 * This is an **abstract** method
 
 The ABSTRACT method IsValid( ) returns true, if the properties are okay and the algorithm is ready to start.

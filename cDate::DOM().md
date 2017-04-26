@@ -4,7 +4,7 @@ Method DOM( )
  public   integer libdatephp\cDate::DOM()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 DOM() aka &quot;Day Of Month&quot; returns the day number of the date in the month
 

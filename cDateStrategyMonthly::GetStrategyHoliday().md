@@ -4,7 +4,7 @@ Method GetStrategyHoliday( )
  public   integer libdatephp\cDateStrategy::GetStrategyHoliday()
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
+* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
 
 The method GetStrategyHoliday( ) returns, what to do, if the algorithm encounters a holiday
 

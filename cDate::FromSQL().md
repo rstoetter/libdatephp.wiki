@@ -1,10 +1,10 @@
 Method FromSQL( )
 -----
 ```
- public   mixed libdatephp\cDate::FromSQL()
+ public   mixed libdatephp\cDate::FromSQL($str)
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 FromSQL() sets the internal day according to a SQL date string
 
@@ -18,6 +18,8 @@ $dt-&gt;FromSQL( &#039;2017-12-22&#039; );
 
 
 
+#### Arguments
+* $str **mixed** - &lt;p&gt;string the SQL string&lt;/p&gt;
 
 
 

@@ -4,7 +4,7 @@ Method DOY( )
  public   integer libdatephp\cDate::DOY()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 DOY() aka &quot;Day Of Year&quot; returns the day number of the date in the year
 

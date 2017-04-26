@@ -4,7 +4,7 @@ Method As_ampm( )
  public   string libdatephp\cDate::As_ampm()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 As_AMPM() returns the representation of the date - with AM (ante meridiem) / PM (post meridiem) in lowercase
 

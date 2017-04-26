@@ -1,10 +1,10 @@
 Method AsString( )
 -----
 ```
- public   string libdatephp\cPeriod::AsString()
+ public   string libdatephp\cPeriod::AsString(integer $representation)
 ```
 * Namespace : libdatephp
-* Class name: [cPeriod](libdatephp-cPeriod.md)
+* Class name: [cPeriod](libdatephp-cPeriod)
 
 AsString() returns a string of the period of time in day.month.year notation.
 
@@ -18,6 +18,9 @@ echo $p-&gt;AsString( );
 
 
 
+#### Arguments
+* $representation **integer** - &lt;p&gt;how the output string should be formatted - defaults to self::Representation_DMY ( DMY
+notation). Can be set to Representation_MDY or Representation_SQL, too&lt;/p&gt;
 
 
 

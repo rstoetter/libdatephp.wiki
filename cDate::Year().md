@@ -4,7 +4,7 @@ Method Year( )
  public   integer libdatephp\cDate::Year()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 Year() returns the year part of the date
 

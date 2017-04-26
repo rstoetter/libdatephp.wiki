@@ -1,10 +1,10 @@
 Method gt( )
 -----
 ```
- public   boolean libdatephp\cDate::gt()
+ public   boolean libdatephp\cDate::gt(mixed $cmp)
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 gt() aka &quot;greater than&quot; returns true, if the date is after $cmp
 
@@ -18,6 +18,8 @@ if ( $dt-&gt;gt( cDate( ) ) ) do_someting( );
 
 
 
+#### Arguments
+* $cmp **mixed** - &lt;p&gt;timestamp or cDate&lt;/p&gt;
 
 
 

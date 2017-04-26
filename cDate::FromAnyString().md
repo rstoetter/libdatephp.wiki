@@ -1,10 +1,10 @@
 Method FromAnyString( )
 -----
 ```
- public   mixed libdatephp\cDate::FromAnyString()
+ public   mixed libdatephp\cDate::FromAnyString(string $str)
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 The method FromAnyString( ) sets the internal date according to the string $str. It recognizes the input format
 ( MDY, SQL, DMY ) automatically.
@@ -20,6 +20,8 @@ $dt-&gt;FromAnyString( &#039;2017-12-31&#039; );
 
 
 
+#### Arguments
+* $str **string** - &lt;p&gt;the string with the date&lt;/p&gt;
 
 See also
 ----------

@@ -4,7 +4,7 @@ Method IsWeekend( )
  public   boolean libdatephp\cDate::IsWeekend()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 IsWeekend() returns true, if the date is a weekend
 

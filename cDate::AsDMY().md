@@ -4,7 +4,7 @@ Method AsDMY( )
  public   string libdatephp\cDate::AsDMY()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 AsDMY() returns the DMY (day, month, year) representation of the date without leading zeroes
 

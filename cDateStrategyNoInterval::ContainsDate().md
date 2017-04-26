@@ -1,10 +1,10 @@
 Method ContainsDate( )
 -----
 ```
- public   mixed libdatephp\cDateStrategyNoInterval::ContainsDate()
+ public   mixed libdatephp\cDateStrategyNoInterval::ContainsDate($dt)
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval.md)
+* Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval)
 
 
 
@@ -12,6 +12,8 @@ Method ContainsDate( )
 
 
 
+#### Arguments
+* $dt **mixed**
 
 
 

@@ -1,10 +1,10 @@
 Method GetPeriodLen( )
 -----
 ```
- public   mixed libdatephp\cDateStrategySimpleInterval::GetPeriodLen()
+ public   mixed libdatephp\cDateStrategySimpleInterval::GetPeriodLen($days)
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval.md)
+* Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval)
 
 
 
@@ -12,6 +12,8 @@ Method GetPeriodLen( )
 
 
 
+#### Arguments
+* $days **mixed**
 
 
 

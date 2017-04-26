@@ -1,10 +1,10 @@
 Method SeekWeekday( )
 -----
 ```
- public   mixed libdatephp\cDate::SeekWeekday()
+ public   mixed libdatephp\cDate::SeekWeekday(integer $weekday, integer $direction)
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 SeekWeekday() seeks for the next searched weekday bidirectionally
 
@@ -18,6 +18,9 @@ $dt-&gt;SeekWeekday( cDate::DOW_WEDNESDAY, cDate::SEEK_BACKWARDS ) ;
 
 
 
+#### Arguments
+* $weekday **integer** - &lt;p&gt;the weekday we are searching for const DOW_SUNDAY .. DOW_SATURDAY&lt;/p&gt;
+* $direction **integer** - &lt;p&gt;constant SEEK_FORWARD or SEEK_BACKWARDS&lt;/p&gt;
 
 
 

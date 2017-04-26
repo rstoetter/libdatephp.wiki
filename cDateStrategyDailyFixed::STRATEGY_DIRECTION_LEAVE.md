@@ -3,7 +3,7 @@ Constant STRATEGY_DIRECTION_LEAVE
     const STRATEGY_DIRECTION_LEAVE = 0
 
 * Namespace : libdatephp
-* Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed.md)
+* Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
 
 The STRATEGY_DIRECTION_XXX constants control the behaviour of the algorithm, when certain situations take place.
 

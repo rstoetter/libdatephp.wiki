@@ -4,7 +4,7 @@ Method Weekday( )
  public   integer libdatephp\cDate::Weekday()
 ```
 * Namespace : libdatephp
-* Class name: [cDate](libdatephp-cDate.md)
+* Class name: [cDate](libdatephp-cDate)
 
 Weekday() returns the weekday of the date Is the same eas DOW( )
 

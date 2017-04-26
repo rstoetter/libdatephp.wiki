@@ -1,10 +1,10 @@
 Method SetJan( )
 -----
 ```
- public   mixed libdatephp\cDateStrategyMonthly::SetJan()
+ public   mixed libdatephp\cDateStrategyMonthly::SetJan($set)
 ```
 * Namespace : libdatephp
-* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
+* Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
 
 
 
@@ -12,6 +12,8 @@ Method SetJan( )
 
 
 
+#### Arguments
+* $set **mixed**
 
 
 
