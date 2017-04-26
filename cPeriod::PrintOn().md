@@ -1,7 +1,7 @@
 Method PrintOn( )
 -----
 ```
- public   mixed libdatephp\cPeriod::PrintOn(resource $fptr)
+ public   mixed libdatephp\cPeriod::PrintOn()
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
@@ -20,12 +20,6 @@ $p1-&gt;printOn( $fptr );
 
 
 
-#### Arguments
-* $fptr **array(1) {
-  [0] =>
-  string(8) "resource"
-}
-resource** - &lt;p&gt;the file handle of the output file&lt;/p&gt;
 
 See also
 ----------

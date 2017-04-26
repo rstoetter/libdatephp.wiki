@@ -54,13 +54,28 @@ all objects have one calendar with celebrities in common and each object has its
 
 
 
--   static  [[cDateStrategy::$m_a_celebrities]]
+-   [[cDateStrategy::$m_directionOnCelebrity]]
 
 
--   [[cDateStrategy::$m_a_holidays]]
+-   [[cDateStrategy::$m_directionOnHoliday]]
 
 
--   static  [[cDateStrategy::$m_debug]]
+-   [[cDateStrategy::$m_directionOnImpossible]]
+
+
+-   [[cDateStrategy::$m_directionOnSaturday]]
+
+
+-   [[cDateStrategy::$m_directionOnSunday]]
+
+
+-   [[cDateStrategy::$m_end_date]]
+
+
+-   static  [[cDateStrategy::$m_language]]
+
+
+-   [[cDateStrategy::$m_start_date]]
 
 
 
@@ -70,13 +85,13 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategy::AddCelebrity()]]
 ```
-     public  static  mixed libdatephp\cDateStrategy::AddCelebrity($obj_date)
+     public  static  mixed libdatephp\cDateStrategy::AddCelebrity()
 ```
     
 
 - [[cDateStrategy::AddHoliday()]]
 ```
-     public  mixed libdatephp\cDateStrategy::AddHoliday($obj_date)
+     public  mixed libdatephp\cDateStrategy::AddHoliday()
 ```
     
 
@@ -100,13 +115,13 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategy::FromString()]]
 ```
-     public  abstract  mixed libdatephp\cDateStrategy::FromString(string $str)
+     public  abstract  mixed libdatephp\cDateStrategy::FromString()
 ```
     
 
 - [[cDateStrategy::GetArray()]]
 ```
-     public  void libdatephp\cDateStrategy::GetArray(array $ary, \libdatephp\cDate $obj_date_start, mixed $obj_date_end, integer $direction, boolean $debug)
+     public  void libdatephp\cDateStrategy::GetArray()
 ```
     
 
@@ -124,19 +139,19 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategy::GetFollower()]]
 ```
-     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_next, integer $direction)
+     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower()
 ```
     
 
 - [[cDateStrategy::GetNextEventDate()]]
 ```
-     public  \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate($obj_date_start, $is_first_date)
+     public  \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate()
 ```
     
 
 - [[cDateStrategy::GetPredecessor()]]
 ```
-     public  \libdatephp\cDate libdatephp\cDateStrategy::GetPredecessor(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_prev)
+     public  \libdatephp\cDate libdatephp\cDateStrategy::GetPredecessor()
 ```
     
 
@@ -184,43 +199,43 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategy::IsBetweenLimits()]]
 ```
-     protected  boolean libdatephp\cDateStrategy::IsBetweenLimits()
+     protected  boolean libdatephp\cDateStrategy::IsBetweenLimits($dt)
 ```
     
 
 - [[cDateStrategy::IsCelebrity()]]
 ```
-     public  static  boolean libdatephp\cDateStrategy::IsCelebrity($obj_date)
+     public  static  boolean libdatephp\cDateStrategy::IsCelebrity()
 ```
     
 
 - [[cDateStrategy::IsEventDate()]]
 ```
-     public  boolean libdatephp\cDateStrategy::IsEventDate($obj_date)
+     public  boolean libdatephp\cDateStrategy::IsEventDate()
 ```
     
 
 - [[cDateStrategy::IsHoliday()]]
 ```
-     public  boolean libdatephp\cDateStrategy::IsHoliday($obj_date)
+     public  boolean libdatephp\cDateStrategy::IsHoliday()
 ```
     
 
 - [[cDateStrategy::IsHolidayOrCelebrity()]]
 ```
-     public  boolean libdatephp\cDateStrategy::IsHolidayOrCelebrity($obj_date)
+     public  boolean libdatephp\cDateStrategy::IsHolidayOrCelebrity()
 ```
     
 
 - [[cDateStrategy::IsOverflow()]]
 ```
-     protected  boolean libdatephp\cDateStrategy::IsOverflow()
+     protected  boolean libdatephp\cDateStrategy::IsOverflow($dt)
 ```
     
 
 - [[cDateStrategy::IsUnderflow()]]
 ```
-     protected  boolean libdatephp\cDateStrategy::IsUnderflow()
+     protected  boolean libdatephp\cDateStrategy::IsUnderflow($dt)
 ```
     
 
@@ -232,7 +247,7 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategy::MoveDateIfNecessary()]]
 ```
-     public  \libdatephp\cDate libdatephp\cDateStrategy::MoveDateIfNecessary($date)
+     public  \libdatephp\cDate libdatephp\cDateStrategy::MoveDateIfNecessary()
 ```
     
 
@@ -256,13 +271,13 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategy::SetEndDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetEndDate($obj_date)
+     public  mixed libdatephp\cDateStrategy::SetEndDate()
 ```
     
 
 - [[cDateStrategy::SetLanguage()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetLanguage($language)
+     public  mixed libdatephp\cDateStrategy::SetLanguage()
 ```
     
 
@@ -274,7 +289,7 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategy::SetStartDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
+     public  mixed libdatephp\cDateStrategy::SetStartDate()
 ```
     
 
@@ -286,48 +301,48 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategy::SetStrategyCelebrity()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategyCelebrity(integer $direction)
+     public  mixed libdatephp\cDateStrategy::SetStrategyCelebrity()
 ```
     
 
 - [[cDateStrategy::SetStrategyHoliday()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategyHoliday(integer $direction)
+     public  mixed libdatephp\cDateStrategy::SetStrategyHoliday()
 ```
     
 
 - [[cDateStrategy::SetStrategyImpossible()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategyImpossible(integer $direction)
+     public  mixed libdatephp\cDateStrategy::SetStrategyImpossible()
 ```
     
 
 - [[cDateStrategy::SetStrategySaturday()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategySaturday(integer $direction)
+     public  mixed libdatephp\cDateStrategy::SetStrategySaturday()
 ```
     
 
 - [[cDateStrategy::SetStrategySunday()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategySunday(integer $direction)
+     public  mixed libdatephp\cDateStrategy::SetStrategySunday()
 ```
     
 
 - [[cDateStrategy::__construct()]]
 ```
-     public  \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct($start_date, $end_date, $language, $directionOnSaturday, $directionOnSunday, $directionOnCelebrity, $directionOnHoliday, $directionOnImpossible)
+     public  \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct()
 ```
     
 
 - [[cDateStrategy::doPrint()]]
 ```
-     private  mixed libdatephp\cDateStrategy::doPrint()
+     private  mixed libdatephp\cDateStrategy::doPrint($dt, $follower)
 ```
     
 
 - [[cDateStrategy::id2msg()]]
 ```
-     protected  string libdatephp\cDateStrategy::id2msg()
+     protected  string libdatephp\cDateStrategy::id2msg($id)
 ```
     

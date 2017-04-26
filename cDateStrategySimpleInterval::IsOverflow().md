@@ -1,7 +1,7 @@
 Method IsOverflow( )
 -----
 ```
- protected   boolean libdatephp\cDateStrategy::IsOverflow()
+ protected   boolean libdatephp\cDateStrategy::IsOverflow($dt)
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval.md)
@@ -12,6 +12,8 @@ The method IsOverflow( ) returns true, if the cDate $dt is greater than the endi
 
 
 
+#### Arguments
+* $dt **mixed** - &lt;p&gt;cDate the date, which should be checked, whether it is in the calculated period of time.&lt;/p&gt;
 
 See also
 ----------

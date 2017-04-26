@@ -1,7 +1,7 @@
 Method eq( )
 -----
 ```
- public   boolean libdatephp\cDate::eq(mixed $cmp)
+ public   boolean libdatephp\cDate::eq()
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
@@ -18,12 +18,6 @@ if ( $dt-&gt;eq( cDate( ) ) ) do_someting( );
 
 
 
-#### Arguments
-* $cmp **array(1) {
-  [0] =>
-  string(5) "mixed"
-}
-mixed** - &lt;p&gt;timestamp or cDate&lt;/p&gt;
 
 
 

@@ -1,7 +1,7 @@
 Method AsString( )
 -----
 ```
- public   string libdatephp\cPeriod::AsString(integer $representation)
+ public   string libdatephp\cPeriod::AsString()
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
@@ -18,13 +18,6 @@ echo $p-&gt;AsString( );
 
 
 
-#### Arguments
-* $representation **array(1) {
-  [0] =>
-  string(7) "integer"
-}
-integer** - &lt;p&gt;how the output string should be formatted - defaults to self::Representation_DMY ( DMY
-notation). Can be set to Representation_MDY or Representation_SQL, too&lt;/p&gt;
 
 
 

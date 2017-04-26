@@ -1,7 +1,7 @@
 Method SetStrategyImpossible( )
 -----
 ```
- public   mixed libdatephp\cDateStrategy::SetStrategyImpossible(integer $direction)
+ public   mixed libdatephp\cDateStrategy::SetStrategyImpossible()
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed.md)
@@ -12,12 +12,6 @@ The method SetStrategyImpossible( ) controls, what to do if the algorithm encoun
 
 
 
-#### Arguments
-* $direction **array(1) {
-  [0] =>
-  string(7) "integer"
-}
-integer** - &lt;p&gt;the way, how to calculate. Defaults to STRATEGY_DIRECTION_FORWARD&lt;/p&gt;
 
 See also
 ----------

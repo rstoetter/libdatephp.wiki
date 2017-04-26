@@ -1,7 +1,7 @@
 Method SetOnThird( )
 -----
 ```
- public   mixed libdatephp\cDateStrategyMonthlyFixed::SetOnThird($set)
+ public   mixed libdatephp\cDateStrategyMonthlyFixed::SetOnThird()
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed.md)
@@ -12,8 +12,6 @@ Method SetOnThird( )
 
 
 
-#### Arguments
-* $set **mixed**
 
 
 

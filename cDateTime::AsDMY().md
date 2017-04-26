@@ -1,7 +1,7 @@
 Method AsDMY( )
 -----
 ```
- public   string libdatephp\cDateTime::AsDMY(boolean $withouttime)
+ public   string libdatephp\cDateTime::AsDMY()
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime.md)
@@ -18,12 +18,6 @@ echo $dtm-&gt;AsDMY( );
 
 
 
-#### Arguments
-* $withouttime **array(1) {
-  [0] =>
-  string(7) "boolean"
-}
-boolean** - &lt;p&gt;defaults to false. when true, then merely the date part of the timestamp will be returned&lt;/p&gt;
 
 
 

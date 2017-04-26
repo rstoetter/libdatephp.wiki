@@ -1,7 +1,7 @@
 Method SetLast( )
 -----
 ```
- public   mixed libdatephp\cPeriod::SetLast($oLast)
+ public   mixed libdatephp\cPeriod::SetLast()
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
@@ -18,8 +18,6 @@ $p-&gt;SetLast( new cDate( 12, 23, 2017 ) );
 
 
 
-#### Arguments
-* $oLast **mixed**
 
 
 

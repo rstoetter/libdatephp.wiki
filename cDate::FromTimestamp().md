@@ -1,7 +1,7 @@
 Method FromTimestamp( )
 -----
 ```
- public   mixed libdatephp\cDate::FromTimestamp($ts)
+ public   mixed libdatephp\cDate::FromTimestamp()
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
@@ -18,8 +18,6 @@ $dt-&gt;FromDate( 20187 );
 
 
 
-#### Arguments
-* $ts **mixed** - &lt;p&gt;int the timestamp to copy from&lt;/p&gt;
 
 
 

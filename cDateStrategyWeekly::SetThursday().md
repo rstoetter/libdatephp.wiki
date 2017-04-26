@@ -1,7 +1,7 @@
 Method SetThursday( )
 -----
 ```
- public   mixed libdatephp\cDateStrategyWeekly::SetThursday($set)
+ public   mixed libdatephp\cDateStrategyWeekly::SetThursday()
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyWeekly](libdatephp-cDateStrategyWeekly.md)
@@ -12,8 +12,6 @@ Method SetThursday( )
 
 
 
-#### Arguments
-* $set **mixed**
 
 
 

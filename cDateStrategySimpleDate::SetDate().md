@@ -1,7 +1,7 @@
 Method SetDate( )
 -----
 ```
- public   mixed libdatephp\cDateStrategySimpleDate::SetDate($dateObj)
+ public   mixed libdatephp\cDateStrategySimpleDate::SetDate()
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate.md)
@@ -12,8 +12,6 @@ Method SetDate( )
 
 
 
-#### Arguments
-* $dateObj **mixed**
 
 
 

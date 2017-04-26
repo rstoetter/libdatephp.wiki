@@ -24,7 +24,15 @@ The class cPeriod represents a period of time with a starting and an ending date
 - [[cPeriod::Representation_SQL]] 
 
 
+## properties of class cPeriod
+----------
 
+
+
+-   [[cPeriod::$oEnd]]
+
+
+-   [[cPeriod::$oStart]]
 
 
 
@@ -34,37 +42,37 @@ The class cPeriod represents a period of time with a starting and an ending date
 
 - [[cPeriod::AddMonths()]]
 ```
-     public  mixed libdatephp\cPeriod::AddMonths(integer $i)
+     public  mixed libdatephp\cPeriod::AddMonths()
 ```
     
 
 - [[cPeriod::AddWeeks()]]
 ```
-     public  mixed libdatephp\cPeriod::AddWeeks(integer $i)
+     public  mixed libdatephp\cPeriod::AddWeeks()
 ```
     
 
 - [[cPeriod::AddYears()]]
 ```
-     public  mixed libdatephp\cPeriod::AddYears(integer $i)
+     public  mixed libdatephp\cPeriod::AddYears()
 ```
     
 
 - [[cPeriod::Adjust()]]
 ```
-     public  mixed libdatephp\cPeriod::Adjust(mixed $p)
+     public  mixed libdatephp\cPeriod::Adjust()
 ```
     
 
 - [[cPeriod::AsString()]]
 ```
-     public  string libdatephp\cPeriod::AsString(integer $representation)
+     public  string libdatephp\cPeriod::AsString()
 ```
     
 
 - [[cPeriod::Contains()]]
 ```
-     public  boolean libdatephp\cPeriod::Contains(mixed $obj)
+     public  boolean libdatephp\cPeriod::Contains()
 ```
     
 
@@ -76,25 +84,25 @@ The class cPeriod represents a period of time with a starting and an ending date
 
 - [[cPeriod::EndsAfter()]]
 ```
-     public  boolean libdatephp\cPeriod::EndsAfter(mixed $obj)
+     public  boolean libdatephp\cPeriod::EndsAfter()
 ```
     
 
 - [[cPeriod::EndsBefore()]]
 ```
-     public  boolean libdatephp\cPeriod::EndsBefore(mixed $obj)
+     public  boolean libdatephp\cPeriod::EndsBefore()
 ```
     
 
 - [[cPeriod::ForEachDate()]]
 ```
-     public  mixed libdatephp\cPeriod::ForEachDate(string $func)
+     public  mixed libdatephp\cPeriod::ForEachDate()
 ```
     
 
 - [[cPeriod::ForEachWeekday()]]
 ```
-     public  mixed libdatephp\cPeriod::ForEachWeekday(string $func)
+     public  mixed libdatephp\cPeriod::ForEachWeekday()
 ```
     
 
@@ -124,7 +132,7 @@ The class cPeriod represents a period of time with a starting and an ending date
 
 - [[cPeriod::GetN()]]
 ```
-     public  \libdatephp\cDate libdatephp\cPeriod::GetN(integer $n)
+     public  \libdatephp\cDate libdatephp\cPeriod::GetN()
 ```
     
 
@@ -232,7 +240,7 @@ The class cPeriod represents a period of time with a starting and an ending date
 
 - [[cPeriod::Overlaps()]]
 ```
-     public  boolean libdatephp\cPeriod::Overlaps(mixed $obj)
+     public  boolean libdatephp\cPeriod::Overlaps()
 ```
     
 
@@ -262,49 +270,49 @@ The class cPeriod represents a period of time with a starting and an ending date
 
 - [[cPeriod::PrintOn()]]
 ```
-     public  mixed libdatephp\cPeriod::PrintOn(resource $fptr)
+     public  mixed libdatephp\cPeriod::PrintOn()
 ```
     
 
 - [[cPeriod::SameEnd()]]
 ```
-     public  boolean libdatephp\cPeriod::SameEnd(mixed $obj)
+     public  boolean libdatephp\cPeriod::SameEnd()
 ```
     
 
 - [[cPeriod::SameStart()]]
 ```
-     public  boolean libdatephp\cPeriod::SameStart(mixed $obj)
+     public  boolean libdatephp\cPeriod::SameStart()
 ```
     
 
 - [[cPeriod::ScanFrom()]]
 ```
-     public  mixed libdatephp\cPeriod::ScanFrom(resource $fptr)
+     public  mixed libdatephp\cPeriod::ScanFrom()
 ```
     
 
 - [[cPeriod::Set()]]
 ```
-     public  mixed libdatephp\cPeriod::Set(\libdatephp\cDate $oFirst, \libdatephp\cDate $oLast)
+     public  mixed libdatephp\cPeriod::Set()
 ```
     
 
 - [[cPeriod::SetFirst()]]
 ```
-     public  mixed libdatephp\cPeriod::SetFirst(\libdatephp\cDate $oFirst)
+     public  mixed libdatephp\cPeriod::SetFirst()
 ```
     
 
 - [[cPeriod::SetLast()]]
 ```
-     public  mixed libdatephp\cPeriod::SetLast($oLast)
+     public  mixed libdatephp\cPeriod::SetLast()
 ```
     
 
 - [[cPeriod::SetLen()]]
 ```
-     public  mixed libdatephp\cPeriod::SetLen(integer $len)
+     public  mixed libdatephp\cPeriod::SetLen()
 ```
     
 
@@ -316,24 +324,24 @@ The class cPeriod represents a period of time with a starting and an ending date
 
 - [[cPeriod::Skip()]]
 ```
-     public  mixed libdatephp\cPeriod::Skip(integer $i)
+     public  mixed libdatephp\cPeriod::Skip()
 ```
     
 
 - [[cPeriod::StartsAfter()]]
 ```
-     public  boolean libdatephp\cPeriod::StartsAfter(mixed $obj)
+     public  boolean libdatephp\cPeriod::StartsAfter()
 ```
     
 
 - [[cPeriod::StartsBefore()]]
 ```
-     public  boolean libdatephp\cPeriod::StartsBefore(mixed $obj)
+     public  boolean libdatephp\cPeriod::StartsBefore()
 ```
     
 
 - [[cPeriod::__construct()]]
 ```
-     public  \libdatephp\cPeriod libdatephp\cPeriod::__construct(mixed $a, mixed $b, integer $c, integer $d, integer $e, integer $f)
+     public  \libdatephp\cPeriod libdatephp\cPeriod::__construct()
 ```
     

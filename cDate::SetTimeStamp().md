@@ -1,7 +1,7 @@
 Method SetTimeStamp( )
 -----
 ```
- public   mixed libdatephp\cDate::SetTimeStamp(integer $j)
+ public   mixed libdatephp\cDate::SetTimeStamp()
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
@@ -18,12 +18,6 @@ $dt-&gt;SetTimeStamp( 116666 );
 
 
 
-#### Arguments
-* $j **array(1) {
-  [0] =>
-  string(7) "integer"
-}
-integer** - &lt;p&gt;the timestamp&lt;/p&gt;
 
 
 

@@ -1,7 +1,7 @@
 Method SetStrategyHoliday( )
 -----
 ```
- public   mixed libdatephp\cDateStrategy::SetStrategyHoliday(integer $direction)
+ public   mixed libdatephp\cDateStrategy::SetStrategyHoliday()
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval.md)
@@ -12,12 +12,6 @@ The method SetStrategyHoliday( ) controls, what to do if the algorithm encounter
 
 
 
-#### Arguments
-* $direction **array(1) {
-  [0] =>
-  string(7) "integer"
-}
-integer** - &lt;p&gt;the way, how to calculate. Defaults to STRATEGY_DIRECTION_LEAVE&lt;/p&gt;
 
 See also
 ----------

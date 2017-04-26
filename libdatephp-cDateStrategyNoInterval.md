@@ -4,11 +4,7 @@ libdatephp\\cDateStrategyNoInterval
 
 * Class name: cDateStrategyNoInterval
 * Namespace: libdatephp
-* Parent class: array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+* Parent class: [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 
@@ -58,13 +54,34 @@ all objects have one calendar with celebrities in common and each object has its
 
 
 
--   static  [[cDateStrategyNoInterval::$m_a_celebrities]]
+-   [[cDateStrategyNoInterval::$count]]
 
 
--   [[cDateStrategyNoInterval::$m_a_holidays]]
+-   [[cDateStrategyNoInterval::$dates]]
 
 
--   static  [[cDateStrategyNoInterval::$m_debug]]
+-   [[cDateStrategyNoInterval::$m_directionOnCelebrity]]
+
+
+-   [[cDateStrategyNoInterval::$m_directionOnHoliday]]
+
+
+-   [[cDateStrategyNoInterval::$m_directionOnImpossible]]
+
+
+-   [[cDateStrategyNoInterval::$m_directionOnSaturday]]
+
+
+-   [[cDateStrategyNoInterval::$m_directionOnSunday]]
+
+
+-   [[cDateStrategyNoInterval::$m_end_date]]
+
+
+-   static  [[cDateStrategyNoInterval::$m_language]]
+
+
+-   [[cDateStrategyNoInterval::$m_start_date]]
 
 
 
@@ -74,46 +91,34 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyNoInterval::AddCelebrity()]]
 ```
-     public  static  mixed libdatephp\cDateStrategy::AddCelebrity($obj_date)
+     public  static  mixed libdatephp\cDateStrategy::AddCelebrity()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::AddDate()]]
 ```
-     public  mixed libdatephp\cDateStrategyNoInterval::AddDate($dateObj)
+     public  mixed libdatephp\cDateStrategyNoInterval::AddDate()
 ```
     
 
 - [[cDateStrategyNoInterval::AddHoliday()]]
 ```
-     public  mixed libdatephp\cDateStrategy::AddHoliday($obj_date)
+     public  mixed libdatephp\cDateStrategy::AddHoliday()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::AsString()]]
 ```
      public  abstract  string libdatephp\cDateStrategy::AsString()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::ContainsDate()]]
 ```
-     public  mixed libdatephp\cDateStrategyNoInterval::ContainsDate($dt)
+     public  mixed libdatephp\cDateStrategyNoInterval::ContainsDate()
 ```
     
 
@@ -121,287 +126,187 @@ all objects have one calendar with celebrities in common and each object has its
 ```
      public  mixed libdatephp\cDateStrategy::FillForm()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::FromForm()]]
 ```
      public  mixed libdatephp\cDateStrategy::FromForm()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::FromString()]]
 ```
-     public  abstract  mixed libdatephp\cDateStrategy::FromString(string $str)
+     public  abstract  mixed libdatephp\cDateStrategy::FromString()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::GetArray()]]
 ```
-     public  void libdatephp\cDateStrategy::GetArray(array $ary, \libdatephp\cDate $obj_date_start, mixed $obj_date_end, integer $direction, boolean $debug)
+     public  void libdatephp\cDateStrategy::GetArray()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::GetEndDate()]]
 ```
      public  \libdatephp\cDate libdatephp\cDateStrategy::GetEndDate()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::GetFirstDate()]]
 ```
      public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFirstDate()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::GetFollower()]]
 ```
-     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_next, integer $direction)
+     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::GetNextDate()]]
 ```
-     public  mixed libdatephp\cDateStrategyNoInterval::GetNextDate($datestart, $dateisfirst)
+     public  mixed libdatephp\cDateStrategyNoInterval::GetNextDate()
 ```
     
 
 - [[cDateStrategyNoInterval::GetNextEventDate()]]
 ```
-     public  \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate($obj_date_start, $is_first_date)
+     public  \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::GetPredecessor()]]
 ```
-     public  \libdatephp\cDate libdatephp\cDateStrategy::GetPredecessor(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_prev)
+     public  \libdatephp\cDate libdatephp\cDateStrategy::GetPredecessor()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::GetStartDate()]]
 ```
      public  \libdatephp\cDate libdatephp\cDateStrategy::GetStartDate()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::GetStrategyCelebrity()]]
 ```
      public  integer libdatephp\cDateStrategy::GetStrategyCelebrity()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::GetStrategyHoliday()]]
 ```
      public  integer libdatephp\cDateStrategy::GetStrategyHoliday()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::GetStrategyImpossible()]]
 ```
      public  integer libdatephp\cDateStrategy::GetStrategyImpossible()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::GetStrategySaturday()]]
 ```
      public  integer libdatephp\cDateStrategy::GetStrategySaturday()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::GetStrategySunday()]]
 ```
      public  integer libdatephp\cDateStrategy::GetStrategySunday()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::HasEndDate()]]
 ```
      public  boolean libdatephp\cDateStrategy::HasEndDate()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::IsBetweenLimits()]]
 ```
-     protected  boolean libdatephp\cDateStrategy::IsBetweenLimits()
+     protected  boolean libdatephp\cDateStrategy::IsBetweenLimits($dt)
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::IsCelebrity()]]
 ```
-     public  static  boolean libdatephp\cDateStrategy::IsCelebrity($obj_date)
+     public  static  boolean libdatephp\cDateStrategy::IsCelebrity()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::IsDate()]]
 ```
-     public  mixed libdatephp\cDateStrategyNoInterval::IsDate($dateObj)
+     public  mixed libdatephp\cDateStrategyNoInterval::IsDate()
 ```
     
 
 - [[cDateStrategyNoInterval::IsEventDate()]]
 ```
-     public  boolean libdatephp\cDateStrategy::IsEventDate($obj_date)
+     public  boolean libdatephp\cDateStrategy::IsEventDate()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::IsHoliday()]]
 ```
-     public  boolean libdatephp\cDateStrategy::IsHoliday($obj_date)
+     public  boolean libdatephp\cDateStrategy::IsHoliday()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::IsHolidayOrCelebrity()]]
 ```
-     public  boolean libdatephp\cDateStrategy::IsHolidayOrCelebrity($obj_date)
+     public  boolean libdatephp\cDateStrategy::IsHolidayOrCelebrity()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::IsOverflow()]]
 ```
-     protected  boolean libdatephp\cDateStrategy::IsOverflow()
+     protected  boolean libdatephp\cDateStrategy::IsOverflow($dt)
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::IsUnderflow()]]
 ```
-     protected  boolean libdatephp\cDateStrategy::IsUnderflow()
+     protected  boolean libdatephp\cDateStrategy::IsUnderflow($dt)
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::IsValid()]]
 ```
      public  abstract  boolean libdatephp\cDateStrategy::IsValid()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::MoveDateIfNecessary()]]
 ```
-     public  \libdatephp\cDate libdatephp\cDateStrategy::MoveDateIfNecessary($date)
+     public  \libdatephp\cDate libdatephp\cDateStrategy::MoveDateIfNecessary()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::OutAry()]]
@@ -414,198 +319,134 @@ all objects have one calendar with celebrities in common and each object has its
 ```
      public  mixed libdatephp\cDateStrategy::Reset()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::ResetCelebrities()]]
 ```
      public  static  mixed libdatephp\cDateStrategy::ResetCelebrities()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::ResetHolidays()]]
 ```
      public  mixed libdatephp\cDateStrategy::ResetHolidays()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::SetEndDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetEndDate($obj_date)
+     public  mixed libdatephp\cDateStrategy::SetEndDate()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::SetLanguage()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetLanguage($language)
+     public  mixed libdatephp\cDateStrategy::SetLanguage()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::SetSpecialDaysFromForm()]]
 ```
      protected  mixed libdatephp\cDateStrategy::SetSpecialDaysFromForm()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::SetStartDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
+     public  mixed libdatephp\cDateStrategy::SetStartDate()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::SetStartEndDatesFromForm()]]
 ```
      protected  mixed libdatephp\cDateStrategy::SetStartEndDatesFromForm()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::SetStrategyCelebrity()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategyCelebrity(integer $direction)
+     public  mixed libdatephp\cDateStrategy::SetStrategyCelebrity()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::SetStrategyHoliday()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategyHoliday(integer $direction)
+     public  mixed libdatephp\cDateStrategy::SetStrategyHoliday()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::SetStrategyImpossible()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategyImpossible(integer $direction)
+     public  mixed libdatephp\cDateStrategy::SetStrategyImpossible()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::SetStrategySaturday()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategySaturday(integer $direction)
+     public  mixed libdatephp\cDateStrategy::SetStrategySaturday()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::SetStrategySunday()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategySunday(integer $direction)
+     public  mixed libdatephp\cDateStrategy::SetStrategySunday()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::__construct()]]
 ```
-     public  \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct($start_date, $end_date, $language, $directionOnSaturday, $directionOnSunday, $directionOnCelebrity, $directionOnHoliday, $directionOnImpossible)
+     public  \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct()
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::cDateStrategyNoInterval()]]
 ```
-     public  mixed libdatephp\cDateStrategyNoInterval::cDateStrategyNoInterval($str)
+     public  mixed libdatephp\cDateStrategyNoInterval::cDateStrategyNoInterval()
 ```
     
 
 - [[cDateStrategyNoInterval::doPrint()]]
 ```
-     private  mixed libdatephp\cDateStrategy::doPrint()
+     private  mixed libdatephp\cDateStrategy::doPrint($dt, $follower)
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::id2msg()]]
 ```
-     protected  string libdatephp\cDateStrategy::id2msg()
+     protected  string libdatephp\cDateStrategy::id2msg($id)
 ```
-    * This method is defined by array(1) {
-  [0] =>
-  string(52) "[libdatephp\cDateStrategy](libdatephp-cDateStrategy)"
-}
-[libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::qsort()]]
 ```
-     protected  mixed libdatephp\cDateStrategyNoInterval::qsort()
+     protected  mixed libdatephp\cDateStrategyNoInterval::qsort($a, $f)
 ```
     
 
 - [[cDateStrategyNoInterval::qsort_do()]]
 ```
-     private  mixed libdatephp\cDateStrategyNoInterval::qsort_do()
+     private  mixed libdatephp\cDateStrategyNoInterval::qsort_do($a, $l, $r, $f)
 ```
     
 
 - [[cDateStrategyNoInterval::qsort_partition()]]
 ```
-     private  mixed libdatephp\cDateStrategyNoInterval::qsort_partition()
+     private  mixed libdatephp\cDateStrategyNoInterval::qsort_partition($a, $l, $r, $lp, $rp, $f)
 ```
     

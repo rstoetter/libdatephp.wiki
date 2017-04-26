@@ -1,7 +1,7 @@
 Method FromAnyString( )
 -----
 ```
- public   mixed libdatephp\cDateTime::FromAnyString($str)
+ public   mixed libdatephp\cDateTime::FromAnyString()
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime.md)
@@ -20,8 +20,6 @@ $dtm3 = new cDateTime( &#039;2016-12-22 05:00:00&#039; );
 
 
 
-#### Arguments
-* $str **mixed**
 
 
 

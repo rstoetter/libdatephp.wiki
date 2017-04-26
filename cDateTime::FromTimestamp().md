@@ -1,7 +1,7 @@
 Method FromTimestamp( )
 -----
 ```
- public   mixed libdatephp\cDateTime::FromTimestamp(integer $tm)
+ public   mixed libdatephp\cDateTime::FromTimestamp()
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime.md)
@@ -16,12 +16,6 @@ $dtm = new cDateTime( 20178 );
 
 
 
-#### Arguments
-* $tm **array(1) {
-  [0] =>
-  string(7) "integer"
-}
-integer** - &lt;p&gt;a cDate value&lt;/p&gt;
 
 
 

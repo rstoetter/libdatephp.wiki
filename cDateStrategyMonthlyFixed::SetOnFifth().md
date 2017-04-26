@@ -1,7 +1,7 @@
 Method SetOnFifth( )
 -----
 ```
- public   mixed libdatephp\cDateStrategyMonthlyFixed::SetOnFifth($set)
+ public   mixed libdatephp\cDateStrategyMonthlyFixed::SetOnFifth()
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed.md)
@@ -12,8 +12,6 @@ Method SetOnFifth( )
 
 
 
-#### Arguments
-* $set **mixed**
 
 
 

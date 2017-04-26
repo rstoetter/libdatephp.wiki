@@ -1,7 +1,7 @@
 Method SetMonth( )
 -----
 ```
- public   mixed libdatephp\cDate::SetMonth(integer $m)
+ public   mixed libdatephp\cDate::SetMonth()
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
@@ -18,12 +18,6 @@ $dt-&gt;SetMonth( 11 );
 
 
 
-#### Arguments
-* $m **array(1) {
-  [0] =>
-  string(7) "integer"
-}
-integer** - &lt;p&gt;the month part&lt;/p&gt;
 
 
 
