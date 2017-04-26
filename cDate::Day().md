@@ -20,4 +20,9 @@ echo $dt-&gt;Day(  );
 
 
 
+#### Returns
+    integer the day part without leading zeroes
+
+
+
 

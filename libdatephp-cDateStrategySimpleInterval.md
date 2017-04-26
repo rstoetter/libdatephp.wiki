@@ -207,13 +207,6 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategySimpleInterval::IsBetweenLimits()]]
-```
-     protected  boolean libdatephp\cDateStrategy::IsBetweenLimits()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
 - [[cDateStrategySimpleInterval::IsCelebrity()]]
 ```
      public  static  boolean libdatephp\cDateStrategy::IsCelebrity($obj_date)
@@ -238,20 +231,6 @@ all objects have one calendar with celebrities in common and each object has its
 - [[cDateStrategySimpleInterval::IsHolidayOrCelebrity()]]
 ```
      public  boolean libdatephp\cDateStrategy::IsHolidayOrCelebrity($obj_date)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::IsOverflow()]]
-```
-     protected  boolean libdatephp\cDateStrategy::IsOverflow()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::IsUnderflow()]]
-```
-     protected  boolean libdatephp\cDateStrategy::IsUnderflow()
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
@@ -311,23 +290,9 @@ all objects have one calendar with celebrities in common and each object has its
 ```
     
 
-- [[cDateStrategySimpleInterval::SetSpecialDaysFromForm()]]
-```
-     protected  mixed libdatephp\cDateStrategy::SetSpecialDaysFromForm()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
 - [[cDateStrategySimpleInterval::SetStartDate()]]
 ```
      public  mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::SetStartEndDatesFromForm()]]
-```
-     protected  mixed libdatephp\cDateStrategy::SetStartEndDatesFromForm()
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
@@ -379,17 +344,3 @@ all objects have one calendar with celebrities in common and each object has its
      public  mixed libdatephp\cDateStrategySimpleInterval::cDateStrategySimpleInterval($str)
 ```
     
-
-- [[cDateStrategySimpleInterval::doPrint()]]
-```
-     private  mixed libdatephp\cDateStrategy::doPrint()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::id2msg()]]
-```
-     protected  string libdatephp\cDateStrategy::id2msg()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-

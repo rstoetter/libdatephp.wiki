@@ -20,4 +20,9 @@ echo $dt-&gt;AsDMY( );
 
 
 
+#### Returns
+    string the DMY string
+
+
+
 

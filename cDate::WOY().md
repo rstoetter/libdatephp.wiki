@@ -20,4 +20,9 @@ echo $dt-&gt;WOY( );
 
 
 
+#### Returns
+    integer the number of he week
+
+
+
 

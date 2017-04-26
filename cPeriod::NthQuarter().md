@@ -19,6 +19,11 @@ echo $p1-&gt;NthQuarter( );
 
 
 
+
+#### Returns
+    integer the number of full quarters
+
+
 See also
 ----------
 

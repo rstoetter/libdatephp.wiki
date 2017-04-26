@@ -15,6 +15,11 @@ Subclasses have to code this method before the class can be used
 
 
 
+
+#### Returns
+    \libdatephp\cDate a cDate object with the first fitting date or null, if no fitting date could be found ( overflow, underflow)
+
+
 See also
 ----------
 

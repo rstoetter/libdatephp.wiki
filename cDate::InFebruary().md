@@ -20,4 +20,9 @@ if ( $dt-&gt;InFebruary( ) ) do_someting( ) ;
 
 
 
+#### Returns
+    boolean true, if the date is a day in February
+
+
+
 

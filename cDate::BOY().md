@@ -19,6 +19,11 @@ echo $dt-&gt;BOY( )-&gt;AsSQL( );
 
 
 
+
+#### Returns
+    \libdatephp\cDate the first day of the year of the managed date
+
+
 See also
 ----------
 

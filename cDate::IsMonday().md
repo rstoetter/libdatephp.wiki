@@ -20,4 +20,9 @@ if ( $dt-&gt;IsMonday( ) ) do_someting( ) ;
 
 
 
+#### Returns
+    boolean true, if the date is a monday
+
+
+
 

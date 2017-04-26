@@ -20,4 +20,9 @@ echo $dt-&gt;Year(  );
 
 
 
+#### Returns
+    integer the year part
+
+
+
 

@@ -20,4 +20,9 @@ if ( $dt-&gt;IsFriday( ) ) do_someting( ) ;
 
 
 
+#### Returns
+    boolean true, if the date is a friday
+
+
+
 

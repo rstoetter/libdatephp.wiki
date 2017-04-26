@@ -20,4 +20,9 @@ echo $dt-&gt;C_Weekday_Short_EN( );
 
 
 
+#### Returns
+    string the English short representation of the weekday of the date
+
+
+
 

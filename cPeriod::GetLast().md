@@ -20,4 +20,9 @@ echo $p-&gt;GetLast( )-&gt;AsSQL( );
 
 
 
+#### Returns
+    \libdatephp\cDate a cDate value
+
+
+
 

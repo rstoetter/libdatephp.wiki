@@ -20,4 +20,9 @@ echo $dt-&gt;LOQ( );
 
 
 
+#### Returns
+    integer the number of days in the quarter of the managed date
+
+
+
 

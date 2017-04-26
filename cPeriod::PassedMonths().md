@@ -19,6 +19,11 @@ echo $p1-&gt;PassedMonths( );
 
 
 
+
+#### Returns
+    integer the number of full months
+
+
 See also
 ----------
 

@@ -20,4 +20,9 @@ echo $dt-&gt;C_Month_Short_DE( );
 
 
 
+#### Returns
+    string the German short representation of the month of the date
+
+
+
 

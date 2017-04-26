@@ -22,6 +22,11 @@ defines the number of occurences to calculate from $obj_date_start on in directi
 DIRECTION_FORWARD.&lt;/p&gt;
 * $debug **boolean** - &lt;p&gt;toggles the debugging mode on, if it is true. By default it is false.&lt;/p&gt;
 
+
+#### Returns
+    void 
+
+
 See also
 ----------
 

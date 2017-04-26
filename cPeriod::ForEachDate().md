@@ -25,6 +25,8 @@ $p1-&gt;ForEachDate( $func );
 #### Arguments
 * $func **string** - &lt;p&gt;the function pointer&lt;/p&gt;
 
+
+
 See also
 ----------
 

@@ -20,6 +20,11 @@ echo $p-&gt;GetLen( );
 
 
 
+
+#### Returns
+    integer the length of the period of time in days
+
+
 See also
 ----------
 

@@ -27,6 +27,11 @@ STRATEGY_DIRECTION_ABOLISH defines, that the calculated date should be abolished
 #### Arguments
 * $date **mixed** - &lt;p&gt;cDate The date, which possibly has to be moved&lt;/p&gt;
 
+
+#### Returns
+    \libdatephp\cDate the new cDate, which has been moved or null, if the new date could not be moved
+
+
 See also
 ----------
 

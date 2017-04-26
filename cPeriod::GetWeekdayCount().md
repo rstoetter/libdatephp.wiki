@@ -20,4 +20,9 @@ echo $p-&gt;GetWeekdayCount( );
 
 
 
+#### Returns
+    integer the number of weekdays in the period of time in days
+
+
+
 

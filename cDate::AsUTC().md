@@ -20,4 +20,9 @@ echo $dt-&gt;AsUTC( );
 
 
 
+#### Returns
+    string the date string with the UTC
+
+
+
 

@@ -20,4 +20,9 @@ echo $dt-&gt;Month(  );
 
 
 
+#### Returns
+    integer the month without leading zeroes
+
+
+
 

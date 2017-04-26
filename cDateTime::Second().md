@@ -20,4 +20,9 @@ echo $dtm-&gt;Second( );
 
 
 
+#### Returns
+    integer the seconds part of the timestamp
+
+
+
 

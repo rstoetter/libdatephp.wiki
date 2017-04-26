@@ -19,6 +19,11 @@ echo $dt-&gt;EOY( )-&gt;AsSQL( );
 
 
 
+
+#### Returns
+    \libdatephp\cDate the last day of the year of the managed date
+
+
 See also
 ----------
 

@@ -20,4 +20,9 @@ echo $dt-&gt;DOW( );
 
 
 
+#### Returns
+    integer the number of he day in the week
+
+
+
 

@@ -24,4 +24,9 @@ if ( $p1-&gt;Overlaps( $p2 ) ) do_something( );
 * $obj **mixed** - &lt;p&gt;the other period of time or a cDate&lt;/p&gt;
 
 
+#### Returns
+    boolean true if the managed period overlaps $obj
+
+
+
 

@@ -20,4 +20,9 @@ echo $dtm-&gt;Minute( );
 
 
 
+#### Returns
+    integer the minutes part of the timestamp
+
+
+
 

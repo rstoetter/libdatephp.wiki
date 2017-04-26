@@ -20,4 +20,9 @@ echo $dt-&gt;AsSwatch( );
 
 
 
+#### Returns
+    string the date as swatch
+
+
+
 

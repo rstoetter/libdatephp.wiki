@@ -13,6 +13,11 @@ The method GetStrategyHoliday( ) returns, what to do, if the algorithm encounter
 
 
 
+
+#### Returns
+    integer $direction the way, how the algorithm is calculating.
+
+
 See also
 ----------
 

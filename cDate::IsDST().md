@@ -20,4 +20,9 @@ if ( $dt-&gt;IsDST( ) ) do_someting( );
 
 
 
+#### Returns
+    boolean true if the date is in DST
+
+
+
 

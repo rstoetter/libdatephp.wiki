@@ -20,4 +20,9 @@ if ( $dt-&gt;IsSunday( ) ) do_someting( ) ;
 
 
 
+#### Returns
+    boolean true, if the date is a sunday
+
+
+
 

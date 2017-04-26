@@ -20,4 +20,9 @@ echo $dt-&gt;TimeStamp(  );
 
 
 
+#### Returns
+    integer the timestamp
+
+
+
 

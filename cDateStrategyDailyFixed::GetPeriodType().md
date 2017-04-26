@@ -13,6 +13,11 @@ The method GetPeriodType( ) returns the period of time, in which the specific da
 
 
 
+
+#### Returns
+    integer the constant, which defines the actually chosen type of the period of time
+
+
 See also
 ----------
 

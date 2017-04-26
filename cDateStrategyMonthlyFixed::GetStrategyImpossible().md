@@ -13,6 +13,11 @@ The method GetStrategyImpossible( ) returns, what to do, if the algorithm encoun
 
 
 
+
+#### Returns
+    integer $direction the way, how the algorithm is calculating.
+
+
 See also
 ----------
 

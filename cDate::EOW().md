@@ -19,6 +19,11 @@ echo $dt-&gt;EOW( )-&gt;AsSQL( );
 
 
 
+
+#### Returns
+    \libdatephp\cDate the last day of the week of the managed date
+
+
 See also
 ----------
 

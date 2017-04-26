@@ -15,6 +15,11 @@ The method IsCelebrity( ) returns true, if the date $obj_date is a celebrity.
 #### Arguments
 * $obj_date **mixed** - &lt;p&gt;cDate The date, which is tested, whether it is a celebrity&lt;/p&gt;
 
+
+#### Returns
+    boolean true, if $obj_date is a celebrity
+
+
 See also
 ----------
 

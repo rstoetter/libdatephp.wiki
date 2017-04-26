@@ -182,12 +182,6 @@ all objects have one calendar with celebrities in common and each object has its
 ```
     
 
-- [[cDateStrategy::IsBetweenLimits()]]
-```
-     protected  boolean libdatephp\cDateStrategy::IsBetweenLimits()
-```
-    
-
 - [[cDateStrategy::IsCelebrity()]]
 ```
      public  static  boolean libdatephp\cDateStrategy::IsCelebrity($obj_date)
@@ -209,18 +203,6 @@ all objects have one calendar with celebrities in common and each object has its
 - [[cDateStrategy::IsHolidayOrCelebrity()]]
 ```
      public  boolean libdatephp\cDateStrategy::IsHolidayOrCelebrity($obj_date)
-```
-    
-
-- [[cDateStrategy::IsOverflow()]]
-```
-     protected  boolean libdatephp\cDateStrategy::IsOverflow()
-```
-    
-
-- [[cDateStrategy::IsUnderflow()]]
-```
-     protected  boolean libdatephp\cDateStrategy::IsUnderflow()
 ```
     
 
@@ -266,21 +248,9 @@ all objects have one calendar with celebrities in common and each object has its
 ```
     
 
-- [[cDateStrategy::SetSpecialDaysFromForm()]]
-```
-     protected  mixed libdatephp\cDateStrategy::SetSpecialDaysFromForm()
-```
-    
-
 - [[cDateStrategy::SetStartDate()]]
 ```
      public  mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
-```
-    
-
-- [[cDateStrategy::SetStartEndDatesFromForm()]]
-```
-     protected  mixed libdatephp\cDateStrategy::SetStartEndDatesFromForm()
 ```
     
 
@@ -317,17 +287,5 @@ all objects have one calendar with celebrities in common and each object has its
 - [[cDateStrategy::__construct()]]
 ```
      public  \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct($start_date, $end_date, $language, $directionOnSaturday, $directionOnSunday, $directionOnCelebrity, $directionOnHoliday, $directionOnImpossible)
-```
-    
-
-- [[cDateStrategy::doPrint()]]
-```
-     private  mixed libdatephp\cDateStrategy::doPrint()
-```
-    
-
-- [[cDateStrategy::id2msg()]]
-```
-     protected  string libdatephp\cDateStrategy::id2msg()
 ```
     

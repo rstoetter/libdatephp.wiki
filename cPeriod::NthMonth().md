@@ -19,6 +19,11 @@ echo $p1-&gt;NthMonth( );
 
 
 
+
+#### Returns
+    integer the number of full months
+
+
 See also
 ----------
 

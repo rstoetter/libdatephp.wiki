@@ -19,6 +19,11 @@ echo $dt-&gt;EOQ( )-&gt;AsSQL( );
 
 
 
+
+#### Returns
+    \libdatephp\cDate the first day of the quarter of the managed date
+
+
 See also
 ----------
 

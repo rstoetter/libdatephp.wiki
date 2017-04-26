@@ -20,4 +20,9 @@ if ( $dt-&gt;IsLeapYear( ) ) do_someting( );
 
 
 
+#### Returns
+    boolean true if the date is a leap year
+
+
+
 

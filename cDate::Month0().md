@@ -20,4 +20,9 @@ echo $dt-&gt;Month0(  );
 
 
 
+#### Returns
+    string the month part with leading zeroes
+
+
+
 

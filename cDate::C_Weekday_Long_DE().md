@@ -20,4 +20,9 @@ echo $dt-&gt;C_Weekday_Long_DE( );
 
 
 
+#### Returns
+    string the German long representation of the weekday of the date
+
+
+
 

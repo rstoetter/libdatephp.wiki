@@ -20,6 +20,11 @@ echo $p-&gt;GetDiff( );
 
 
 
+
+#### Returns
+    integer the difference of the period of time in days
+
+
 See also
 ----------
 

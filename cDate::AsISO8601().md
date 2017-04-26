@@ -20,4 +20,9 @@ echo $dt-&gt;AsISO8601( );
 
 
 
+#### Returns
+    string the date string in ISO format
+
+
+
 

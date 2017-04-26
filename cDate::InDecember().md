@@ -20,4 +20,9 @@ if ( $dt-&gt;InDecember( ) ) do_someting( ) ;
 
 
 
+#### Returns
+    boolean true, if the date is a day in December
+
+
+
 

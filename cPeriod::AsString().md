@@ -23,4 +23,9 @@ echo $p-&gt;AsString( );
 notation). Can be set to Representation_MDY or Representation_SQL, too&lt;/p&gt;
 
 
+#### Returns
+    string a string with the dates of the period of time
+
+
+
 

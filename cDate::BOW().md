@@ -19,6 +19,11 @@ echo $dt-&gt;BOW( )-&gt;AsSQL( );
 
 
 
+
+#### Returns
+    \libdatephp\cDate the first day of the week of the managed date
+
+
 See also
 ----------
 

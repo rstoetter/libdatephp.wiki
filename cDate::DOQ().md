@@ -20,4 +20,9 @@ echo $dt-&gt;DOQ( );
 
 
 
+#### Returns
+    integer the number of he day in the quarter
+
+
+
 

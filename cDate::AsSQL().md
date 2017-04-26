@@ -20,4 +20,9 @@ echo $dt-&gt;AsSQL( );
 
 
 
+#### Returns
+    string the SQL string
+
+
+
 

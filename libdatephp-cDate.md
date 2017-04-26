@@ -212,12 +212,6 @@ Objects of the class cDate represent single dates
 ```
     
 
-- [[cDate::CalculateWeekday()]]
-```
-     private  mixed libdatephp\cDate::CalculateWeekday()
-```
-    
-
 - [[cDate::CheckDateParameter()]]
 ```
      public  mixed libdatephp\cDate::CheckDateParameter(integer $month, integer $day, integer $year)
@@ -701,17 +695,5 @@ Objects of the class cDate represent single dates
 - [[cDate::lt()]]
 ```
      public  boolean libdatephp\cDate::lt(mixed $cmp)
-```
-    
-
-- [[cDate::mdy2ts()]]
-```
-     private  mixed libdatephp\cDate::mdy2ts()
-```
-    
-
-- [[cDate::ts2mdy()]]
-```
-     private  mixed libdatephp\cDate::ts2mdy()
 ```
     

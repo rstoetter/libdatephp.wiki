@@ -20,4 +20,9 @@ echo $dt-&gt;AsMDY0( );
 
 
 
+#### Returns
+    string the MDY string
+
+
+
 

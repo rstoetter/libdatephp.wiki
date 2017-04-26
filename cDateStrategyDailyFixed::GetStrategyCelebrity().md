@@ -13,6 +13,11 @@ The method GetStrategyCelebrity( ) returns, what to do, if the algorithm encount
 
 
 
+
+#### Returns
+    integer $direction the way, how the algorithm is calculating.
+
+
 See also
 ----------
 

@@ -20,4 +20,9 @@ echo $dt-&gt;C_Month_Long_EN( );
 
 
 
+#### Returns
+    string the English long representation of the month of the date
+
+
+
 

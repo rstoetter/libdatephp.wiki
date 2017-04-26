@@ -40,4 +40,9 @@ Example:
 * $y **integer** - &lt;p&gt;the year of the first date&lt;/p&gt;
 
 
+#### Returns
+    \libdatephp\cDate 
+
+
+
 

@@ -20,4 +20,9 @@ echo $dt-&gt;LOM( );
 
 
 
+#### Returns
+    integer the number of days in the month of the managed date
+
+
+
 

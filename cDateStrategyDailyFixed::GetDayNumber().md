@@ -13,6 +13,11 @@ The method GetDayNumber( ) returns the specific day in the chosen period of time
 
 
 
+
+#### Returns
+    integer the number of the day in the chosen period of time
+
+
 See also
 ----------
 

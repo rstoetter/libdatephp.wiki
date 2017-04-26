@@ -20,4 +20,9 @@ echo $dt-&gt;As_ampm( );
 
 
 
+#### Returns
+    string the date string with am/pm
+
+
+
 

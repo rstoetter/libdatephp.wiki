@@ -20,4 +20,9 @@ if ( $dt-&gt;IsSommerzeit( ) ) do_someting( );
 
 
 
+#### Returns
+    boolean true if the date is in DST
+
+
+
 

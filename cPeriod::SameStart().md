@@ -23,4 +23,9 @@ if ( $p1-&gt;SameStart( $p2 ) ) do_something( );
 * $obj **mixed** - &lt;p&gt;the other period of time or a cDate&lt;/p&gt;
 
 
+#### Returns
+    boolean true if both starting dates are equal
+
+
+
 

@@ -20,4 +20,9 @@ if ( $dt-&gt;IsWednesday( ) ) do_someting( ) ;
 
 
 
+#### Returns
+    boolean true, if the date is a wednesday
+
+
+
 

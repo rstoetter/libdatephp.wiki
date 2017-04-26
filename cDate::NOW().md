@@ -20,4 +20,9 @@ echo $dt-&gt;NOW( );
 
 
 
+#### Returns
+    integer the number of he week
+
+
+
 

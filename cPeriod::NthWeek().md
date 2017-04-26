@@ -19,6 +19,11 @@ echo $p1-&gt;NthWeek( );
 
 
 
+
+#### Returns
+    integer the number of full weeks
+
+
 See also
 ----------
 

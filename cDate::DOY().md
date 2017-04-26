@@ -20,4 +20,9 @@ echo $dt-&gt;DOY( );
 
 
 
+#### Returns
+    integer the number of he day in the year
+
+
+
 

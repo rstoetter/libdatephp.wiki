@@ -20,4 +20,9 @@ echo $dtm-&gt;Year( );
 
 
 
+#### Returns
+    integer the year part of the timestamp
+
+
+
 

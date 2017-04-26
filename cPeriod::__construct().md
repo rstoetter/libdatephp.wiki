@@ -44,4 +44,9 @@ $p = new cPeriod( 11, 22, 2016, 11, 23, 2016 );
 * $f **integer** - &lt;p&gt;the year of the ending date&lt;/p&gt;
 
 
+#### Returns
+    \libdatephp\cPeriod 
+
+
+
 

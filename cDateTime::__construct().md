@@ -32,4 +32,9 @@ $dtm = new cDateTime( 11, 22, 2016, 5, 0, 0 );
 * $p6 **integer** - &lt;p&gt;the second or 0&lt;/p&gt;
 
 
+#### Returns
+    \libdatephp\cDateTime 
+
+
+
 

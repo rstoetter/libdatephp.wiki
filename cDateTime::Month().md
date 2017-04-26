@@ -20,4 +20,9 @@ echo $dtm-&gt;Month( );
 
 
 
+#### Returns
+    integer the month part of the timestamp
+
+
+
 

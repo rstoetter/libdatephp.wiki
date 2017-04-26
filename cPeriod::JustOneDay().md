@@ -20,4 +20,9 @@ if ( $p1-&gt;JustOneDay( ) ) do_something( );
 
 
 
+#### Returns
+    boolean true, if the period of time is one day long
+
+
+
 

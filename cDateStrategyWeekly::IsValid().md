@@ -14,6 +14,11 @@ Subclasses have to code this method before the class can be used
 
 
 
+
+#### Returns
+    boolean true, if we can start to calculate dates and events
+
+
 See also
 ----------
 

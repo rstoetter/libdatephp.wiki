@@ -20,4 +20,9 @@ echo $dt-&gt;NOQ( );
 
 
 
+#### Returns
+    integer the number of he quarter
+
+
+
 

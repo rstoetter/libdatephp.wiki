@@ -20,4 +20,9 @@ if ( $p-&gt;IsValid( ) ) do_something( );
 
 
 
+#### Returns
+    Boolean true, if the internal settings of cPeriod are okay.
+
+
+
 

@@ -19,6 +19,11 @@ echo $p1-&gt;PassedYears( );
 
 
 
+
+#### Returns
+    integer the number of full years
+
+
 See also
 ----------
 

@@ -22,4 +22,9 @@ if ( $dt-&gt;lt( cDate( ) ) ) do_someting( );
 * $cmp **mixed** - &lt;p&gt;timestamp or cDate&lt;/p&gt;
 
 
+#### Returns
+    boolean returns true, if the managed date comes before $cmp
+
+
+
 

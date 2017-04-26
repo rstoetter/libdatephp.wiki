@@ -20,4 +20,9 @@ echo $dt-&gt;C_Weekday_Short_DE( );
 
 
 
+#### Returns
+    string the German short representation of the weekday of the date
+
+
+
 

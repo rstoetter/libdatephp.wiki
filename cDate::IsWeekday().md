@@ -20,4 +20,9 @@ if ( $dt-&gt;IsWeekday( ) ) do_someting( );
 
 
 
+#### Returns
+    boolean true, if the date is a weekday
+
+
+
 

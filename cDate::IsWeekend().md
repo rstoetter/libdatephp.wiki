@@ -20,4 +20,9 @@ if ( $dt-&gt;IsWeekend( ) ) do_someting( );
 
 
 
+#### Returns
+    boolean true, if the date is weekend
+
+
+
 

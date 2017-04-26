@@ -19,6 +19,11 @@ Subclasses have to code this method before the class can be used
 * $dt_next **[libdatephp\cDate](libdatephp-cDate)** - &lt;p&gt;the date the next call of GetFollower( ) should start with&lt;/p&gt;
 * $direction **integer** - &lt;p&gt;the constant, which indicates the search direction. It defaults to DIRECTION_FORWARD&lt;/p&gt;
 
+
+#### Returns
+    \libdatephp\cDate cDate object with the next fitting date or null, if no fitting date could be found ( overflow, IsUnderflow)
+
+
 See also
 ----------
 

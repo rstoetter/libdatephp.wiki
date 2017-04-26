@@ -20,4 +20,9 @@ echo $dtm-&gt;Day( );
 
 
 
+#### Returns
+    integer the day part of the timestamp
+
+
+
 

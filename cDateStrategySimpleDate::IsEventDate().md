@@ -15,6 +15,11 @@ The method IsEventDate( ) returns true, if the date $obj_date is a date which co
 #### Arguments
 * $obj_date **mixed** - &lt;p&gt;cDate The date, which is tested&lt;/p&gt;
 
+
+#### Returns
+    boolean true, if $obj_date is a date, which corresponds to the specifications
+
+
 See also
 ----------
 

@@ -23,4 +23,9 @@ echo $p1-&gt;GetN( 3 );
 * $n **integer** - &lt;p&gt;the zero based index of the wanted day&lt;/p&gt;
 
 
+#### Returns
+    \libdatephp\cDate the nth day of the managed period of time
+
+
+
 

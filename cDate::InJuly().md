@@ -20,4 +20,9 @@ if ( $dt-&gt;InJuly( ) ) do_someting( ) ;
 
 
 
+#### Returns
+    boolean true, if the date is a day in July
+
+
+
 

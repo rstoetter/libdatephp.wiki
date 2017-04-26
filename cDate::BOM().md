@@ -19,6 +19,11 @@ echo $dt-&gt;BOM( )-&gt;AsSQL( );
 
 
 
+
+#### Returns
+    \libdatephp\cDate the first day of the month of the managed date
+
+
 See also
 ----------
 

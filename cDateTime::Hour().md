@@ -20,4 +20,9 @@ echo $dtm-&gt;Hour( );
 
 
 
+#### Returns
+    integer the hour part of the timestamp
+
+
+
 

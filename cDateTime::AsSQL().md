@@ -20,4 +20,9 @@ echo $dtm-&gt;AsSQL( );
 
 
 
+#### Returns
+    string the string representation of the timestamp
+
+
+
 

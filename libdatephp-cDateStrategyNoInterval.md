@@ -219,13 +219,6 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategyNoInterval::IsBetweenLimits()]]
-```
-     protected  boolean libdatephp\cDateStrategy::IsBetweenLimits()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
 - [[cDateStrategyNoInterval::IsCelebrity()]]
 ```
      public  static  boolean libdatephp\cDateStrategy::IsCelebrity($obj_date)
@@ -260,20 +253,6 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategyNoInterval::IsOverflow()]]
-```
-     protected  boolean libdatephp\cDateStrategy::IsOverflow()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategyNoInterval::IsUnderflow()]]
-```
-     protected  boolean libdatephp\cDateStrategy::IsUnderflow()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
 - [[cDateStrategyNoInterval::IsValid()]]
 ```
      public  abstract  boolean libdatephp\cDateStrategy::IsValid()
@@ -287,12 +266,6 @@ all objects have one calendar with celebrities in common and each object has its
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-
-- [[cDateStrategyNoInterval::OutAry()]]
-```
-     private  mixed libdatephp\cDateStrategyNoInterval::OutAry()
-```
-    
 
 - [[cDateStrategyNoInterval::Reset()]]
 ```
@@ -329,23 +302,9 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategyNoInterval::SetSpecialDaysFromForm()]]
-```
-     protected  mixed libdatephp\cDateStrategy::SetSpecialDaysFromForm()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
 - [[cDateStrategyNoInterval::SetStartDate()]]
 ```
      public  mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategyNoInterval::SetStartEndDatesFromForm()]]
-```
-     protected  mixed libdatephp\cDateStrategy::SetStartEndDatesFromForm()
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
@@ -395,37 +354,5 @@ all objects have one calendar with celebrities in common and each object has its
 - [[cDateStrategyNoInterval::cDateStrategyNoInterval()]]
 ```
      public  mixed libdatephp\cDateStrategyNoInterval::cDateStrategyNoInterval($str)
-```
-    
-
-- [[cDateStrategyNoInterval::doPrint()]]
-```
-     private  mixed libdatephp\cDateStrategy::doPrint()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategyNoInterval::id2msg()]]
-```
-     protected  string libdatephp\cDateStrategy::id2msg()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategyNoInterval::qsort()]]
-```
-     protected  mixed libdatephp\cDateStrategyNoInterval::qsort()
-```
-    
-
-- [[cDateStrategyNoInterval::qsort_do()]]
-```
-     private  mixed libdatephp\cDateStrategyNoInterval::qsort_do()
-```
-    
-
-- [[cDateStrategyNoInterval::qsort_partition()]]
-```
-     private  mixed libdatephp\cDateStrategyNoInterval::qsort_partition()
 ```
     

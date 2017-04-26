@@ -15,6 +15,8 @@ The method SetStrategyImpossible( ) controls, what to do if the algorithm encoun
 #### Arguments
 * $direction **integer** - &lt;p&gt;the way, how to calculate. Defaults to STRATEGY_DIRECTION_FORWARD&lt;/p&gt;
 
+
+
 See also
 ----------
 

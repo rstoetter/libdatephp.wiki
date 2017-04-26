@@ -22,4 +22,9 @@ echo $dtm-&gt;AsMDY( );
 * $withouttime **boolean** - &lt;p&gt;defaults to false. when true, then merely the date part of the timestamp will be returned&lt;/p&gt;
 
 
+#### Returns
+    string the string representation of the timestamp
+
+
+
 

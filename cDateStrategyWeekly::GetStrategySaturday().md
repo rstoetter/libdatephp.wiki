@@ -13,6 +13,11 @@ The method GetStrategySaturday( ) returns, what to do, if the algorithm encounte
 
 
 
+
+#### Returns
+    integer $direction the way, how the algorithm is calculating.
+
+
 See also
 ----------
 

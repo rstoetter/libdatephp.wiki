@@ -20,4 +20,9 @@ echo $dt-&gt;LOW( );
 
 
 
+#### Returns
+    integer the number of days in a week
+
+
+
 

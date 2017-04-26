@@ -14,4 +14,9 @@ The method GetEndDate( ) returns the date, where the calculations are stopping o
 
 
 
+#### Returns
+    \libdatephp\cDate the end date or null
+
+
+
 

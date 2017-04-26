@@ -19,6 +19,11 @@ echo $dt-&gt;EOM( )-&gt;AsSQL( );
 
 
 
+
+#### Returns
+    \libdatephp\cDate the last day of the month of the managed date
+
+
 See also
 ----------
 

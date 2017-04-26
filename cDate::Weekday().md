@@ -20,4 +20,9 @@ echo $dt-&gt;Weekday( );
 
 
 
+#### Returns
+    integer the weekday
+
+
+
 

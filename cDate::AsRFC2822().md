@@ -20,4 +20,9 @@ echo $dt-&gt;AsRFC2822( );
 
 
 
+#### Returns
+    string the date string with am/pm
+
+
+
 

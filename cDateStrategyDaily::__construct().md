@@ -23,4 +23,9 @@ Example:
 * $directionOnImpossible **mixed** - &lt;p&gt;int controls how to proceed, when the algorithm encounters an impossible situation. It defaults to self::STRATEGY_DIRECTION_FORWARD.&lt;/p&gt;
 
 
+#### Returns
+    \libdatephp\cDateStrategy 
+
+
+
 

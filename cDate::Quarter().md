@@ -20,4 +20,9 @@ echo $dt-&gt;Quarter( );
 
 
 
+#### Returns
+    integer the number of he quarter
+
+
+
 

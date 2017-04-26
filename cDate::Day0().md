@@ -20,4 +20,9 @@ echo $dt-&gt;Day0(  );
 
 
 
+#### Returns
+    string the day part with leading zeroes
+
+
+
 

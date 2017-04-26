@@ -20,4 +20,9 @@ echo $dt-&gt;WOM( );
 
 
 
+#### Returns
+    integer the number of he week in the month
+
+
+
 

@@ -20,4 +20,9 @@ if ( $dt-&gt;InMay( ) ) do_someting( ) ;
 
 
 
+#### Returns
+    boolean true, if the date is a day in May
+
+
+
 

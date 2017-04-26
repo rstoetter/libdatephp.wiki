@@ -20,4 +20,9 @@ if ( $dt-&gt;InNovember( ) ) do_someting( ) ;
 
 
 
+#### Returns
+    boolean true, if the date is a day in November
+
+
+
 

@@ -19,6 +19,11 @@ echo $p1-&gt;NthDay( );
 
 
 
+
+#### Returns
+    integer the number of full days
+
+
 See also
 ----------
 
