@@ -1,7 +1,7 @@
 Method AddWeeks( )
 -----
 ```
- public   mixed libdatephp\cDate::AddWeeks()
+ public   mixed libdatephp\cDate::AddWeeks(integer $diff)
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
@@ -18,6 +18,12 @@ $dt-&gt;AddWeeks( 7 )-&gt;AsSQL( );
 
 
 
+#### Arguments
+* $diff **array(1) {
+  [0] =>
+  string(7) "integer"
+}
+integer** - &lt;p&gt;the number of weeks to add / subtract&lt;/p&gt;
 
 
 

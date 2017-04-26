@@ -1,7 +1,7 @@
 Method SetOnLast( )
 -----
 ```
- public   mixed libdatephp\cDateStrategyMonthlyFixed::SetOnLast()
+ public   mixed libdatephp\cDateStrategyMonthlyFixed::SetOnLast($set)
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed.md)
@@ -12,6 +12,8 @@ Method SetOnLast( )
 
 
 
+#### Arguments
+* $set **mixed**
 
 
 

@@ -1,7 +1,7 @@
 Method FromDMY( )
 -----
 ```
- public   mixed libdatephp\cDate::FromDMY()
+ public   mixed libdatephp\cDate::FromDMY($str)
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
@@ -18,6 +18,8 @@ $dt-&gt;FromDMY( &#039;22.12.2016&#039; );
 
 
 
+#### Arguments
+* $str **mixed** - &lt;p&gt;string the DMY string&lt;/p&gt;
 
 
 

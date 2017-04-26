@@ -1,7 +1,7 @@
 Method Skip( )
 -----
 ```
- public   mixed libdatephp\cPeriod::Skip()
+ public   mixed libdatephp\cPeriod::Skip(integer $i)
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
@@ -18,6 +18,12 @@ echo $p1-&gt;Skip( -14 );
 
 
 
+#### Arguments
+* $i **array(1) {
+  [0] =>
+  string(7) "integer"
+}
+integer** - &lt;p&gt;how much days the managed period of time should be moved, can be negative. $i defaults to 1 day&lt;/p&gt;
 
 
 

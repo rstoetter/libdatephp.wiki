@@ -1,7 +1,7 @@
 Method AddMonths( )
 -----
 ```
- public   mixed libdatephp\cPeriod::AddMonths()
+ public   mixed libdatephp\cPeriod::AddMonths(integer $i)
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
@@ -18,6 +18,12 @@ echo $p1-&gt;AddMonths( 3 );
 
 
 
+#### Arguments
+* $i **array(1) {
+  [0] =>
+  string(7) "integer"
+}
+integer** - &lt;p&gt;how much months the managed period of time should be moved, can be negative. $i defaults to 1&lt;/p&gt;
 
 
 

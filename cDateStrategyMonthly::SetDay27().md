@@ -1,7 +1,7 @@
 Method SetDay27( )
 -----
 ```
- public   mixed libdatephp\cDateStrategyMonthly::SetDay27()
+ public   mixed libdatephp\cDateStrategyMonthly::SetDay27($set)
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
@@ -12,6 +12,8 @@ Method SetDay27( )
 
 
 
+#### Arguments
+* $set **mixed**
 
 
 

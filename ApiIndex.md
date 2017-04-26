@@ -2,16 +2,16 @@ API Index
 =========
 
 * libdatephp
-    * [cDate](libdatephpcDate.md)
-    * [cDateStrategy](libdatephp-cDateStrategy.md)
-    * [cDateStrategyDaily](libdatephp-cDateStrategyDaily.md)
-    * [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed.md)
-    * [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
-    * [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed.md)
-    * [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval.md)
-    * [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate.md)
-    * [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval.md)
-    * [cDateStrategyWeekly](libdatephp-cDateStrategyWeekly.md)
-    * [cDateTime](libdatephp-cDateTime.md)
-    * [cPeriod](libdatephp-cPeriod.md)
+    * [cDate](libdatephp-cDate)
+    * [cDateStrategy](libdatephp-cDateStrategy)
+    * [cDateStrategyDaily](libdatephp-cDateStrategyDaily)
+    * [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
+    * [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
+    * [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed)
+    * [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval)
+    * [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate)
+    * [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval)
+    * [cDateStrategyWeekly](libdatephp-cDateStrategyWeekly)
+    * [cDateTime](libdatephp-cDateTime)
+    * [cPeriod](libdatephp-cPeriod)
 

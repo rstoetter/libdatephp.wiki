@@ -1,7 +1,7 @@
 Method qsort( )
 -----
 ```
- protected   mixed libdatephp\cDateStrategyNoInterval::qsort($a, $f)
+ protected   mixed libdatephp\cDateStrategyNoInterval::qsort()
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval.md)
@@ -12,9 +12,6 @@ Method qsort( )
 
 
 
-#### Arguments
-* $a **mixed**
-* $f **mixed**
 
 
 

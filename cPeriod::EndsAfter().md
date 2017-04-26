@@ -1,7 +1,7 @@
 Method EndsAfter( )
 -----
 ```
- public   boolean libdatephp\cPeriod::EndsAfter()
+ public   boolean libdatephp\cPeriod::EndsAfter(mixed $obj)
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod.md)
@@ -19,6 +19,12 @@ if ( $p1-&gt;EndsAfter( $p2 ) ) do_something( );
 
 
 
+#### Arguments
+* $obj **array(1) {
+  [0] =>
+  string(5) "mixed"
+}
+mixed** - &lt;p&gt;the other period of time or a cDate&lt;/p&gt;
 
 
 

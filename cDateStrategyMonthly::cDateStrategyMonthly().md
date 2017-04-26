@@ -1,7 +1,7 @@
 Method cDateStrategyMonthly( )
 -----
 ```
- public   mixed libdatephp\cDateStrategyMonthly::cDateStrategyMonthly()
+ public   mixed libdatephp\cDateStrategyMonthly::cDateStrategyMonthly($str)
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)
@@ -12,6 +12,8 @@ Method cDateStrategyMonthly( )
 
 
 
+#### Arguments
+* $str **mixed**
 
 
 

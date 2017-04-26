@@ -1,7 +1,7 @@
 Method SetEndDate( )
 -----
 ```
- public   mixed libdatephp\cDateStrategy::SetEndDate()
+ public   mixed libdatephp\cDateStrategy::SetEndDate($obj_date)
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDaily](libdatephp-cDateStrategyDaily.md)
@@ -12,6 +12,8 @@ The method SetEndDate( ) sets the date, where the calculations should stop. It i
 
 
 
+#### Arguments
+* $obj_date **mixed** - &lt;p&gt;cDate the end date for the calculations&lt;/p&gt;
 
 
 

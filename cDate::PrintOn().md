@@ -1,7 +1,7 @@
 Method PrintOn( )
 -----
 ```
- public   mixed libdatephp\cDate::PrintOn()
+ public   mixed libdatephp\cDate::PrintOn(resource $fptr)
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
@@ -20,6 +20,12 @@ $dt-&gt;PrintOn( $fh );
 
 
 
+#### Arguments
+* $fptr **array(1) {
+  [0] =>
+  string(8) "resource"
+}
+resource** - &lt;p&gt;the file handle of the file to write to&lt;/p&gt;
 
 
 

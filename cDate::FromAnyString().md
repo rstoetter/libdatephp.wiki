@@ -1,7 +1,7 @@
 Method FromAnyString( )
 -----
 ```
- public   mixed libdatephp\cDate::FromAnyString()
+ public   mixed libdatephp\cDate::FromAnyString(string $str)
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate.md)
@@ -20,6 +20,12 @@ $dt-&gt;FromAnyString( &#039;2017-12-31&#039; );
 
 
 
+#### Arguments
+* $str **array(1) {
+  [0] =>
+  string(6) "string"
+}
+string** - &lt;p&gt;the string with the date&lt;/p&gt;
 
 See also
 ----------
