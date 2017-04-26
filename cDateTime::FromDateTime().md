@@ -18,7 +18,7 @@ $dtm2 = new cDateTime( $dtm1 );
 
 
 #### Arguments
-* $dt **[libdatephp\cDateTime](libdatephp_cDateTime.md)** - &lt;p&gt;a cDateTime value&lt;/p&gt;
+* $dt **[libdatephp\cDateTime](libdatephp-cDateTime.md)** - &lt;p&gt;a cDateTime value&lt;/p&gt;
 
 
 

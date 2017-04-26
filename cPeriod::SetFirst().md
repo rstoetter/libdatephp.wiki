@@ -18,7 +18,7 @@ $p-&gt;SetFirst( new cDate( 11, 23, 2017 ) );
 
 
 #### Arguments
-* $oFirst **[libdatephp\cDate](libdatephp_cDate.md)** - &lt;p&gt;the new starting date of the period of time&lt;/p&gt;
+* $oFirst **[libdatephp\cDate](libdatephp-cDate.md)** - &lt;p&gt;the new starting date of the period of time&lt;/p&gt;
 
 
 
