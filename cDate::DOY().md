@@ -5,6 +5,7 @@ Method DOY( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 DOY() aka &quot;Day Of Year&quot; returns the day number of the date in the year
 
@@ -24,5 +25,11 @@ echo $dt-&gt;DOY( );
     integer the number of he day in the year
 
 
+See also
+----------
 
 
+- [[cDate::DOQ()]]
+- [[cDate::DOW()]]
+- [[cDate::DOM()]]
+- [[cDate::DOY()]]

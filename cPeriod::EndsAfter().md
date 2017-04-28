@@ -5,6 +5,7 @@ Method EndsAfter( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 EndsAfter() returns true, if $obj ends before the starting date of the internal representation
 

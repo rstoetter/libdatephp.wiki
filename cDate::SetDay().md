@@ -5,6 +5,7 @@ Method SetDay( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 SetDay() sets the day part of the date
 
@@ -23,5 +24,11 @@ $dt-&gt;SetDay( 24 );
 
 
 
+See also
+----------
 
 
+- [[cDate::SetYear()]]
+- [[cDate::SetMonth()]]
+- [[cDate::SetDay()]]
+- [[cDate::SetTimeStamp()]]

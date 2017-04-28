@@ -5,6 +5,7 @@ Method FromTimestamp( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 FromTimestamp() sets the internal day according to a timestamp
 
@@ -23,5 +24,11 @@ $dt-&gt;FromDate( 20187 );
 
 
 
+See also
+----------
 
 
+- [[cDate::FromSQL()]]
+- [[cDate::FromDate()]]
+- [[cDate::FromDMY()]]
+- [[cDate::FromMDY()]]

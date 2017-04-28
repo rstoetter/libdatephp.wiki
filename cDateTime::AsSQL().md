@@ -5,6 +5,7 @@ Method AsSQL( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime)
+* This method is defined by [libdatephp\cDateTime](libdatephp-cDateTime)
 
 AsSQL( ) returns the timestamp as a string in year-month-day notation
 

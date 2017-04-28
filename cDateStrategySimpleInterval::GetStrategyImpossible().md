@@ -5,6 +5,7 @@ Method GetStrategyImpossible( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method GetStrategyImpossible( ) returns, what to do, if the algorithm encounters an impossible situation.
 

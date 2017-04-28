@@ -5,6 +5,7 @@ Method Inc( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 Inc() increments the managed date ( sets the date to the next day)
 
@@ -21,5 +22,10 @@ $dt-&gt;Inc( );
 
 
 
+See also
+----------
 
 
+- [[cDate::Inc()]]
+- [[cDate::Dec()]]
+- [[cDate::Skip()]]

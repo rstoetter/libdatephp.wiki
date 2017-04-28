@@ -5,6 +5,7 @@ Method Day0( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 Day0() returns the day part of the date with leading zeroes
 
@@ -24,5 +25,13 @@ echo $dt-&gt;Day0(  );
     string the day part with leading zeroes
 
 
+See also
+----------
 
 
+- [[cDate::Month0()]]
+- [[cDate::Month()]]
+- [[cDate::Day0()]]
+- [[cDate::Day()]]
+- [[cDate::Year()]]
+- [[cDate::TimeStamp()]]

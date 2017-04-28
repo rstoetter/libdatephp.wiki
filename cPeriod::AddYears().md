@@ -5,6 +5,7 @@ Method AddYears( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 AddYears() adds $i years to the boundaries. Starting date and ending date are moved
 

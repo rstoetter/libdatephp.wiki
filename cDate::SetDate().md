@@ -5,6 +5,7 @@ Method SetDate( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 SetDate() sets the date
 
@@ -25,5 +26,9 @@ $dt-&gt;SetDate( 4, 21, 2012 );
 
 
 
+See also
+----------
 
 
+- [[cDate::SetToday()]]
+- [[cDate::SetDate()]]

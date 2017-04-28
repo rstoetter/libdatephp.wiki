@@ -5,6 +5,7 @@ Method GoEOQ( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 GoEOQ() aka &quot;Go to end of quarter&quot; sets the date to the end ( last day ) of the quarter of the managed date
 
@@ -21,5 +22,15 @@ $dt-&gt;GoEOQ( );
 
 
 
+See also
+----------
 
 
+- [[cDate::GoBOM()]]
+- [[cDate::GoBOQ()]]
+- [[cDate::GoBOW()]]
+- [[cDate::GoBOY()]]
+- [[cDate::GoEOM()]]
+- [[cDate::GoEOQ()]]
+- [[cDate::GoEOW()]]
+- [[cDate::GoEOY()]]

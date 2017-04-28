@@ -5,6 +5,7 @@ Method AsAMPM( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 AsAMPM() returns the representation of the date - with AM (ante meridiem) / PM (post meridiem) in uppercase
 
@@ -24,5 +25,18 @@ echo $dt-&gt;AsAMPM( );
     string the date string with AM/PM
 
 
+See also
+----------
 
 
+- [[cDate::AsSQL()]]
+- [[cDate::AsMDY()]]
+- [[cDate::AsDMY()]]
+- [[cDate::AsMDY0()]]
+- [[cDate::AsDMY0()]]
+- [[cDate::AsUTC()]]
+- [[cDate::AsAMPM()]]
+- [[cDate::As_ampm()]]
+- [[cDate::AsSwatch()]]
+- [[cDate::AsISO8601()]]
+- [[cDate::AsRFC2822()]]

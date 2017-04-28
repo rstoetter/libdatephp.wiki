@@ -5,6 +5,7 @@ Method IsUnderflow( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method IsUnderflow( ) returns true, when the cDate $dt is lesser than the starting date
 

@@ -5,6 +5,7 @@ Method IsHolidayOrCelebrity( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategy](libdatephp-cDateStrategy)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method IsHolidayOrCelebrity( ) returns true, if the date $obj_date is a holiday or a celebrity.
 

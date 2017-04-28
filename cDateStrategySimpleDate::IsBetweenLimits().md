@@ -5,6 +5,7 @@ Method IsBetweenLimits( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method IsBetweenLimits( ) returns true, when the cDate $dt is greater or equal the starting date and $dt is less or equal the ending date
 

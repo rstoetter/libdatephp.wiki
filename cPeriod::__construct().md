@@ -5,6 +5,7 @@ Method __construct( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 The constructor for the cPeriod class
 

@@ -5,6 +5,7 @@ Method FromDateTime( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime)
+* This method is defined by [libdatephp\cDateTime](libdatephp-cDateTime)
 
 FromDateTime() sets the timestamp to the value represented by the datetime value
 

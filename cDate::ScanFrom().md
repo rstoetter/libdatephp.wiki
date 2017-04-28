@@ -5,6 +5,7 @@ Method ScanFrom( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 ScanFrom( ) reads the managed date from a file handle - serializing
 
@@ -25,5 +26,9 @@ $dt-&gt;ScanFrom( $fh );
 
 
 
+See also
+----------
 
 
+- [[cDate::PrintOn()]]
+- [[cDate::ScanFrom()]]

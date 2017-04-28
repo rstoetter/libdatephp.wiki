@@ -5,6 +5,7 @@ Method AddYears( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 AddYears() adds / subtracts $diff years to / from the managed date
 
@@ -23,5 +24,11 @@ $dt-&gt;AddYears( - 2 )-&gt;AsSQL( );
 
 
 
+See also
+----------
 
 
+- [[cDate::AddDays()]]
+- [[cDate::AddMonths()]]
+- [[cDate::AddWeeks()]]
+- [[cDate::AddYears()]]

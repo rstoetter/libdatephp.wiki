@@ -5,6 +5,7 @@ Method FromMDY( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime)
+* This method is defined by [libdatephp\cDateTime](libdatephp-cDateTime)
 
 FromMDY( ) sets the timestamp to the value represented by a string in Month/Day/Year notation.
 

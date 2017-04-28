@@ -5,6 +5,7 @@ Method Day( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime)
+* This method is defined by [libdatephp\cDateTime](libdatephp-cDateTime)
 
 Day( ) returns the day part of the timestamp
 

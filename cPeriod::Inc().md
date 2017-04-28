@@ -5,6 +5,7 @@ Method Inc( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 Inc() increases the boundaries for 1 day. Starting date and ending date are moved
 

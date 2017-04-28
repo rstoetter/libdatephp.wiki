@@ -5,6 +5,7 @@ Method ResetCelebrities( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method ResetCelebrities( ) resets the celebrities in $m_a_celebrities
 

@@ -5,6 +5,7 @@ Method ScheduleLazy( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
+* This method is defined by [libdatephp\cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
 
 The private method ScheduleLazy( ) returns an event without caring for special situations
 

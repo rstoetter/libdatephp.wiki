@@ -60,7 +60,7 @@ all objects have one calendar with celebrities in common and each object has its
 -   [[cDateStrategy::$m_a_holidays]]
 
 
--   static  [[cDateStrategy::$m_debug]]
+-   [[cDateStrategy::$m_debug]]
 
 
 
@@ -80,9 +80,21 @@ all objects have one calendar with celebrities in common and each object has its
 ```
     
 
+- [[cDateStrategy::AdjustedUnderOverflow()]]
+```
+     public  mixed libdatephp\cDateStrategy::AdjustedUnderOverflow(\libdatephp\cDate $date_test, integer $direction)
+```
+    
+
 - [[cDateStrategy::AsString()]]
 ```
      public  abstract  string libdatephp\cDateStrategy::AsString()
+```
+    
+
+- [[cDateStrategy::Dump()]]
+```
+     public  mixed libdatephp\cDateStrategy::Dump(\libdatephp\cDate $obj_date_calc_from, \libdatephp\cDate $obj_date_calc_to, integer $direction)
 ```
     
 
@@ -238,19 +250,19 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategy::SetEndDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetEndDate($obj_date)
+     public  mixed libdatephp\cDateStrategy::SetEndDate(\libdatephp\cDate $obj_date)
 ```
     
 
 - [[cDateStrategy::SetLanguage()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetLanguage($language)
+     public  mixed libdatephp\cDateStrategy::SetLanguage(string $language)
 ```
     
 
 - [[cDateStrategy::SetStartDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
+     public  mixed libdatephp\cDateStrategy::SetStartDate(\libdatephp\cDate $obj_date)
 ```
     
 

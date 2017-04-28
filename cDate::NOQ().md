@@ -5,6 +5,7 @@ Method NOQ( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 NOQ() returns the quarter of the year the date belongs to. Same as Quarter( )
 
@@ -24,5 +25,10 @@ echo $dt-&gt;NOQ( );
     integer the number of he quarter
 
 
+See also
+----------
 
 
+- [[cDate::Quarter()]]
+- [[cDate::NOQ()]]
+- [[cDate::NOW()]]

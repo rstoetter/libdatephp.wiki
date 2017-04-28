@@ -5,6 +5,7 @@ Method Set( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 Set() changes the values of the period of time
 

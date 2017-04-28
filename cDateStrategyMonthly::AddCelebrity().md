@@ -5,6 +5,7 @@ Method AddCelebrity( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method AddCelebrity( ) adds $obj_date to the celebrities
 

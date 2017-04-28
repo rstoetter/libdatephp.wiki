@@ -5,6 +5,7 @@ Method GoBOY( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 GoBOY() moves the whole managed period of time to the beginning of the year (the first January ) of the
 starting date. Starting and ending date are changed and the length of the period of time will be kept.

@@ -5,6 +5,7 @@ Method SetStrategyImpossible( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDaily](libdatephp-cDateStrategyDaily)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method SetStrategyImpossible( ) controls, what to do if the algorithm encounters an impossible situation
 

@@ -60,7 +60,7 @@ all objects have one calendar with celebrities in common and each object has its
 -   [[cDateStrategyNoInterval::$m_a_holidays]]
 
 
--   static  [[cDateStrategyNoInterval::$m_debug]]
+-   [[cDateStrategyNoInterval::$m_debug]]
 
 
 
@@ -88,6 +88,13 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
+- [[cDateStrategyNoInterval::AdjustedUnderOverflow()]]
+```
+     public  mixed libdatephp\cDateStrategy::AdjustedUnderOverflow(\libdatephp\cDate $date_test, integer $direction)
+```
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+
 - [[cDateStrategyNoInterval::AsString()]]
 ```
      public  abstract  string libdatephp\cDateStrategy::AsString()
@@ -100,6 +107,13 @@ all objects have one calendar with celebrities in common and each object has its
      public  mixed libdatephp\cDateStrategyNoInterval::ContainsDate($dt)
 ```
     
+
+- [[cDateStrategyNoInterval::Dump()]]
+```
+     public  mixed libdatephp\cDateStrategy::Dump(\libdatephp\cDate $obj_date_calc_from, \libdatephp\cDate $obj_date_calc_to, integer $direction)
+```
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
 
 - [[cDateStrategyNoInterval::FillForm()]]
 ```
@@ -290,21 +304,21 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyNoInterval::SetEndDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetEndDate($obj_date)
+     public  mixed libdatephp\cDateStrategy::SetEndDate(\libdatephp\cDate $obj_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::SetLanguage()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetLanguage($language)
+     public  mixed libdatephp\cDateStrategy::SetLanguage(string $language)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategyNoInterval::SetStartDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
+     public  mixed libdatephp\cDateStrategy::SetStartDate(\libdatephp\cDate $obj_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 

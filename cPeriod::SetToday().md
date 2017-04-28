@@ -5,6 +5,7 @@ Method SetToday( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 SetToday() sets the starting and the ending date of the period of time to the actual dae
 

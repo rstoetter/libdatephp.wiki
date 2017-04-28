@@ -6,11 +6,14 @@ Method FromString( )
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
 * This is an **abstract** method
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The ABSTRACT method FromString( ) reads its specifications from the string $str
-Subclasses have to code this method before the class can be used
+Subclasses have to code this method before the class can be used.
 
+The string template can be used for serialization.
 
+The calendars for celebrities and holidays remain untouched.
 
 
 

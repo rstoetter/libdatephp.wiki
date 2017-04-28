@@ -5,6 +5,7 @@ Method SetStrategySaturday( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method SetStrategySaturday( ) controls, what to do if the algorithm encounters a saturday
 

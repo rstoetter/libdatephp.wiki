@@ -5,6 +5,7 @@ Method LOY( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 LOY( ) aka &quot;Length of year&quot; returns the number of days in the year the managed date is in
 
@@ -24,5 +25,10 @@ echo $dt-&gt;LOY( );
     integer the number of days in the year of the managed date
 
 
+See also
+----------
 
 
+- [[cDate::LOW()]]
+- [[cDate::LOM()]]
+- [[cDate::LOY()]]

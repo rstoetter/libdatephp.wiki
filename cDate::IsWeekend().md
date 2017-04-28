@@ -5,6 +5,7 @@ Method IsWeekend( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 IsWeekend() returns true, if the date is a weekend
 
@@ -24,5 +25,9 @@ if ( $dt-&gt;IsWeekend( ) ) do_someting( );
     boolean true, if the date is weekend
 
 
+See also
+----------
 
 
+- [[cDate::IsWeekday()]]
+- [[cDate::IsWeekend()]]

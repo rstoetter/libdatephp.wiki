@@ -5,6 +5,7 @@ Method PrintOn( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 PrintOn() writes the starting and the ending date to the file pointer $fptr
 

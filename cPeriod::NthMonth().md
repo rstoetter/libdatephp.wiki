@@ -5,6 +5,7 @@ Method NthMonth( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 NthMonth() returns the number of the month the ending date is calculated from the beginning of the period of time
 

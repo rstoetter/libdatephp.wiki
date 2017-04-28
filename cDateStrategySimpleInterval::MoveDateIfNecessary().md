@@ -5,6 +5,7 @@ Method MoveDateIfNecessary( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method MoveDateIfNecessary( ) moves the cDate $date, when a special situation happens.
 

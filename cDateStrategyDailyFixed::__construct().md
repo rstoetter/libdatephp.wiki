@@ -5,6 +5,7 @@ Method __construct( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The constructor of cDateStrategy
 

@@ -5,6 +5,7 @@ Method FromAnyString( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 The method FromAnyString( ) sets the internal date according to the string $str. It recognizes the input format
 ( MDY, SQL, DMY ) automatically.

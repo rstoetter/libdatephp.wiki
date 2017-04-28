@@ -1,10 +1,11 @@
 Method IsOverflow( )
 -----
 ```
- protected   boolean libdatephp\cDateStrategy::IsOverflow($dt)
+ protected   boolean libdatephp\cDateStrategy::IsOverflow(\libdatephp\cDate $dt)
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDaily](libdatephp-cDateStrategyDaily)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method IsOverflow( ) returns true, if the cDate $dt is greater than the ending date
 
@@ -13,7 +14,7 @@ The method IsOverflow( ) returns true, if the cDate $dt is greater than the endi
 
 
 #### Arguments
-* $dt **mixed** - &lt;p&gt;cDate the date, which should be checked, whether it is in the calculated period of time.&lt;/p&gt;
+* $dt **[libdatephp\cDate](libdatephp-cDate)** - &lt;p&gt;cDate the date, which should be checked, whether it is in the calculated period of time.&lt;/p&gt;
 
 
 #### Returns

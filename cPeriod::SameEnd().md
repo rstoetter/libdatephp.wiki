@@ -5,6 +5,7 @@ Method SameEnd( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 SameEnd() returns true, if $obj has the same ending date
 

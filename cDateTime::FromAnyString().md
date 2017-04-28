@@ -5,6 +5,7 @@ Method FromAnyString( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime)
+* This method is defined by [libdatephp\cDateTime](libdatephp-cDateTime)
 
 FromAnyString( ) sets the timestamp to the value represented by a string. The method decides automatically, which format the user has chosen
 

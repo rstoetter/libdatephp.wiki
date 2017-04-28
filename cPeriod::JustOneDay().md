@@ -5,6 +5,7 @@ Method JustOneDay( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 JustOneDay() returns true, if the starting and the ending date are the same
 

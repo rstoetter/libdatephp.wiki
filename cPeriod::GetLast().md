@@ -5,6 +5,7 @@ Method GetLast( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 GetLast() returns the ending date of the period of time
 

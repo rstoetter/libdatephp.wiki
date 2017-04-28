@@ -5,6 +5,7 @@ Method Skip( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 Skip() adds / subtracts $count days to / from  the managed date
 
@@ -23,5 +24,10 @@ $dt-&gt;Skip( -14 );
 
 
 
+See also
+----------
 
 
+- [[cDate::Inc()]]
+- [[cDate::Dec()]]
+- [[cDate::Skip()]]

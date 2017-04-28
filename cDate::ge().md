@@ -5,6 +5,7 @@ Method ge( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 ge() aka &quot;greater equal&quot; returns true, if the date is the same as $cmp or comes after $cmp
 
@@ -26,5 +27,12 @@ if ( $dt-&gt;ge( cDate( ) ) ) do_someting( );
     boolean returns true, if the managed date is the same as $cmp or comes after $cmp
 
 
+See also
+----------
 
 
+- [[cDate::eq()]]
+- [[cDate::le()]]
+- [[cDate::ge()]]
+- [[cDate::lt()]]
+- [[cDate::gt()]]

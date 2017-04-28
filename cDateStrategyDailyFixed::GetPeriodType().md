@@ -5,6 +5,7 @@ Method GetPeriodType( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
+* This method is defined by [libdatephp\cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
 
 The method GetPeriodType( ) returns the period of time, in which the specific day number should be set.
 

@@ -5,6 +5,7 @@ Method id2msg( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method id2msg( ) returns the correct language string for $id
 

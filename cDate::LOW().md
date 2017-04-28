@@ -5,6 +5,7 @@ Method LOW( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 LOW( ) aka &quot;Length of week&quot; returns the number of adys in a week ( seven days )
 
@@ -24,5 +25,10 @@ echo $dt-&gt;LOW( );
     integer the number of days in a week
 
 
+See also
+----------
 
 
+- [[cDate::LOW()]]
+- [[cDate::LOM()]]
+- [[cDate::LOY()]]

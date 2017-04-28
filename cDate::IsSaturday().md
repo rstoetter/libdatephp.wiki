@@ -5,6 +5,7 @@ Method IsSaturday( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 IsSaturday() returns true, if the date is a saturday
 
@@ -24,5 +25,15 @@ if ( $dt-&gt;IsSaturday( ) ) do_someting( ) ;
     boolean true, if the date is a saturday
 
 
+See also
+----------
 
 
+- [[cDate::IsSunday()]]
+- [[cDate::IsMonday()]]
+- [[cDate::IsTuesday()]]
+- [[cDate::IsWednesday()]]
+- [[cDate::IsThursday()]]
+- [[cDate::IsFriday()]]
+- [[cDate::IsSaturday()]]
+- [[cDate::DOW()]]

@@ -5,6 +5,7 @@ Method FromDMY( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 FromDMY() sets the internal day according to a DMY (day,month,year) date string
 
@@ -23,5 +24,11 @@ $dt-&gt;FromDMY( &#039;22.12.2016&#039; );
 
 
 
+See also
+----------
 
 
+- [[cDate::FromSQL()]]
+- [[cDate::FromDate()]]
+- [[cDate::FromDMY()]]
+- [[cDate::FromMDY()]]

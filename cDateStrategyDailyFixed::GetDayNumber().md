@@ -5,6 +5,7 @@ Method GetDayNumber( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
+* This method is defined by [libdatephp\cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
 
 The method GetDayNumber( ) returns the specific day in the chosen period of time
 

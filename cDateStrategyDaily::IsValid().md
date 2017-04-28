@@ -6,6 +6,7 @@ Method IsValid( )
 * Namespace : libdatephp
 * Class name: [cDateStrategyDaily](libdatephp-cDateStrategyDaily)
 * This is an **abstract** method
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The ABSTRACT method IsValid( ) returns true, if the properties are okay and the algorithm is ready to start.
 

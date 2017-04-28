@@ -5,6 +5,7 @@ Method Dec( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 Dec() increments the managed date ( sets the date to the previous day)
 
@@ -21,5 +22,10 @@ $dt-&gt;Dec( );
 
 
 
+See also
+----------
 
 
+- [[cDate::Inc()]]
+- [[cDate::Dec()]]
+- [[cDate::Skip()]]

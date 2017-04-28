@@ -5,6 +5,7 @@ Method SameStart( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 SameStart() returns true, if $obj has the same starting date
 

@@ -5,6 +5,7 @@ Method FromDate( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 FromDate() sets the internal day according to another cDate
 
@@ -23,5 +24,11 @@ $dt-&gt;FromDate( new cDate( 1, 11, 2014 ) );
 
 
 
+See also
+----------
 
 
+- [[cDate::FromSQL()]]
+- [[cDate::FromDate()]]
+- [[cDate::FromDMY()]]
+- [[cDate::FromMDY()]]

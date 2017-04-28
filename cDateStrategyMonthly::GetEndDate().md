@@ -5,6 +5,7 @@ Method GetEndDate( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method GetEndDate( ) returns the date, where the calculations are stopping or null
 

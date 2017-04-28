@@ -5,6 +5,7 @@ Method EOQ( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 EOQ() aka &quot;bottom of quarter&quot; returns the cDate value of the day which is the last day of the quarter the managed date is in
 
@@ -28,4 +29,11 @@ See also
 ----------
 
 
+- [[cDate::BOW()]]
+- [[cDate::EOW()]]
 - [[cDate::BOM()]]
+- [[cDate::EOM()]]
+- [[cDate::BOQ()]]
+- [[cDate::EOQ()]]
+- [[cDate::BOY()]]
+- [[cDate::EOY()]]

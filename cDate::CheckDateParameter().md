@@ -5,6 +5,7 @@ Method CheckDateParameter( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 The method CheckDateParameter( ) returns true, if the parameters are valid for a new cDate object
 

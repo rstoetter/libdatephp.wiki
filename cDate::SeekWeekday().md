@@ -5,6 +5,7 @@ Method SeekWeekday( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 SeekWeekday() seeks for the next searched weekday bidirectionally
 
@@ -24,5 +25,8 @@ $dt-&gt;SeekWeekday( cDate::DOW_WEDNESDAY, cDate::SEEK_BACKWARDS ) ;
 
 
 
+See also
+----------
 
 
+- [[cDate::DOW()]]

@@ -5,6 +5,7 @@ Method ForEachWeekday( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 ForEachDate() execute the function $func on each weekday in the managed period of time
 

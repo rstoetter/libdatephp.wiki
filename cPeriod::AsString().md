@@ -5,6 +5,7 @@ Method AsString( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 AsString() returns a string of the period of time in day.month.year notation.
 

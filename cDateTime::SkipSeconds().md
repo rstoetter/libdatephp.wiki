@@ -5,6 +5,7 @@ Method SkipSeconds( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime)
+* This method is defined by [libdatephp\cDateTime](libdatephp-cDateTime)
 
 SkipSeconds( ) adds $secs seconds to the timestamp
 

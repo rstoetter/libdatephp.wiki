@@ -5,6 +5,7 @@ Method IsTuesday( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 IsTuesday() returns true, if the date is a tuesday
 
@@ -24,5 +25,15 @@ if ( $dt-&gt;IsTuesday( ) ) do_someting( ) ;
     boolean true, if the date is a tuesday
 
 
+See also
+----------
 
 
+- [[cDate::IsSunday()]]
+- [[cDate::IsMonday()]]
+- [[cDate::IsTuesday()]]
+- [[cDate::IsWednesday()]]
+- [[cDate::IsThursday()]]
+- [[cDate::IsFriday()]]
+- [[cDate::IsSaturday()]]
+- [[cDate::DOW()]]

@@ -5,6 +5,7 @@ Method Hour( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime)
+* This method is defined by [libdatephp\cDateTime](libdatephp-cDateTime)
 
 Hour( ) returns the hour part of the timestamp
 

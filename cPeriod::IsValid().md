@@ -5,6 +5,7 @@ Method IsValid( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 IsValid() checks, whether the internal settings are valid
 

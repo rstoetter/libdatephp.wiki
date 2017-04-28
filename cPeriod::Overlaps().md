@@ -5,6 +5,7 @@ Method Overlaps( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 Overlaps() returns true, if $obj overlaps of the managed period of time. Overlapping means, that a part of $obj
 lies within the boundaries of the managed period of time

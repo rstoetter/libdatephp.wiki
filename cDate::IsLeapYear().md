@@ -5,6 +5,7 @@ Method IsLeapYear( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 IsLeapYear() returns true, if the date is a leap year.
 

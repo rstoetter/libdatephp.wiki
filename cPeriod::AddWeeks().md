@@ -5,6 +5,7 @@ Method AddWeeks( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 AddWeeks() adds $i weeks to the boundaries. Starting date and ending date are moved
 

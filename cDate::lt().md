@@ -5,6 +5,7 @@ Method lt( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 lt() aka &quot;less than&quot; returns true, if the date is before the date $cmp
 
@@ -26,5 +27,12 @@ if ( $dt-&gt;lt( cDate( ) ) ) do_someting( );
     boolean returns true, if the managed date comes before $cmp
 
 
+See also
+----------
 
 
+- [[cDate::eq()]]
+- [[cDate::le()]]
+- [[cDate::ge()]]
+- [[cDate::lt()]]
+- [[cDate::gt()]]

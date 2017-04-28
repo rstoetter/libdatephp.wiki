@@ -5,6 +5,7 @@ Method StartsBefore( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 StartsBefore() returns true, if $obj starts after the starting date of the internal representation
 

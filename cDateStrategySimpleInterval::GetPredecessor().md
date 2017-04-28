@@ -5,6 +5,7 @@ Method GetPredecessor( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method GetPredecessor( ) returns the previous date before $obj_date, which fits to the specifications
 

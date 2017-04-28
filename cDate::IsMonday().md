@@ -5,6 +5,7 @@ Method IsMonday( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 IsMonday() returns true, if the date is a monday
 
@@ -24,5 +25,15 @@ if ( $dt-&gt;IsMonday( ) ) do_someting( ) ;
     boolean true, if the date is a monday
 
 
+See also
+----------
 
 
+- [[cDate::IsSunday()]]
+- [[cDate::IsMonday()]]
+- [[cDate::IsTuesday()]]
+- [[cDate::IsWednesday()]]
+- [[cDate::IsThursday()]]
+- [[cDate::IsFriday()]]
+- [[cDate::IsSaturday()]]
+- [[cDate::DOW()]]

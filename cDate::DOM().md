@@ -5,6 +5,7 @@ Method DOM( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 DOM() aka &quot;Day Of Month&quot; returns the day number of the date in the month
 
@@ -24,5 +25,11 @@ echo $dt-&gt;DOM( );
     integer the number of he day in the month
 
 
+See also
+----------
 
 
+- [[cDate::DOQ()]]
+- [[cDate::DOW()]]
+- [[cDate::DOM()]]
+- [[cDate::DOY()]]

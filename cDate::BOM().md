@@ -5,6 +5,7 @@ Method BOM( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 BOM() aka &quot;bottom of month&quot; returns the cDate value of the day which is the first day ( 1 st ) of the month the managed date is in
 
@@ -28,4 +29,11 @@ See also
 ----------
 
 
+- [[cDate::BOW()]]
+- [[cDate::EOW()]]
 - [[cDate::BOM()]]
+- [[cDate::EOM()]]
+- [[cDate::BOQ()]]
+- [[cDate::EOQ()]]
+- [[cDate::BOY()]]
+- [[cDate::EOY()]]

@@ -5,6 +5,7 @@ Method NthDay( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 NthDay() returns the number of the day the ending date is calculated from the beginning of the period of time
 

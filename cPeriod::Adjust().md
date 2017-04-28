@@ -5,6 +5,7 @@ Method Adjust( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 Adjust() sets the boundaries of $p
 

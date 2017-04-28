@@ -5,6 +5,7 @@ Method Contains( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 Contains() returns true, if $obj is part of the managed period of time
 

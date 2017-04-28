@@ -5,6 +5,7 @@ Method AddMonths( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 AddMonths() adds $i months to the boundaries. Starting date and ending date are moved
 

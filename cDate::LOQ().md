@@ -5,6 +5,7 @@ Method LOQ( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 LOQ( ) aka &quot;Length of quarter&quot; returns the number of days in the quarter the managed date is in
 
@@ -24,5 +25,10 @@ echo $dt-&gt;LOQ( );
     integer the number of days in the quarter of the managed date
 
 
+See also
+----------
 
 
+- [[cDate::LOW()]]
+- [[cDate::LOM()]]
+- [[cDate::LOY()]]

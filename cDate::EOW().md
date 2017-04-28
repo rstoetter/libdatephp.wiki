@@ -5,6 +5,7 @@ Method EOW( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 EOW() aka &quot;end of week&quot; returns the cDate value of the day which is the last day ( saturday ) of the week the managed date is in
 
@@ -28,4 +29,11 @@ See also
 ----------
 
 
+- [[cDate::BOW()]]
+- [[cDate::EOW()]]
 - [[cDate::BOM()]]
+- [[cDate::EOM()]]
+- [[cDate::BOQ()]]
+- [[cDate::EOQ()]]
+- [[cDate::BOY()]]
+- [[cDate::EOY()]]

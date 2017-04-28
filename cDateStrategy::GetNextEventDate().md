@@ -5,6 +5,7 @@ Method GetNextEventDate( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategy](libdatephp-cDateStrategy)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method GetNextEventDate( ) returns a cDate, if
 

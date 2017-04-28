@@ -5,6 +5,7 @@ Method GetStrategyHoliday( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method GetStrategyHoliday( ) returns, what to do, if the algorithm encounters a holiday
 

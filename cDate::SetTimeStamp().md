@@ -5,6 +5,7 @@ Method SetTimeStamp( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 SetTimeStamp() sets the date according to a timestamp
 
@@ -23,5 +24,11 @@ $dt-&gt;SetTimeStamp( 116666 );
 
 
 
+See also
+----------
 
 
+- [[cDate::SetYear()]]
+- [[cDate::SetMonth()]]
+- [[cDate::SetDay()]]
+- [[cDate::SetTimeStamp()]]

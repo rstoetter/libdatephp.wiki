@@ -5,6 +5,7 @@ Method Month( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 Month() returns the month part of the date without leading zeroes
 
@@ -24,5 +25,13 @@ echo $dt-&gt;Month(  );
     integer the month without leading zeroes
 
 
+See also
+----------
 
 
+- [[cDate::Month0()]]
+- [[cDate::Month()]]
+- [[cDate::Day0()]]
+- [[cDate::Day()]]
+- [[cDate::Year()]]
+- [[cDate::TimeStamp()]]

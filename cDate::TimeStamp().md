@@ -5,6 +5,7 @@ Method TimeStamp( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 TimeStamp() returns the timestamp of the date - same as AsTimeStamp( )
 
@@ -24,5 +25,13 @@ echo $dt-&gt;TimeStamp(  );
     integer the timestamp
 
 
+See also
+----------
 
 
+- [[cDate::Month0()]]
+- [[cDate::Month()]]
+- [[cDate::Day0()]]
+- [[cDate::Day()]]
+- [[cDate::Year()]]
+- [[cDate::TimeStamp()]]

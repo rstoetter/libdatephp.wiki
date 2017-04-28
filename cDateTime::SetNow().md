@@ -5,6 +5,7 @@ Method SetNow( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime)
+* This method is defined by [libdatephp\cDateTime](libdatephp-cDateTime)
 
 sets the timestamp to the actual point of time.
 

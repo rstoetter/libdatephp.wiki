@@ -5,6 +5,7 @@ Method SetDayNumber( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
+* This method is defined by [libdatephp\cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
 
 The method SetDayNumber( ) sets the specific day in the chosen period of time
 

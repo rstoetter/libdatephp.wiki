@@ -5,6 +5,7 @@ Method SetMonth( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 SetMonth() sets the month part of the date
 
@@ -23,5 +24,11 @@ $dt-&gt;SetMonth( 11 );
 
 
 
+See also
+----------
 
 
+- [[cDate::SetYear()]]
+- [[cDate::SetMonth()]]
+- [[cDate::SetDay()]]
+- [[cDate::SetTimeStamp()]]

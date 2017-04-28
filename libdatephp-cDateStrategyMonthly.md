@@ -8,7 +8,9 @@ libdatephp\\cDateStrategyMonthly
 
 
 
-cDateStrategy is an ABSTRACT base class and a framework for derived classes which calculate recurring events.
+The class cDateStrategyMonthly calculates recurring monthly events. It is specialized to find one or some events
+in the months, which are examined. Certain events in certain months. For example it can solve the problem to find
+matching events for the fith and seventh day of a month in the months april and december.
 
 There are several child classes for specialized tasks:
 
@@ -60,7 +62,7 @@ all objects have one calendar with celebrities in common and each object has its
 -   [[cDateStrategyMonthly::$m_a_holidays]]
 
 
--   static  [[cDateStrategyMonthly::$m_debug]]
+-   [[cDateStrategyMonthly::$m_debug]]
 
 
 
@@ -82,6 +84,25 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
+- [[cDateStrategyMonthly::AddMonth()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthly::AddMonth(integer $n)
+```
+    
+
+- [[cDateStrategyMonthly::AddMonthDay()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthly::AddMonthDay(integer $n)
+```
+    
+
+- [[cDateStrategyMonthly::AdjustedUnderOverflow()]]
+```
+     public  mixed libdatephp\cDateStrategy::AdjustedUnderOverflow(\libdatephp\cDate $date_test, integer $direction)
+```
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+
 - [[cDateStrategyMonthly::AsString()]]
 ```
      public  abstract  string libdatephp\cDateStrategy::AsString()
@@ -92,6 +113,25 @@ all objects have one calendar with celebrities in common and each object has its
 - [[cDateStrategyMonthly::CalculateExceptions()]]
 ```
      public  mixed libdatephp\cDateStrategyMonthly::CalculateExceptions($year)
+```
+    
+
+- [[cDateStrategyMonthly::Dump()]]
+```
+     public  mixed libdatephp\cDateStrategy::Dump(\libdatephp\cDate $obj_date_calc_from, \libdatephp\cDate $obj_date_calc_to, integer $direction)
+```
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+
+- [[cDateStrategyMonthly::ExistsMonth()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthly::ExistsMonth(integer $n)
+```
+    
+
+- [[cDateStrategyMonthly::ExistsMonthDay()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthly::ExistsMonthDay(integer $n)
 ```
     
 
@@ -144,12 +184,42 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
+- [[cDateStrategyMonthly::GetFullMonthArray()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthly::GetFullMonthArray(array $ary)
+```
+    
+
+- [[cDateStrategyMonthly::GetFullMonthDayArray()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthly::GetFullMonthDayArray(array $ary)
+```
+    
+
+- [[cDateStrategyMonthly::GetMonthArray()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthly::GetMonthArray(array $ary)
+```
+    
+
+- [[cDateStrategyMonthly::GetMonthDayArray()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthly::GetMonthDayArray(array $ary)
+```
+    
+
 - [[cDateStrategyMonthly::GetNextEventDate()]]
 ```
      public  \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate($obj_date_start, $is_first_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
+
+- [[cDateStrategyMonthly::GetNextEventSlot()]]
+```
+     public  \libdatephp\cDate libdatephp\cDateStrategyMonthly::GetNextEventSlot(\libdatephp\cDate $obj_date, integer $direction)
+```
+    
 
 - [[cDateStrategyMonthly::GetPredecessor()]]
 ```
@@ -249,6 +319,18 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
+- [[cDateStrategyMonthly::RemoveMonth()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthly::RemoveMonth(integer $n)
+```
+    
+
+- [[cDateStrategyMonthly::RemoveMonthDay()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthly::RemoveMonthDay(integer $n)
+```
+    
+
 - [[cDateStrategyMonthly::Reset()]]
 ```
      public  mixed libdatephp\cDateStrategy::Reset()
@@ -270,281 +352,35 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategyMonthly::SetApr()]]
+- [[cDateStrategyMonthly::ResetMonthDays()]]
 ```
-     public  mixed libdatephp\cDateStrategyMonthly::SetApr($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetAug()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetAug($set)
+     public  mixed libdatephp\cDateStrategyMonthly::ResetMonthDays()
 ```
     
 
-- [[cDateStrategyMonthly::SetDay01()]]
+- [[cDateStrategyMonthly::ResetMonths()]]
 ```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay01($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay02()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay02($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay03()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay03($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay04()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay04($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay05()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay05($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay06()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay06($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay07()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay07($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay08()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay08($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay09()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay09($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay10()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay10($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay11()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay11($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay12()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay12($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay13()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay13($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay14()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay14($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay15()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay15($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay16()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay16($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay17()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay17($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay18()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay18($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay19()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay19($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay20()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay20($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay21()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay21($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay22()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay22($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay23()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay23($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay24()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay24($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay25()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay25($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay26()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay26($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay27()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay27($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay28()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay28($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay29()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay29($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay30()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay30($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDay31()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDay31($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetDec()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetDec($set)
+     public  mixed libdatephp\cDateStrategyMonthly::ResetMonths()
 ```
     
 
 - [[cDateStrategyMonthly::SetEndDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetEndDate($obj_date)
+     public  mixed libdatephp\cDateStrategy::SetEndDate(\libdatephp\cDate $obj_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-
-- [[cDateStrategyMonthly::SetFeb()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetFeb($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetJan()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetJan($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetJul()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetJul($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetJun()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetJun($set)
-```
-    
 
 - [[cDateStrategyMonthly::SetLanguage()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetLanguage($language)
+     public  mixed libdatephp\cDateStrategy::SetLanguage(string $language)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategyMonthly::SetMar()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetMar($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetMay()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetMay($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetNov()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetNov($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetOct()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetOct($set)
-```
-    
-
-- [[cDateStrategyMonthly::SetSep()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::SetSep($set)
-```
-    
-
 - [[cDateStrategyMonthly::SetStartDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStartDate($obj_date)
+     public  mixed libdatephp\cDateStrategy::SetStartDate(\libdatephp\cDate $obj_date)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
@@ -590,9 +426,3 @@ all objects have one calendar with celebrities in common and each object has its
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-
-- [[cDateStrategyMonthly::cDateStrategyMonthly()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthly::cDateStrategyMonthly($str)
-```
-    

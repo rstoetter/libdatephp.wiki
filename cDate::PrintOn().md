@@ -5,6 +5,7 @@ Method PrintOn( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 PrintOn( ) prints the managed date to a file handle - serializing
 
@@ -25,5 +26,9 @@ $dt-&gt;PrintOn( $fh );
 
 
 
+See also
+----------
 
 
+- [[cDate::PrintOn()]]
+- [[cDate::ScanFrom()]]

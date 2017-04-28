@@ -5,6 +5,7 @@ Method gt( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 gt() aka &quot;greater than&quot; returns true, if the date is after $cmp
 
@@ -26,5 +27,12 @@ if ( $dt-&gt;gt( cDate( ) ) ) do_someting( );
     boolean returns true, if the managed date comes after $cmp
 
 
+See also
+----------
 
 
+- [[cDate::eq()]]
+- [[cDate::le()]]
+- [[cDate::ge()]]
+- [[cDate::lt()]]
+- [[cDate::gt()]]

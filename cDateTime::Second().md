@@ -5,6 +5,7 @@ Method Second( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime)
+* This method is defined by [libdatephp\cDateTime](libdatephp-cDateTime)
 
 Second( ) returns the seconds part of the timestamp
 

@@ -5,6 +5,7 @@ Method GetN( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 GetN() returns the n-th day of the managed period of time
 

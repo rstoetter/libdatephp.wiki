@@ -5,6 +5,7 @@ Method AsMDY( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime)
+* This method is defined by [libdatephp\cDateTime](libdatephp-cDateTime)
 
 AsMDY( ) returns the timestamp as a string in month/day/year notation
 

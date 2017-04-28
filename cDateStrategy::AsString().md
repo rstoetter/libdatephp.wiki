@@ -6,9 +6,12 @@ Method AsString( )
 * Namespace : libdatephp
 * Class name: [cDateStrategy](libdatephp-cDateStrategy)
 * This is an **abstract** method
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The ABSTRACT method AsString( ) returns its specifications as a string
-Subclasses have to code this method before the class can be used
+Subclasses have to code this method before the class can be used. The szting
+template normally is made by AsString( ) and the template can be used for
+serialization
 
 
 

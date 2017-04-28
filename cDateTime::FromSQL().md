@@ -5,6 +5,7 @@ Method FromSQL( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateTime](libdatephp-cDateTime)
+* This method is defined by [libdatephp\cDateTime](libdatephp-cDateTime)
 
 FromSQL( ) sets the timestamp to the value represented by a string in SQL notation (year-month-day)
 

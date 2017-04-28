@@ -5,6 +5,7 @@ Method IsEventDate( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method IsEventDate( ) returns true, if the date $obj_date is a date which corresponds to the specifications
 

@@ -5,6 +5,7 @@ Method ScanFrom( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 SanPrintOn() reads the starting and the ending date from the file pointer $fptr
 

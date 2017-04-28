@@ -5,6 +5,7 @@ Method GetStrategySaturday( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 The method GetStrategySaturday( ) returns, what to do, if the algorithm encounters a saturday
 

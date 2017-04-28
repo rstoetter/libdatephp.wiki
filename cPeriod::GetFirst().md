@@ -5,6 +5,7 @@ Method GetFirst( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 GetFirst() returns the starting date of the period of time
 

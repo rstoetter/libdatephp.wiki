@@ -5,6 +5,7 @@ Method qsort_partition( )
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval)
+* This method is defined by [libdatephp\cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval)
 
 
 

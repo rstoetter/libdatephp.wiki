@@ -5,6 +5,7 @@ Method GoEOY( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 GoEOY()  aka &quot;Go to end of year&quot; sets the date to the end ( December 31nd ) of the year of the managed date
 
@@ -21,5 +22,15 @@ $dt-&gt;GoEOY( );
 
 
 
+See also
+----------
 
 
+- [[cDate::GoBOM()]]
+- [[cDate::GoBOQ()]]
+- [[cDate::GoBOW()]]
+- [[cDate::GoBOY()]]
+- [[cDate::GoEOM()]]
+- [[cDate::GoEOQ()]]
+- [[cDate::GoEOW()]]
+- [[cDate::GoEOY()]]

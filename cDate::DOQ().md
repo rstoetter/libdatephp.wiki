@@ -5,6 +5,7 @@ Method DOQ( )
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)
+* This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 DOQ() aka &quot;Day Of Quarter&quot; returns the day number of the date in the quarter
 
@@ -24,5 +25,11 @@ echo $dt-&gt;DOQ( );
     integer the number of he day in the quarter
 
 
+See also
+----------
 
 
+- [[cDate::DOQ()]]
+- [[cDate::DOW()]]
+- [[cDate::DOM()]]
+- [[cDate::DOY()]]

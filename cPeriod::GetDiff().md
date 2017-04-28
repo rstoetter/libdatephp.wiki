@@ -5,6 +5,7 @@ Method GetDiff( )
 ```
 * Namespace : libdatephp
 * Class name: [cPeriod](libdatephp-cPeriod)
+* This method is defined by [libdatephp\cPeriod](libdatephp-cPeriod)
 
 GetDiff() returns the difference between the starting and the ending date
 The function returns 0, if both dates have the same date
