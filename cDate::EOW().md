@@ -29,11 +29,11 @@ See also
 ----------
 
 
-- [[cDate::BOW()]]
-- [[cDate::EOW()]]
 - [[cDate::BOM()]]
-- [[cDate::EOM()]]
 - [[cDate::BOQ()]]
-- [[cDate::EOQ()]]
+- [[cDate::BOW()]]
 - [[cDate::BOY()]]
+- [[cDate::EOM()]]
+- [[cDate::EOQ()]]
+- [[cDate::EOW()]]
 - [[cDate::EOY()]]

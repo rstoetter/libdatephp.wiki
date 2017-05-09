@@ -1,0 +1,20 @@
+Method ResetWeekNumbers( )
+-----
+```
+ public   mixed libdatephp\cDateStrategyMonthlyFixedParams::ResetWeekNumbers()
+```
+* Namespace : libdatephp
+* Class name: [cDateStrategyMonthlyFixedParams](libdatephp-cDateStrategyMonthlyFixedParams)
+* This method is defined by [libdatephp\cDateStrategyMonthlyFixedParams](libdatephp-cDateStrategyMonthlyFixedParams)
+
+
+
+
+
+
+
+
+
+
+
+

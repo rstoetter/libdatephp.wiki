@@ -11,11 +11,13 @@ C_Month_Short_EN() returns the English short string representation of the name o
 
 Example:
 
-use libdatephp;
-
-$dt = new cDate( 11, 23, 2016 );
-
-echo $dt-&gt;C_Month_Short_EN( );
+```
+$dt = new \libdatephp\cDate( 1, 1, 2017 );
+for ( $i = 0; $i &lt; 12; $i++ ) {
+     echo &quot;\n the month &quot; . $dt-&gt;C_Month_Short_EN( ) . &#039; of the year &#039; . $dt-&gt;Year( ) . &#039; has &#039; . $dt-&gt;WeeksOfMonth( ) . &#039; weeks&#039;;
+     $dt-&gt;AddMonths( );
+}
+```      *
 
 
 
@@ -29,11 +31,11 @@ See also
 ----------
 
 
-- [[cDate::C_Weekday_Short_DE()]]
-- [[cDate::C_Weekday_Long_DE()]]
 - [[cDate::C_Month_Long_DE()]]
-- [[cDate::C_Month_Short_DE()]]
-- [[cDate::C_Weekday_Short_EN()]]
-- [[cDate::C_Weekday_Long_EN()]]
 - [[cDate::C_Month_Long_EN()]]
+- [[cDate::C_Month_Short_DE()]]
 - [[cDate::C_Month_Short_EN()]]
+- [[cDate::C_Weekday_Long_DE()]]
+- [[cDate::C_Weekday_Long_EN()]]
+- [[cDate::C_Weekday_Short_DE()]]
+- [[cDate::C_Weekday_Short_EN()]]

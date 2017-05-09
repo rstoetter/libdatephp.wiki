@@ -29,11 +29,11 @@ See also
 ----------
 
 
-- [[cDate::IsSunday()]]
+- [[cDate::DOW()]]
+- [[cDate::IsFriday()]]
 - [[cDate::IsMonday()]]
+- [[cDate::IsSaturday()]]
+- [[cDate::IsSunday()]]
+- [[cDate::IsThursday()]]
 - [[cDate::IsTuesday()]]
 - [[cDate::IsWednesday()]]
-- [[cDate::IsThursday()]]
-- [[cDate::IsFriday()]]
-- [[cDate::IsSaturday()]]
-- [[cDate::DOW()]]

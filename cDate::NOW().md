@@ -7,7 +7,7 @@ Method NOW( )
 * Class name: [cDate](libdatephp-cDate)
 * This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
-NOW() returns the Nuber of the week in the year the date belongs to. Same as WOY()
+NOW() returns the ISO number of the week in the year the date belongs to. Same as WOY()
 
 Example:
 
@@ -22,15 +22,15 @@ echo $dt-&gt;NOW( );
 
 
 #### Returns
-    integer the number of he week
+    integer the number of he week in the year
 
 
 See also
 ----------
 
 
-- [[cDate::Quarter()]]
 - [[cDate::NOQ()]]
 - [[cDate::NOW()]]
-- [[cDate::WOY()]]
+- [[cDate::Quarter()]]
 - [[cDate::WOM()]]
+- [[cDate::WOY()]]

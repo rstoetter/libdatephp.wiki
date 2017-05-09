@@ -10,12 +10,16 @@ Method IsLeapYear( )
 IsLeapYear() returns true, if the date is a leap year.
 
 Example:
+```
+$dt = new \libdatephp\cDate( 1, 1, 2014 );
+     for ( $i = 0; $i &lt; 50; $i++ ) {
+	if ( $dt-&gt;IsLeapYear( ) ) {
+	    echo &quot;\n &quot; . $dt-&gt;Year( ) . &#039; is a leapyear&#039;;
+	}
+	$dt-&gt;AddYears( );
 
-use libdatephp;
-
-$dt = new cDate( 11, 23, 2016 );
-
-if ( $dt-&gt;IsLeapYear( ) ) do_someting( );
+     }
+```
 
 
 

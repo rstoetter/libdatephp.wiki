@@ -24,9 +24,9 @@ There are several child classes for specialized tasks:
 abstract methods are:
 
 - IsValid( )
-- GetFollower( )
 - GetFirstDate( )
 - FromString( )
+- GetNextEventSlot( )
 
 all objects have one calendar with celebrities in common and each object has its own calendar with holidays
 
@@ -147,7 +147,7 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategySimpleInterval::GetFollower()]]
 ```
-     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_next, integer $direction)
+     public  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $date, \libdatephp\cDate $dt_next, integer $direction)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
@@ -155,6 +155,13 @@ all objects have one calendar with celebrities in common and each object has its
 - [[cDateStrategySimpleInterval::GetNextEventDate()]]
 ```
      public  \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate($obj_date_start, $is_first_date)
+```
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+
+- [[cDateStrategySimpleInterval::GetNextEventSlot()]]
+```
+     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetNextEventSlot(\libdatephp\cDate $obj_date, integer $direction)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 

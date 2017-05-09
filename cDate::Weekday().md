@@ -9,6 +9,8 @@ Method Weekday( )
 
 Weekday() returns the weekday of the date Is the same eas DOW( )
 
+The zero-based representation of the weekday will be returned (DOW_SUNDAY = 0 .. DOW_SATURDAY = 6).
+
 Example:
 
 use libdatephp;
@@ -29,5 +31,5 @@ See also
 ----------
 
 
-- [[cDate::Weekday()]]
 - [[cDate::DOW()]]
+- [[cDate::Weekday()]]

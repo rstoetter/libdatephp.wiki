@@ -8,7 +8,9 @@ libdatephp\\cDateStrategyMonthlyFixed
 
 
 
-cDateStrategy is an ABSTRACT base class and a framework for derived classes which calculate recurring events.
+The class cDateStrategyMonthlyFixed calculates recurring monthly events based on weeknumber(s) or day(s) of week base. It is specialized to find one or some events
+in the weeks, which are part of a certain week number or when the date falls onto a special day number . Certain events in certain weeks. For example it can solve
+the problem to find matching events for the second thursday and friday in a month.
 
 There are several child classes for specialized tasks:
 
@@ -24,9 +26,9 @@ There are several child classes for specialized tasks:
 abstract methods are:
 
 - IsValid( )
-- GetFollower( )
 - GetFirstDate( )
 - FromString( )
+- GetNextEventSlot( )
 
 all objects have one calendar with celebrities in common and each object has its own calendar with holidays
 
@@ -82,6 +84,18 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
+- [[cDateStrategyMonthlyFixed::AddWeek()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::AddWeek(integer $n)
+```
+    
+
+- [[cDateStrategyMonthlyFixed::AddWeekDay()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::AddWeekDay(integer $n)
+```
+    
+
 - [[cDateStrategyMonthlyFixed::AdjustedUnderOverflow()]]
 ```
      public  mixed libdatephp\cDateStrategy::AdjustedUnderOverflow(\libdatephp\cDate $date_test, integer $direction)
@@ -102,6 +116,18 @@ all objects have one calendar with celebrities in common and each object has its
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
+
+- [[cDateStrategyMonthlyFixed::ExistsWeek()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::ExistsWeek(integer $n)
+```
+    
+
+- [[cDateStrategyMonthlyFixed::ExistsWeekDay()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::ExistsWeekDay(integer $n)
+```
+    
 
 - [[cDateStrategyMonthlyFixed::FillForm()]]
 ```
@@ -147,26 +173,26 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyMonthlyFixed::GetFollower()]]
 ```
-     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_next, integer $direction)
+     public  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $date, \libdatephp\cDate $dt_next, integer $direction)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategyMonthlyFixed::GetFriday()]]
+- [[cDateStrategyMonthlyFixed::GetFullWeekArray()]]
 ```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetFriday()
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetFullWeekArray(array $ary)
+```
+    
+
+- [[cDateStrategyMonthlyFixed::GetFullWeekDayArray()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetFullWeekDayArray(array $ary)
 ```
     
 
 - [[cDateStrategyMonthlyFixed::GetLatestDayNumber()]]
 ```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetLatestDayNumber()
-```
-    
-
-- [[cDateStrategyMonthlyFixed::GetMonday()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetMonday()
+     public  integer libdatephp\cDateStrategyMonthlyFixed::GetLatestDayNumber()
 ```
     
 
@@ -177,41 +203,12 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategyMonthlyFixed::GetOnFifth()]]
+- [[cDateStrategyMonthlyFixed::GetNextEventSlot()]]
 ```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetOnFifth()
+     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetNextEventSlot(\libdatephp\cDate $obj_date, integer $direction)
 ```
-    
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-- [[cDateStrategyMonthlyFixed::GetOnFirst()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetOnFirst()
-```
-    
-
-- [[cDateStrategyMonthlyFixed::GetOnFourth()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetOnFourth()
-```
-    
-
-- [[cDateStrategyMonthlyFixed::GetOnLast()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetOnLast()
-```
-    
-
-- [[cDateStrategyMonthlyFixed::GetOnSecond()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetOnSecond()
-```
-    
-
-- [[cDateStrategyMonthlyFixed::GetOnThird()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetOnThird()
-```
-    
 
 - [[cDateStrategyMonthlyFixed::GetPredecessor()]]
 ```
@@ -219,12 +216,6 @@ all objects have one calendar with celebrities in common and each object has its
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-
-- [[cDateStrategyMonthlyFixed::GetSaturday()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetSaturday()
-```
-    
 
 - [[cDateStrategyMonthlyFixed::GetStartDate()]]
 ```
@@ -268,27 +259,15 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategyMonthlyFixed::GetSunday()]]
+- [[cDateStrategyMonthlyFixed::GetWeekArray()]]
 ```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetSunday()
-```
-    
-
-- [[cDateStrategyMonthlyFixed::GetThursday()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetThursday()
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetWeekArray(array $ary)
 ```
     
 
-- [[cDateStrategyMonthlyFixed::GetTuesday()]]
+- [[cDateStrategyMonthlyFixed::GetWeekDayArray()]]
 ```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetTuesday()
-```
-    
-
-- [[cDateStrategyMonthlyFixed::GetWednesday()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetWednesday()
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::GetWeekDayArray(array $ary)
 ```
     
 
@@ -341,6 +320,30 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
+- [[cDateStrategyMonthlyFixed::OnAnyWeek()]]
+```
+     public  boolean libdatephp\cDateStrategyMonthlyFixed::OnAnyWeek()
+```
+    
+
+- [[cDateStrategyMonthlyFixed::OnLastWeek()]]
+```
+     public  boolean libdatephp\cDateStrategyMonthlyFixed::OnLastWeek()
+```
+    
+
+- [[cDateStrategyMonthlyFixed::RemoveWeek()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::RemoveWeek(integer $n)
+```
+    
+
+- [[cDateStrategyMonthlyFixed::RemoveWeekDay()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::RemoveWeekDay(integer $n)
+```
+    
+
 - [[cDateStrategyMonthlyFixed::Reset()]]
 ```
      public  mixed libdatephp\cDateStrategy::Reset()
@@ -362,15 +365,21 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
+- [[cDateStrategyMonthlyFixed::ResetWeekDays()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::ResetWeekDays()
+```
+    
+
 - [[cDateStrategyMonthlyFixed::ResetWeekNumbers()]]
 ```
      public  mixed libdatephp\cDateStrategyMonthlyFixed::ResetWeekNumbers()
 ```
     
 
-- [[cDateStrategyMonthlyFixed::ResetWeekdays()]]
+- [[cDateStrategyMonthlyFixed::ResetWeeks()]]
 ```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::ResetWeekdays()
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::ResetWeeks()
 ```
     
 
@@ -381,12 +390,6 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategyMonthlyFixed::SetFriday()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetFriday($set)
-```
-    
-
 - [[cDateStrategyMonthlyFixed::SetLanguage()]]
 ```
      public  mixed libdatephp\cDateStrategy::SetLanguage(string $language)
@@ -394,51 +397,15 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategyMonthlyFixed::SetMonday()]]
+- [[cDateStrategyMonthlyFixed::SetOnAnyWeek()]]
 ```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetMonday($set)
-```
-    
-
-- [[cDateStrategyMonthlyFixed::SetOnFifth()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetOnFifth($set)
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetOnAnyWeek(boolean $allow)
 ```
     
 
-- [[cDateStrategyMonthlyFixed::SetOnFirst()]]
+- [[cDateStrategyMonthlyFixed::SetOnLastWeek()]]
 ```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetOnFirst($set)
-```
-    
-
-- [[cDateStrategyMonthlyFixed::SetOnFourth()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetOnFourth($set)
-```
-    
-
-- [[cDateStrategyMonthlyFixed::SetOnLast()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetOnLast($set)
-```
-    
-
-- [[cDateStrategyMonthlyFixed::SetOnSecond()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetOnSecond($set)
-```
-    
-
-- [[cDateStrategyMonthlyFixed::SetOnThird()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetOnThird($set)
-```
-    
-
-- [[cDateStrategyMonthlyFixed::SetSaturday()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetSaturday($set)
+     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetOnLastWeek(boolean $allow)
 ```
     
 
@@ -484,39 +451,9 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategyMonthlyFixed::SetSunday()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetSunday($set)
-```
-    
-
-- [[cDateStrategyMonthlyFixed::SetThursday()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetThursday($set)
-```
-    
-
-- [[cDateStrategyMonthlyFixed::SetTuesday()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetTuesday($set)
-```
-    
-
-- [[cDateStrategyMonthlyFixed::SetWednesday()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::SetWednesday($set)
-```
-    
-
 - [[cDateStrategyMonthlyFixed::__construct()]]
 ```
      public  \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct($start_date, $end_date, $language, $directionOnSaturday, $directionOnSunday, $directionOnCelebrity, $directionOnHoliday, $directionOnImpossible)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-
-- [[cDateStrategyMonthlyFixed::cDateStrategyMonthlyFixed()]]
-```
-     public  mixed libdatephp\cDateStrategyMonthlyFixed::cDateStrategyMonthlyFixed($str)
-```
-    

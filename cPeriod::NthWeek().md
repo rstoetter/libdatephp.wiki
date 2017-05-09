@@ -29,7 +29,7 @@ See also
 ----------
 
 
-- [[cPeriod::NthQuarter()]]
-- [[cPeriod::NthMonth()]]
-- [[cPeriod::NthYear()]]
 - [[cPeriod::NthDay()]]
+- [[cPeriod::NthMonth()]]
+- [[cPeriod::NthQuarter()]]
+- [[cPeriod::NthYear()]]

@@ -29,6 +29,6 @@ See also
 ----------
 
 
-- [[cDate::LOW()]]
 - [[cDate::LOM()]]
+- [[cDate::LOW()]]
 - [[cDate::LOY()]]

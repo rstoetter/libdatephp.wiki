@@ -7,7 +7,7 @@ Method DOY( )
 * Class name: [cDate](libdatephp-cDate)
 * This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
-DOY() aka &quot;Day Of Year&quot; returns the day number of the date in the year
+DOY() aka &quot;Day Of Year&quot; returns the one-based day number of the date in the year
 
 Example:
 
@@ -29,7 +29,7 @@ See also
 ----------
 
 
+- [[cDate::DOM()]]
 - [[cDate::DOQ()]]
 - [[cDate::DOW()]]
-- [[cDate::DOM()]]
 - [[cDate::DOY()]]

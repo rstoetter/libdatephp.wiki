@@ -7,15 +7,17 @@ Method WOM( )
 * Class name: [cDate](libdatephp-cDate)
 * This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
-WOM() returns the Nuber of the week in the month the date belongs to.
+WOM() returns the one-based number of the week in the month the date belongs to.
 
 Example:
 
-use libdatephp;
-
-$dt = new cDate( 11, 23, 2016 );
-
-echo $dt-&gt;WOM( );
+```
+$dt = new \libdatephp\cDate( 1, 1, 2017 );
+assert( $dt-&gt;WOM( ) == 1 );
+echo &quot;\n wom = &quot; . $dt-&gt;WOM();
+$dt-&gt;GoWOM( 5 );
+assert( $dt-&gt;WOM( ) == 5 );
+```
 
 
 
@@ -29,8 +31,9 @@ See also
 ----------
 
 
-- [[cDate::Quarter()]]
 - [[cDate::NOQ()]]
 - [[cDate::NOW()]]
-- [[cDate::WOY()]]
+- [[cDate::Quarter()]]
 - [[cDate::WOM()]]
+- [[cDate::WOQ()]]
+- [[cDate::WOY()]]

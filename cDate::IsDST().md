@@ -29,5 +29,5 @@ See also
 ----------
 
 
-- [[cDate::IsSommerzeit()]]
 - [[cDate::IsDST()]]
+- [[cDate::IsSommerzeit()]]

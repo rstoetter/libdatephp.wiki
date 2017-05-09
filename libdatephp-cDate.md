@@ -7,7 +7,7 @@ libdatephp\\cDate
 
 
 
-Objects of the class cDate represent single dates
+Objects of the class cDate represent single dates in Gregoria calendar style
 
 
 
@@ -31,12 +31,23 @@ Objects of the class cDate represent single dates
 
 - [[cDate::DOW_WEDNESDAY]] 
 
-- [[cDate::SEEK_BACKWARD]] 
+- [[cDate::SEEK_BACKWARDS]] 
 
 - [[cDate::SEEK_FORWARD]] 
 
 
+## properties of class cDate
+----------
 
+
+
+-   static  [[cDate::$m_month_days]]
+
+
+-   static  [[cDate::$m_month_days_leap]]
+
+
+-   [[cDate::$version]]
 
 
 
@@ -212,9 +223,9 @@ Objects of the class cDate represent single dates
 ```
     
 
-- [[cDate::CheckDateParameter()]]
+- [[cDate::CheckDate()]]
 ```
-     public  mixed libdatephp\cDate::CheckDateParameter(integer $month, integer $day, integer $year)
+     public  mixed libdatephp\cDate::CheckDate(integer $month, integer $day, integer $year)
 ```
     
 
@@ -446,6 +457,18 @@ Objects of the class cDate represent single dates
 ```
     
 
+- [[cDate::IsCurrentMonth()]]
+```
+     public  boolean libdatephp\cDate::IsCurrentMonth()
+```
+    
+
+- [[cDate::IsCurrentYear()]]
+```
+     public  boolean libdatephp\cDate::IsCurrentYear()
+```
+    
+
 - [[cDate::IsDST()]]
 ```
      public  boolean libdatephp\cDate::IsDST()
@@ -458,6 +481,12 @@ Objects of the class cDate represent single dates
 ```
     
 
+- [[cDate::IsFuture()]]
+```
+     public  boolean libdatephp\cDate::IsFuture()
+```
+    
+
 - [[cDate::IsLeapYear()]]
 ```
      public  boolean libdatephp\cDate::IsLeapYear()
@@ -467,6 +496,12 @@ Objects of the class cDate represent single dates
 - [[cDate::IsMonday()]]
 ```
      public  boolean libdatephp\cDate::IsMonday()
+```
+    
+
+- [[cDate::IsPast()]]
+```
+     public  boolean libdatephp\cDate::IsPast()
 ```
     
 
@@ -494,6 +529,18 @@ Objects of the class cDate represent single dates
 ```
     
 
+- [[cDate::IsToday()]]
+```
+     public  boolean libdatephp\cDate::IsToday()
+```
+    
+
+- [[cDate::IsTomorrow()]]
+```
+     public  boolean libdatephp\cDate::IsTomorrow()
+```
+    
+
 - [[cDate::IsTuesday()]]
 ```
      public  boolean libdatephp\cDate::IsTuesday()
@@ -518,6 +565,12 @@ Objects of the class cDate represent single dates
 ```
     
 
+- [[cDate::IsYesterday()]]
+```
+     public  boolean libdatephp\cDate::IsYesterday()
+```
+    
+
 - [[cDate::LOM()]]
 ```
      public  integer libdatephp\cDate::LOM()
@@ -539,6 +592,24 @@ Objects of the class cDate represent single dates
 - [[cDate::LOY()]]
 ```
      public  integer libdatephp\cDate::LOY()
+```
+    
+
+- [[cDate::Max()]]
+```
+     public  \libdatephp\cDate libdatephp\cDate::Max(mixed $cmp)
+```
+    
+
+- [[cDate::MaxWeekday()]]
+```
+     public  integer libdatephp\cDate::MaxWeekday()
+```
+    
+
+- [[cDate::Min()]]
+```
+     public  \libdatephp\cDate libdatephp\cDate::Min(mixed $cmp)
 ```
     
 
@@ -586,13 +657,13 @@ Objects of the class cDate represent single dates
 
 - [[cDate::SeekWeekday()]]
 ```
-     public  mixed libdatephp\cDate::SeekWeekday(integer $weekday, integer $direction)
+     public  mixed libdatephp\cDate::SeekWeekday(integer $weekday, integer $direction, boolean $skipper)
 ```
     
 
 - [[cDate::SetDate()]]
 ```
-     public  mixed libdatephp\cDate::SetDate(integer $m, integer $d, integer $y)
+     public  mixed libdatephp\cDate::SetDate(mixed $m, integer $d, integer $y)
 ```
     
 
@@ -620,6 +691,18 @@ Objects of the class cDate represent single dates
 ```
     
 
+- [[cDate::SetWOQ()]]
+```
+     public  mixed libdatephp\cDate::SetWOQ(integer $w, integer $wd)
+```
+    
+
+- [[cDate::SetWOY()]]
+```
+     public  mixed libdatephp\cDate::SetWOY(integer $w, integer $wd)
+```
+    
+
 - [[cDate::SetYear()]]
 ```
      public  mixed libdatephp\cDate::SetYear(integer $y)
@@ -641,6 +724,12 @@ Objects of the class cDate represent single dates
 - [[cDate::WOM()]]
 ```
      public  integer libdatephp\cDate::WOM()
+```
+    
+
+- [[cDate::WOQ()]]
+```
+     public  integer libdatephp\cDate::WOQ()
 ```
     
 

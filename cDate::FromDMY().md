@@ -28,7 +28,7 @@ See also
 ----------
 
 
-- [[cDate::FromSQL()]]
-- [[cDate::FromDate()]]
 - [[cDate::FromDMY()]]
+- [[cDate::FromDate()]]
 - [[cDate::FromMDY()]]
+- [[cDate::FromSQL()]]

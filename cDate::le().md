@@ -32,7 +32,7 @@ See also
 
 
 - [[cDate::eq()]]
-- [[cDate::le()]]
 - [[cDate::ge()]]
-- [[cDate::lt()]]
 - [[cDate::gt()]]
+- [[cDate::le()]]
+- [[cDate::lt()]]

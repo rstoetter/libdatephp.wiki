@@ -11,11 +11,17 @@ IsThursday() returns true, if the date is a thursday
 
 Example:
 
-use libdatephp;
-
-$dt = new cDate( 11, 23, 2016 );
-
-if ( $dt-&gt;IsThursday( ) ) do_someting( ) ;
+```
+$dt = new \libdatephp\cDate( 1, 1, 2017 );
+assert( $dt-&gt;WOM( ) == 1 );
+echo &quot;\n wom = &quot; . $dt-&gt;WOM();
+$dt-&gt;GoWOM( 5 );
+assert( $dt-&gt;WOM( ) == 5 );
+$dt = new \libdatephp\cDate( 1, 1, 2017 );
+$dt-&gt;GoWOM( 5, \libdatephp\cDate::DOW_THURSDAY );
+assert( $dt-&gt;IsThursday( ) );
+assert( $dt-&gt;eq( new \libdatephp\cDate( 2,2,2017) ) );
+```
 
 
 
@@ -29,11 +35,11 @@ See also
 ----------
 
 
-- [[cDate::IsSunday()]]
+- [[cDate::DOW()]]
+- [[cDate::IsFriday()]]
 - [[cDate::IsMonday()]]
+- [[cDate::IsSaturday()]]
+- [[cDate::IsSunday()]]
+- [[cDate::IsThursday()]]
 - [[cDate::IsTuesday()]]
 - [[cDate::IsWednesday()]]
-- [[cDate::IsThursday()]]
-- [[cDate::IsFriday()]]
-- [[cDate::IsSaturday()]]
-- [[cDate::DOW()]]

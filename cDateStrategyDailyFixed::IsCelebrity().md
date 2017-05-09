@@ -25,7 +25,7 @@ See also
 ----------
 
 
-- [[cDateStrategy::IsCelebrity()]]
-- [[cDateStrategy::ResetCelebrities()]]
 - [[cDateStrategy::AddCelebrity()]]
+- [[cDateStrategy::IsCelebrity()]]
 - [[cDateStrategy::IsHolidayOrCelebrity()]]
+- [[cDateStrategy::ResetCelebrities()]]

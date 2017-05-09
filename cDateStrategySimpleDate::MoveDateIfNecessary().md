@@ -37,7 +37,7 @@ See also
 ----------
 
 
-- [[cDateStrategy::IsUnderflow()]]
-- [[cDateStrategy::IsOverflow()]]
-- [[cDateStrategy::SetEndDate()]]
 - [[cDateStrategy::GetEndDate()]]
+- [[cDateStrategy::IsOverflow()]]
+- [[cDateStrategy::IsUnderflow()]]
+- [[cDateStrategy::SetEndDate()]]

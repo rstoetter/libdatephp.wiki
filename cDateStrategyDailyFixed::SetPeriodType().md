@@ -22,8 +22,8 @@ See also
 ----------
 
 
-- [[cDateStrategyDailyFixed::SetPeriodType()]]
-- [[cDateStrategyDailyFixed::GetPeriodType()]]
 - [[cDateStrategyDailyFixed::FIX_DAY_MONTH]]
 - [[cDateStrategyDailyFixed::FIX_DAY_QUARTER]]
 - [[cDateStrategyDailyFixed::FIX_DAY_YEAR]]
+- [[cDateStrategyDailyFixed::GetPeriodType()]]
+- [[cDateStrategyDailyFixed::SetPeriodType()]]

@@ -8,7 +8,7 @@ libdatephp\\cDateStrategyMonthly
 
 
 
-The class cDateStrategyMonthly calculates recurring monthly events. It is specialized to find one or some events
+The class cDateStrategyMonthly calculates recurring monthly events based on daynumber(s) or monthnumber(s). It is specialized to find one or some events
 in the months, which are examined. Certain events in certain months. For example it can solve the problem to find
 matching events for the fith and seventh day of a month in the months april and december.
 
@@ -26,9 +26,9 @@ There are several child classes for specialized tasks:
 abstract methods are:
 
 - IsValid( )
-- GetFollower( )
 - GetFirstDate( )
 - FromString( )
+- GetNextEventSlot( )
 
 all objects have one calendar with celebrities in common and each object has its own calendar with holidays
 
@@ -179,7 +179,7 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyMonthly::GetFollower()]]
 ```
-     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_next, integer $direction)
+     public  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $date, \libdatephp\cDate $dt_next, integer $direction)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
@@ -217,9 +217,10 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyMonthly::GetNextEventSlot()]]
 ```
-     public  \libdatephp\cDate libdatephp\cDateStrategyMonthly::GetNextEventSlot(\libdatephp\cDate $obj_date, integer $direction)
+     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetNextEventSlot(\libdatephp\cDate $obj_date, integer $direction)
 ```
-    
+    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
 
 - [[cDateStrategyMonthly::GetPredecessor()]]
 ```

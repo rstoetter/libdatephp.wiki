@@ -29,6 +29,6 @@ See also
 ----------
 
 
+- [[cPeriod::PassedMonths()]]
 - [[cPeriod::PassedQuarters()]]
 - [[cPeriod::PassedWeeks()]]
-- [[cPeriod::PassedMonths()]]

@@ -11,11 +11,8 @@ C_Weekday_Short_EN() returns the English short string representation of the date
 
 Example:
 
-use libdatephp;
-
-$dt = new cDate( 11, 23, 2016 );
-
-echo $dt-&gt;C_Weekday_Short_EN( );
+```
+```
 
 
 
@@ -29,11 +26,11 @@ See also
 ----------
 
 
-- [[cDate::C_Weekday_Short_DE()]]
-- [[cDate::C_Weekday_Long_DE()]]
 - [[cDate::C_Month_Long_DE()]]
-- [[cDate::C_Month_Short_DE()]]
-- [[cDate::C_Weekday_Short_EN()]]
-- [[cDate::C_Weekday_Long_EN()]]
 - [[cDate::C_Month_Long_EN()]]
+- [[cDate::C_Month_Short_DE()]]
 - [[cDate::C_Month_Short_EN()]]
+- [[cDate::C_Weekday_Long_DE()]]
+- [[cDate::C_Weekday_Long_EN()]]
+- [[cDate::C_Weekday_Short_DE()]]
+- [[cDate::C_Weekday_Short_EN()]]

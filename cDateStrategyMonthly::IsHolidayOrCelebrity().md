@@ -25,7 +25,7 @@ See also
 ----------
 
 
-- [[cDateStrategy::IsHoliday()]]
-- [[cDateStrategy::ResetHolidays()]]
 - [[cDateStrategy::AddHoliday()]]
+- [[cDateStrategy::IsHoliday()]]
 - [[cDateStrategy::IsHolidayOrCelebrity()]]
+- [[cDateStrategy::ResetHolidays()]]

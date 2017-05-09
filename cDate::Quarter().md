@@ -29,6 +29,6 @@ See also
 ----------
 
 
-- [[cDate::Quarter()]]
 - [[cDate::NOQ()]]
 - [[cDate::NOW()]]
+- [[cDate::Quarter()]]

@@ -23,10 +23,6 @@ See also
 ----------
 
 
-- [[cDateStrategy::SetStrategyCelebrity()]]
-- [[cDateStrategy::SetStrategyImpossible()]]
-- [[cDateStrategy::SetStrategySaturday()]]
-- [[cDateStrategy::SetStrategySunday()]]
 - [[cDateStrategy::GetStrategyCelebrity()]]
 - [[cDateStrategy::GetStrategyImpossible()]]
 - [[cDateStrategy::GetStrategySaturday()]]
@@ -35,3 +31,7 @@ See also
 - [[cDateStrategy::STRATEGY_DIRECTION_BACKWARD]]
 - [[cDateStrategy::STRATEGY_DIRECTION_FORWARD]]
 - [[cDateStrategy::STRATEGY_DIRECTION_LEAVE]]
+- [[cDateStrategy::SetStrategyCelebrity()]]
+- [[cDateStrategy::SetStrategyImpossible()]]
+- [[cDateStrategy::SetStrategySaturday()]]
+- [[cDateStrategy::SetStrategySunday()]]

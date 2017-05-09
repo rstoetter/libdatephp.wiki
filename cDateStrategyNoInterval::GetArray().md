@@ -32,7 +32,7 @@ See also
 ----------
 
 
-- [[cDateStrategy::GetFirstDate()]]
-- [[cDateStrategy::GetPredecessor()]]
-- [[cDateStrategy::GetFollower()]]
 - [[cDateStrategy::GetArray()]]
+- [[cDateStrategy::GetFirstDate()]]
+- [[cDateStrategy::GetFollower()]]
+- [[cDateStrategy::GetPredecessor()]]

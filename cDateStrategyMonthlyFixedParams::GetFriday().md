@@ -1,0 +1,20 @@
+Method GetFriday( )
+-----
+```
+ public   mixed libdatephp\cDateStrategyMonthlyFixedParams::GetFriday()
+```
+* Namespace : libdatephp
+* Class name: [cDateStrategyMonthlyFixedParams](libdatephp-cDateStrategyMonthlyFixedParams)
+* This method is defined by [libdatephp\cDateStrategyMonthlyFixedParams](libdatephp-cDateStrategyMonthlyFixedParams)
+
+
+
+
+
+
+
+
+
+
+
+

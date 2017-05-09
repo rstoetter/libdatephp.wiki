@@ -3,11 +3,13 @@ API Index
 
 * libdatephp
     * [cDate](libdatephp-cDate)
+    * [cDateISO](libdatephp-cDateISO)
     * [cDateStrategy](libdatephp-cDateStrategy)
-    * [cDateStrategyDaily](libdatephp-cDateStrategyDaily)
     * [cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)
     * [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
     * [cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed)
+    * [cDateStrategyMonthlyFixedParams](libdatephp-cDateStrategyMonthlyFixedParams)
+    * [cDateStrategyMonthlyParams](libdatephp-cDateStrategyMonthlyParams)
     * [cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval)
     * [cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate)
     * [cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval)

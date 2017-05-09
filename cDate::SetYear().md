@@ -11,11 +11,16 @@ SetYear() sets the year part of the date
 
 Example:
 
-use libdatephp;
-
-$dt = new cDate( 11, 23, 2016 );
-
-$dt-&gt;SetYear( 1996 );
+```
+     $dt = new \libdatephp\cDate( 1, 1, 2014 );
+     for ( $i = 2013; $i &lt; 2021; $i++ ) {
+	$dt-&gt;SetYear( $i );
+	$woy = $dt-&gt;WeeksOfYear( );
+	$dt = $dt-&gt;FirstWeekOfYearISO( );
+	echo &quot;\n The first week of the ISO year &quot; . $i . &#039; starts on the &#039; . $dt-&gt;AsSQL( );
+	echo &#039;. The year has &#039; . $woy . &#039; calendar weeks &#039;;
+}
+```
 
 
 
@@ -28,7 +33,7 @@ See also
 ----------
 
 
-- [[cDate::SetYear()]]
-- [[cDate::SetMonth()]]
 - [[cDate::SetDay()]]
+- [[cDate::SetMonth()]]
 - [[cDate::SetTimeStamp()]]
+- [[cDate::SetYear()]]

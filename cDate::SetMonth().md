@@ -28,7 +28,7 @@ See also
 ----------
 
 
-- [[cDate::SetYear()]]
-- [[cDate::SetMonth()]]
 - [[cDate::SetDay()]]
+- [[cDate::SetMonth()]]
 - [[cDate::SetTimeStamp()]]
+- [[cDate::SetYear()]]

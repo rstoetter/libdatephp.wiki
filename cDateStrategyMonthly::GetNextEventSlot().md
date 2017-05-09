@@ -1,13 +1,14 @@
 Method GetNextEventSlot( )
 -----
 ```
- public   \libdatephp\cDate libdatephp\cDateStrategyMonthly::GetNextEventSlot(\libdatephp\cDate $obj_date, integer $direction)
+ public  abstract   \libdatephp\cDate libdatephp\cDateStrategy::GetNextEventSlot(\libdatephp\cDate $obj_date, integer $direction)
 ```
 * Namespace : libdatephp
 * Class name: [cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
-* This method is defined by [libdatephp\cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)
+* This is an **abstract** method
+* This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-The method GetNextEventSlot(  ) returns the next date after $obj_date, WITHOUT checking for special situations or
+The method GetNextEventSlot(  ) returns the next date AFTER $obj_date, WITHOUT checking for special situations or
 whether the date fits into the strategies&#039; boundaries.
 
 
@@ -27,7 +28,8 @@ See also
 ----------
 
 
-- [[cDateStrategyMonthly::GetFollower()]]
-- [[cDateStrategyMonthly::GetFirstDate()]]
-- [[cDateStrategyMonthly::DIRECTION_BACKWARD]]
-- [[cDateStrategyMonthly::DIRECTION_FORWARD]]
+- [[cDateStrategy::DIRECTION_BACKWARD]]
+- [[cDateStrategy::DIRECTION_FORWARD]]
+- [[cDateStrategy::GetFirstDate()]]
+- [[cDateStrategy::GetFollower()]]
+- [[cDateStrategy::GetNextEventSlot()]]

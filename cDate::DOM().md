@@ -7,7 +7,7 @@ Method DOM( )
 * Class name: [cDate](libdatephp-cDate)
 * This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
-DOM() aka &quot;Day Of Month&quot; returns the day number of the date in the month
+DOM() aka &quot;Day Of Month&quot; returns the one-based day number of the date in the month
 
 Example:
 
@@ -29,7 +29,7 @@ See also
 ----------
 
 
+- [[cDate::DOM()]]
 - [[cDate::DOQ()]]
 - [[cDate::DOW()]]
-- [[cDate::DOM()]]
 - [[cDate::DOY()]]

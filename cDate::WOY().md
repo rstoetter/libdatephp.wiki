@@ -7,7 +7,7 @@ Method WOY( )
 * Class name: [cDate](libdatephp-cDate)
 * This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
-WOY() returns the Nuber of the week in the year the date belongs to. Same as NOW()
+WOY() returns the ISO number of the week in the year the date belongs to. Same as NOW()
 
 Example:
 
@@ -29,8 +29,8 @@ See also
 ----------
 
 
-- [[cDate::Quarter()]]
 - [[cDate::NOQ()]]
 - [[cDate::NOW()]]
-- [[cDate::WOY()]]
+- [[cDate::Quarter()]]
 - [[cDate::WOM()]]
+- [[cDate::WOY()]]

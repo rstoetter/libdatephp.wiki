@@ -25,10 +25,10 @@ See also
 ----------
 
 
-- [[cDateStrategy::IsValid()]]
-- [[cDateStrategy::GetFollower()]]
-- [[cDateStrategy::GetFirstDate()]]
 - [[cDateStrategy::FromString()]]
-- [[cDateStrategy::GetPredecessor()]]
-- [[cDateStrategy::GetFollower()]]
 - [[cDateStrategy::GetArray()]]
+- [[cDateStrategy::GetFirstDate()]]
+- [[cDateStrategy::GetFollower()]]
+- [[cDateStrategy::GetFollower()]]
+- [[cDateStrategy::GetPredecessor()]]
+- [[cDateStrategy::IsValid()]]

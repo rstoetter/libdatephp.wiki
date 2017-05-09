@@ -24,7 +24,8 @@ See also
 ----------
 
 
-- [[cDateStrategy::IsValid()]]
-- [[cDateStrategy::GetFollower()]]
+- [[cDateStrategy::DIRECTION_BACKWARD]]
+- [[cDateStrategy::DIRECTION_FORWARD]]
 - [[cDateStrategy::GetFirstDate()]]
-- [[cDateStrategy::FromString()]]
+- [[cDateStrategy::GetFollower()]]
+- [[cDateStrategy::GetNextEventSlot()]]

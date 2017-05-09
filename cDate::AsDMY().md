@@ -29,14 +29,14 @@ See also
 ----------
 
 
-- [[cDate::AsSQL()]]
-- [[cDate::AsMDY()]]
-- [[cDate::AsDMY()]]
-- [[cDate::AsMDY0()]]
-- [[cDate::AsDMY0()]]
-- [[cDate::AsUTC()]]
 - [[cDate::AsAMPM()]]
-- [[cDate::As_ampm()]]
-- [[cDate::AsSwatch()]]
+- [[cDate::AsDMY()]]
+- [[cDate::AsDMY0()]]
 - [[cDate::AsISO8601()]]
+- [[cDate::AsMDY()]]
+- [[cDate::AsMDY0()]]
 - [[cDate::AsRFC2822()]]
+- [[cDate::AsSQL()]]
+- [[cDate::AsSwatch()]]
+- [[cDate::AsUTC()]]
+- [[cDate::As_ampm()]]

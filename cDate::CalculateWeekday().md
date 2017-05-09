@@ -1,7 +1,7 @@
 Method CalculateWeekday( )
 -----
 ```
- private   mixed libdatephp\cDate::CalculateWeekday()
+ protected   mixed libdatephp\cDate::CalculateWeekday()
 ```
 * Namespace : libdatephp
 * Class name: [cDate](libdatephp-cDate)

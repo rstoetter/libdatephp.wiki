@@ -25,10 +25,10 @@ See also
 ----------
 
 
-- [[cDateStrategy::IsUnderflow()]]
-- [[cDateStrategy::IsOverflow()]]
-- [[cDateStrategy::IsBetweenLimits()]]
-- [[cDateStrategy::SetStartDate()]]
-- [[cDateStrategy::GetStartDate()]]
-- [[cDateStrategy::SetEndDate()]]
 - [[cDateStrategy::GetEndDate()]]
+- [[cDateStrategy::GetStartDate()]]
+- [[cDateStrategy::IsBetweenLimits()]]
+- [[cDateStrategy::IsOverflow()]]
+- [[cDateStrategy::IsUnderflow()]]
+- [[cDateStrategy::SetEndDate()]]
+- [[cDateStrategy::SetStartDate()]]

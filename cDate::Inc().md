@@ -26,6 +26,6 @@ See also
 ----------
 
 
-- [[cDate::Inc()]]
 - [[cDate::Dec()]]
+- [[cDate::Inc()]]
 - [[cDate::Skip()]]

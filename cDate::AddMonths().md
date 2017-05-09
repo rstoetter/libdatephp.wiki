@@ -12,12 +12,8 @@ then the target date will be set on the next fitting date in the next month: If 
 is in January, then the target day will be the 3rd March, if the february has 28 days.
 
 Example:
-
-use libdatephp;
-
-$dt = new cDate( 11, 23, 2016 );
-
-$dt-&gt;AddMonths( 3 )-&gt;AsSQL( );
+```
+```
 
 
 

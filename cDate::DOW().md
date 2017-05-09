@@ -29,7 +29,7 @@ See also
 ----------
 
 
+- [[cDate::DOM()]]
 - [[cDate::DOQ()]]
 - [[cDate::DOW()]]
-- [[cDate::DOM()]]
 - [[cDate::DOY()]]

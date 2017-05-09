@@ -26,5 +26,5 @@ See also
 ----------
 
 
-- [[cDate::SetToday()]]
 - [[cDate::SetDate()]]
+- [[cDate::SetToday()]]

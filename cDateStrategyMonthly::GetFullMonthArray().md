@@ -23,15 +23,15 @@ See also
 ----------
 
 
-- [[cDateStrategyMonthly::AddMonthDay()]]
-- [[cDateStrategyMonthly::ResetMonthDays()]]
-- [[cDateStrategyMonthly::RemoveMonthDay()]]
-- [[cDateStrategyMonthly::ExistsMonthDay()]]
 - [[cDateStrategyMonthly::AddMonth()]]
-- [[cDateStrategyMonthly::ResetMonths()]]
-- [[cDateStrategyMonthly::RemoveMonth()]]
+- [[cDateStrategyMonthly::AddMonthDay()]]
 - [[cDateStrategyMonthly::ExistsMonth()]]
+- [[cDateStrategyMonthly::ExistsMonthDay()]]
 - [[cDateStrategyMonthly::GetFullMonthArray()]]
 - [[cDateStrategyMonthly::GetFullMonthDayArray()]]
 - [[cDateStrategyMonthly::GetMonthArray()]]
 - [[cDateStrategyMonthly::GetMonthDayArray()]]
+- [[cDateStrategyMonthly::RemoveMonth()]]
+- [[cDateStrategyMonthly::RemoveMonthDay()]]
+- [[cDateStrategyMonthly::ResetMonthDays()]]
+- [[cDateStrategyMonthly::ResetMonths()]]

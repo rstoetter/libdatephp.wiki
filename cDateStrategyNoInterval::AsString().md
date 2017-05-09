@@ -27,7 +27,7 @@ See also
 ----------
 
 
-- [[cDateStrategy::IsValid()]]
-- [[cDateStrategy::GetFollower()]]
-- [[cDateStrategy::GetFirstDate()]]
 - [[cDateStrategy::FromString()]]
+- [[cDateStrategy::GetFirstDate()]]
+- [[cDateStrategy::GetFollower()]]
+- [[cDateStrategy::IsValid()]]
