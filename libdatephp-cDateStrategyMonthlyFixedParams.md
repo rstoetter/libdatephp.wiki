@@ -16,49 +16,146 @@ libdatephp\\cDateStrategyMonthlyFixedParams
 
 
 
-## properties of class cDateStrategyMonthlyFixedParams
-----------
 
 
 
--   [[cDateStrategyMonthlyFixedParams::$onFifth]]
+
+## methods of class cDateStrategyMonthlyFixedParams
+-------
 
 
--   [[cDateStrategyMonthlyFixedParams::$onFirst]]
+* [[cDateStrategyMonthlyFixedParams::FillForm()]]
 
 
--   [[cDateStrategyMonthlyFixedParams::$onFourth]]
+
+* [[cDateStrategyMonthlyFixedParams::FromForm()]]
 
 
--   [[cDateStrategyMonthlyFixedParams::$onFriday]]
+
+* [[cDateStrategyMonthlyFixedParams::GetFirstDate()]]
 
 
--   [[cDateStrategyMonthlyFixedParams::$onLast]]
+
+* [[cDateStrategyMonthlyFixedParams::GetFriday()]]
 
 
--   [[cDateStrategyMonthlyFixedParams::$onMonday]]
+
+* [[cDateStrategyMonthlyFixedParams::GetLatestDayNumber()]]
 
 
--   [[cDateStrategyMonthlyFixedParams::$onSaturday]]
+
+* [[cDateStrategyMonthlyFixedParams::GetMonday()]]
 
 
--   [[cDateStrategyMonthlyFixedParams::$onSecond]]
+
+* [[cDateStrategyMonthlyFixedParams::GetOnFifth()]]
 
 
--   [[cDateStrategyMonthlyFixedParams::$onSunday]]
+
+* [[cDateStrategyMonthlyFixedParams::GetOnFirst()]]
 
 
--   [[cDateStrategyMonthlyFixedParams::$onThird]]
+
+* [[cDateStrategyMonthlyFixedParams::GetOnFourth()]]
 
 
--   [[cDateStrategyMonthlyFixedParams::$onThursday]]
+
+* [[cDateStrategyMonthlyFixedParams::GetOnLast()]]
 
 
--   [[cDateStrategyMonthlyFixedParams::$onTuesday]]
+
+* [[cDateStrategyMonthlyFixedParams::GetOnSecond()]]
 
 
--   [[cDateStrategyMonthlyFixedParams::$onWednesday]]
+
+* [[cDateStrategyMonthlyFixedParams::GetOnThird()]]
 
 
+
+* [[cDateStrategyMonthlyFixedParams::GetSaturday()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::GetSunday()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::GetThursday()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::GetTuesday()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::GetWednesday()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::IsValid()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::Reset()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::ResetWeekNumbers()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::ResetWeekdays()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::SetFriday()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::SetMonday()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::SetOnFifth()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::SetOnFirst()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::SetOnFourth()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::SetOnLast()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::SetOnSecond()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::SetOnThird()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::SetSaturday()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::SetSunday()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::SetThursday()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::SetTuesday()]]
+
+
+
+* [[cDateStrategyMonthlyFixedParams::SetWednesday()]]
 
 

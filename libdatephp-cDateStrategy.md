@@ -54,28 +54,13 @@ all objects have one calendar with celebrities in common and each object has its
 
 
 
--   [[cDateStrategy::$m_directionOnCelebrity]]
+-   static  [[cDateStrategy::$m_a_celebrities]]
 
 
--   [[cDateStrategy::$m_directionOnHoliday]]
+-   [[cDateStrategy::$m_a_holidays]]
 
 
--   [[cDateStrategy::$m_directionOnImpossible]]
-
-
--   [[cDateStrategy::$m_directionOnSaturday]]
-
-
--   [[cDateStrategy::$m_directionOnSunday]]
-
-
--   [[cDateStrategy::$m_end_date]]
-
-
--   static  [[cDateStrategy::$m_language]]
-
-
--   [[cDateStrategy::$m_start_date]]
+-   [[cDateStrategy::$m_debug]]
 
 
 
@@ -83,38 +68,162 @@ all objects have one calendar with celebrities in common and each object has its
 -------
 
 
-* [[cDateStrategy::DirectionAsString()]]
+* [[cDateStrategy::AddCelebrity()]]
 
 
 
-* [[cDateStrategy::IsBetweenLimits()]]
+* [[cDateStrategy::AddHoliday()]]
 
 
 
-* [[cDateStrategy::IsOverflow()]]
+* [[cDateStrategy::AdjustedUnderOverflow()]]
 
 
 
-* [[cDateStrategy::IsUnderflow()]]
+* [[cDateStrategy::AsString()]]
 
 
 
-* [[cDateStrategy::PrintParameters()]]
+* [[cDateStrategy::Dump()]]
 
 
 
-* [[cDateStrategy::SetSpecialDaysFromForm()]]
+* [[cDateStrategy::FillForm()]]
 
 
 
-* [[cDateStrategy::SetStartEndDatesFromForm()]]
+* [[cDateStrategy::FromForm()]]
 
 
 
-* [[cDateStrategy::doPrint()]]
+* [[cDateStrategy::FromString()]]
 
 
 
-* [[cDateStrategy::id2msg()]]
+* [[cDateStrategy::GetArray()]]
+
+
+
+* [[cDateStrategy::GetEndDate()]]
+
+
+
+* [[cDateStrategy::GetFirstDate()]]
+
+
+
+* [[cDateStrategy::GetFollower()]]
+
+
+
+* [[cDateStrategy::GetNextEventDate()]]
+
+
+
+* [[cDateStrategy::GetNextEventSlot()]]
+
+
+
+* [[cDateStrategy::GetPredecessor()]]
+
+
+
+* [[cDateStrategy::GetStartDate()]]
+
+
+
+* [[cDateStrategy::GetStrategyCelebrity()]]
+
+
+
+* [[cDateStrategy::GetStrategyHoliday()]]
+
+
+
+* [[cDateStrategy::GetStrategyImpossible()]]
+
+
+
+* [[cDateStrategy::GetStrategySaturday()]]
+
+
+
+* [[cDateStrategy::GetStrategySunday()]]
+
+
+
+* [[cDateStrategy::HasEndDate()]]
+
+
+
+* [[cDateStrategy::IsCelebrity()]]
+
+
+
+* [[cDateStrategy::IsEventDate()]]
+
+
+
+* [[cDateStrategy::IsHoliday()]]
+
+
+
+* [[cDateStrategy::IsHolidayOrCelebrity()]]
+
+
+
+* [[cDateStrategy::IsValid()]]
+
+
+
+* [[cDateStrategy::MoveDateIfNecessary()]]
+
+
+
+* [[cDateStrategy::Reset()]]
+
+
+
+* [[cDateStrategy::ResetCelebrities()]]
+
+
+
+* [[cDateStrategy::ResetHolidays()]]
+
+
+
+* [[cDateStrategy::SetEndDate()]]
+
+
+
+* [[cDateStrategy::SetLanguage()]]
+
+
+
+* [[cDateStrategy::SetStartDate()]]
+
+
+
+* [[cDateStrategy::SetStrategyCelebrity()]]
+
+
+
+* [[cDateStrategy::SetStrategyHoliday()]]
+
+
+
+* [[cDateStrategy::SetStrategyImpossible()]]
+
+
+
+* [[cDateStrategy::SetStrategySaturday()]]
+
+
+
+* [[cDateStrategy::SetStrategySunday()]]
+
+
+
+* [[cDateStrategy::__construct()]]
 
 

@@ -16,139 +16,190 @@ libdatephp\\cDateStrategyMonthlyParams
 
 
 
-## properties of class cDateStrategyMonthlyParams
-----------
 
 
 
--   [[cDateStrategyMonthlyParams::$apr]]
 
+## methods of class cDateStrategyMonthlyParams
+-------
 
--   [[cDateStrategyMonthlyParams::$aug]]
 
+* [[cDateStrategyMonthlyParams::IsValid()]]
 
--   [[cDateStrategyMonthlyParams::$d01]]
 
 
--   [[cDateStrategyMonthlyParams::$d02]]
+* [[cDateStrategyMonthlyParams::Reset()]]
 
 
--   [[cDateStrategyMonthlyParams::$d03]]
 
+* [[cDateStrategyMonthlyParams::SetApr()]]
 
--   [[cDateStrategyMonthlyParams::$d04]]
 
 
--   [[cDateStrategyMonthlyParams::$d05]]
+* [[cDateStrategyMonthlyParams::SetAug()]]
 
 
--   [[cDateStrategyMonthlyParams::$d06]]
 
+* [[cDateStrategyMonthlyParams::SetDay01()]]
 
--   [[cDateStrategyMonthlyParams::$d07]]
 
 
--   [[cDateStrategyMonthlyParams::$d08]]
+* [[cDateStrategyMonthlyParams::SetDay02()]]
 
 
--   [[cDateStrategyMonthlyParams::$d09]]
 
+* [[cDateStrategyMonthlyParams::SetDay03()]]
 
--   [[cDateStrategyMonthlyParams::$d10]]
 
 
--   [[cDateStrategyMonthlyParams::$d11]]
+* [[cDateStrategyMonthlyParams::SetDay04()]]
 
 
--   [[cDateStrategyMonthlyParams::$d12]]
 
+* [[cDateStrategyMonthlyParams::SetDay05()]]
 
--   [[cDateStrategyMonthlyParams::$d13]]
 
 
--   [[cDateStrategyMonthlyParams::$d14]]
+* [[cDateStrategyMonthlyParams::SetDay06()]]
 
 
--   [[cDateStrategyMonthlyParams::$d15]]
 
+* [[cDateStrategyMonthlyParams::SetDay07()]]
 
--   [[cDateStrategyMonthlyParams::$d16]]
 
 
--   [[cDateStrategyMonthlyParams::$d17]]
+* [[cDateStrategyMonthlyParams::SetDay08()]]
 
 
--   [[cDateStrategyMonthlyParams::$d18]]
 
+* [[cDateStrategyMonthlyParams::SetDay09()]]
 
--   [[cDateStrategyMonthlyParams::$d19]]
 
 
--   [[cDateStrategyMonthlyParams::$d20]]
+* [[cDateStrategyMonthlyParams::SetDay10()]]
 
 
--   [[cDateStrategyMonthlyParams::$d21]]
 
+* [[cDateStrategyMonthlyParams::SetDay11()]]
 
--   [[cDateStrategyMonthlyParams::$d22]]
 
 
--   [[cDateStrategyMonthlyParams::$d23]]
+* [[cDateStrategyMonthlyParams::SetDay12()]]
 
 
--   [[cDateStrategyMonthlyParams::$d24]]
 
+* [[cDateStrategyMonthlyParams::SetDay13()]]
 
--   [[cDateStrategyMonthlyParams::$d25]]
 
 
--   [[cDateStrategyMonthlyParams::$d26]]
+* [[cDateStrategyMonthlyParams::SetDay14()]]
 
 
--   [[cDateStrategyMonthlyParams::$d27]]
 
+* [[cDateStrategyMonthlyParams::SetDay15()]]
 
--   [[cDateStrategyMonthlyParams::$d28]]
 
 
--   [[cDateStrategyMonthlyParams::$d29]]
+* [[cDateStrategyMonthlyParams::SetDay16()]]
 
 
--   [[cDateStrategyMonthlyParams::$d30]]
 
+* [[cDateStrategyMonthlyParams::SetDay17()]]
 
--   [[cDateStrategyMonthlyParams::$d31]]
 
 
--   [[cDateStrategyMonthlyParams::$dec]]
+* [[cDateStrategyMonthlyParams::SetDay18()]]
 
 
--   [[cDateStrategyMonthlyParams::$feb]]
 
+* [[cDateStrategyMonthlyParams::SetDay19()]]
 
--   [[cDateStrategyMonthlyParams::$jan]]
 
 
--   [[cDateStrategyMonthlyParams::$jul]]
+* [[cDateStrategyMonthlyParams::SetDay20()]]
 
 
--   [[cDateStrategyMonthlyParams::$jun]]
 
+* [[cDateStrategyMonthlyParams::SetDay21()]]
 
--   [[cDateStrategyMonthlyParams::$mar]]
 
 
--   [[cDateStrategyMonthlyParams::$may]]
+* [[cDateStrategyMonthlyParams::SetDay22()]]
 
 
--   [[cDateStrategyMonthlyParams::$nov]]
 
+* [[cDateStrategyMonthlyParams::SetDay23()]]
 
--   [[cDateStrategyMonthlyParams::$oct]]
 
 
--   [[cDateStrategyMonthlyParams::$sep]]
+* [[cDateStrategyMonthlyParams::SetDay24()]]
 
 
+
+* [[cDateStrategyMonthlyParams::SetDay25()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetDay26()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetDay27()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetDay28()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetDay29()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetDay30()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetDay31()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetDec()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetFeb()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetJan()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetJul()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetJun()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetMar()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetMay()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetNov()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetOct()]]
+
+
+
+* [[cDateStrategyMonthlyParams::SetSep()]]
 
 

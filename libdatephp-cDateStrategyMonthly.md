@@ -56,34 +56,13 @@ all objects have one calendar with celebrities in common and each object has its
 
 
 
--   [[cDateStrategyMonthly::$m_a_selected_days]]
+-   static  [[cDateStrategyMonthly::$m_a_celebrities]]
 
 
--   [[cDateStrategyMonthly::$m_a_selected_months]]
+-   [[cDateStrategyMonthly::$m_a_holidays]]
 
 
--   [[cDateStrategyMonthly::$m_directionOnCelebrity]]
-
-
--   [[cDateStrategyMonthly::$m_directionOnHoliday]]
-
-
--   [[cDateStrategyMonthly::$m_directionOnImpossible]]
-
-
--   [[cDateStrategyMonthly::$m_directionOnSaturday]]
-
-
--   [[cDateStrategyMonthly::$m_directionOnSunday]]
-
-
--   [[cDateStrategyMonthly::$m_end_date]]
-
-
--   static  [[cDateStrategyMonthly::$m_language]]
-
-
--   [[cDateStrategyMonthly::$m_start_date]]
+-   [[cDateStrategyMonthly::$m_debug]]
 
 
 
@@ -91,96 +70,454 @@ all objects have one calendar with celebrities in common and each object has its
 -------
 
 
-* [[cDateStrategyMonthly::DirectionAsString()]]
+* [[cDateStrategyMonthly::AddCelebrity()]]
 
   * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 ```
-     protected  mixed libdatephp\cDateStrategy::DirectionAsString(integer $direction)
+     public  static  mixed libdatephp\cDateStrategy::AddCelebrity($obj_date)
 ```
 
 
 
-* [[cDateStrategyMonthly::IsBetweenLimits()]]
+* [[cDateStrategyMonthly::AddHoliday()]]
 
   * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 ```
-     protected  boolean libdatephp\cDateStrategy::IsBetweenLimits($dt)
+     public  mixed libdatephp\cDateStrategy::AddHoliday($obj_date)
 ```
 
 
 
-* [[cDateStrategyMonthly::IsOverflow()]]
+* [[cDateStrategyMonthly::AddMonth()]]
+
+
+
+* [[cDateStrategyMonthly::AddMonthDay()]]
+
+
+
+* [[cDateStrategyMonthly::AdjustedUnderOverflow()]]
 
   * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 ```
-     protected  boolean libdatephp\cDateStrategy::IsOverflow(\libdatephp\cDate $dt)
+     public  mixed libdatephp\cDateStrategy::AdjustedUnderOverflow(\libdatephp\cDate $date_test, integer $direction)
 ```
 
 
 
-* [[cDateStrategyMonthly::IsUnderflow()]]
+* [[cDateStrategyMonthly::AsString()]]
 
   * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 ```
-     protected  boolean libdatephp\cDateStrategy::IsUnderflow($dt)
+     public  abstract  string libdatephp\cDateStrategy::AsString()
 ```
 
 
 
-* [[cDateStrategyMonthly::PrintDaysAndMonths()]]
+* [[cDateStrategyMonthly::CalculateExceptions()]]
 
 
 
-* [[cDateStrategyMonthly::PrintParameters()]]
+* [[cDateStrategyMonthly::Dump()]]
 
   * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 ```
-     protected  mixed libdatephp\cDateStrategy::PrintParameters($obj_date_calc_from, $obj_date_calc_to)
+     public  mixed libdatephp\cDateStrategy::Dump(\libdatephp\cDate $obj_date_calc_from, \libdatephp\cDate $obj_date_calc_to, integer $direction)
 ```
 
 
 
-* [[cDateStrategyMonthly::SetSpecialDaysFromForm()]]
+* [[cDateStrategyMonthly::ExistsMonth()]]
+
+
+
+* [[cDateStrategyMonthly::ExistsMonthDay()]]
+
+
+
+* [[cDateStrategyMonthly::FillForm()]]
 
   * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 ```
-     protected  mixed libdatephp\cDateStrategy::SetSpecialDaysFromForm()
+     public  mixed libdatephp\cDateStrategy::FillForm()
 ```
 
 
 
-* [[cDateStrategyMonthly::SetStartEndDatesFromForm()]]
+* [[cDateStrategyMonthly::FromForm()]]
 
   * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 ```
-     protected  mixed libdatephp\cDateStrategy::SetStartEndDatesFromForm()
+     public  mixed libdatephp\cDateStrategy::FromForm()
 ```
 
 
 
-* [[cDateStrategyMonthly::doPrint()]]
+* [[cDateStrategyMonthly::FromString()]]
 
   * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 ```
-     private  mixed libdatephp\cDateStrategy::doPrint($dt, $follower)
+     public  abstract  mixed libdatephp\cDateStrategy::FromString(string $str)
 ```
 
 
 
-* [[cDateStrategyMonthly::id2msg()]]
+* [[cDateStrategyMonthly::GetArray()]]
 
   * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 ```
-     protected  string libdatephp\cDateStrategy::id2msg($id)
+     public  void libdatephp\cDateStrategy::GetArray(array $ary, \libdatephp\cDate $obj_date_start, mixed $obj_date_end, integer $direction, boolean $debug)
+```
+
+
+
+* [[cDateStrategyMonthly::GetEndDate()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  \libdatephp\cDate libdatephp\cDateStrategy::GetEndDate()
+```
+
+
+
+* [[cDateStrategyMonthly::GetFirstDate()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFirstDate()
+```
+
+
+
+* [[cDateStrategyMonthly::GetFollower()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $date, \libdatephp\cDate $dt_next, integer $direction)
+```
+
+
+
+* [[cDateStrategyMonthly::GetFullMonthArray()]]
+
+
+
+* [[cDateStrategyMonthly::GetFullMonthDayArray()]]
+
+
+
+* [[cDateStrategyMonthly::GetMonthArray()]]
+
+
+
+* [[cDateStrategyMonthly::GetMonthDayArray()]]
+
+
+
+* [[cDateStrategyMonthly::GetNextEventDate()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate($obj_date_start, $is_first_date)
+```
+
+
+
+* [[cDateStrategyMonthly::GetNextEventSlot()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetNextEventSlot(\libdatephp\cDate $obj_date, integer $direction)
+```
+
+
+
+* [[cDateStrategyMonthly::GetPredecessor()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  \libdatephp\cDate libdatephp\cDateStrategy::GetPredecessor(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_prev)
+```
+
+
+
+* [[cDateStrategyMonthly::GetStartDate()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  \libdatephp\cDate libdatephp\cDateStrategy::GetStartDate()
+```
+
+
+
+* [[cDateStrategyMonthly::GetStrategyCelebrity()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  integer libdatephp\cDateStrategy::GetStrategyCelebrity()
+```
+
+
+
+* [[cDateStrategyMonthly::GetStrategyHoliday()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  integer libdatephp\cDateStrategy::GetStrategyHoliday()
+```
+
+
+
+* [[cDateStrategyMonthly::GetStrategyImpossible()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  integer libdatephp\cDateStrategy::GetStrategyImpossible()
+```
+
+
+
+* [[cDateStrategyMonthly::GetStrategySaturday()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  integer libdatephp\cDateStrategy::GetStrategySaturday()
+```
+
+
+
+* [[cDateStrategyMonthly::GetStrategySunday()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  integer libdatephp\cDateStrategy::GetStrategySunday()
+```
+
+
+
+* [[cDateStrategyMonthly::HasEndDate()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  boolean libdatephp\cDateStrategy::HasEndDate()
+```
+
+
+
+* [[cDateStrategyMonthly::IsCelebrity()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  static  boolean libdatephp\cDateStrategy::IsCelebrity($obj_date)
+```
+
+
+
+* [[cDateStrategyMonthly::IsEventDate()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  boolean libdatephp\cDateStrategy::IsEventDate($obj_date)
+```
+
+
+
+* [[cDateStrategyMonthly::IsHoliday()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  boolean libdatephp\cDateStrategy::IsHoliday($obj_date)
+```
+
+
+
+* [[cDateStrategyMonthly::IsHolidayOrCelebrity()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  boolean libdatephp\cDateStrategy::IsHolidayOrCelebrity($obj_date)
+```
+
+
+
+* [[cDateStrategyMonthly::IsValid()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  abstract  boolean libdatephp\cDateStrategy::IsValid()
+```
+
+
+
+* [[cDateStrategyMonthly::MoveDateIfNecessary()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  \libdatephp\cDate libdatephp\cDateStrategy::MoveDateIfNecessary($date)
+```
+
+
+
+* [[cDateStrategyMonthly::RemoveMonth()]]
+
+
+
+* [[cDateStrategyMonthly::RemoveMonthDay()]]
+
+
+
+* [[cDateStrategyMonthly::Reset()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  mixed libdatephp\cDateStrategy::Reset()
+```
+
+
+
+* [[cDateStrategyMonthly::ResetCelebrities()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  static  mixed libdatephp\cDateStrategy::ResetCelebrities()
+```
+
+
+
+* [[cDateStrategyMonthly::ResetHolidays()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  mixed libdatephp\cDateStrategy::ResetHolidays()
+```
+
+
+
+* [[cDateStrategyMonthly::ResetMonthDays()]]
+
+
+
+* [[cDateStrategyMonthly::ResetMonths()]]
+
+
+
+* [[cDateStrategyMonthly::SetEndDate()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  mixed libdatephp\cDateStrategy::SetEndDate(\libdatephp\cDate $obj_date)
+```
+
+
+
+* [[cDateStrategyMonthly::SetLanguage()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  mixed libdatephp\cDateStrategy::SetLanguage(string $language)
+```
+
+
+
+* [[cDateStrategyMonthly::SetStartDate()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  mixed libdatephp\cDateStrategy::SetStartDate(\libdatephp\cDate $obj_date)
+```
+
+
+
+* [[cDateStrategyMonthly::SetStrategyCelebrity()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  mixed libdatephp\cDateStrategy::SetStrategyCelebrity(integer $direction)
+```
+
+
+
+* [[cDateStrategyMonthly::SetStrategyHoliday()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  mixed libdatephp\cDateStrategy::SetStrategyHoliday(integer $direction)
+```
+
+
+
+* [[cDateStrategyMonthly::SetStrategyImpossible()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  mixed libdatephp\cDateStrategy::SetStrategyImpossible(integer $direction)
+```
+
+
+
+* [[cDateStrategyMonthly::SetStrategySaturday()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  mixed libdatephp\cDateStrategy::SetStrategySaturday(integer $direction)
+```
+
+
+
+* [[cDateStrategyMonthly::SetStrategySunday()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  mixed libdatephp\cDateStrategy::SetStrategySunday(integer $direction)
+```
+
+
+
+* [[cDateStrategyMonthly::__construct()]]
+
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+
+```
+     public  \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct($start_date, $end_date, $language, $directionOnSaturday, $directionOnSunday, $directionOnCelebrity, $directionOnHoliday, $directionOnImpossible)
 ```
 
 
