@@ -54,13 +54,34 @@ all objects have one calendar with celebrities in common and each object has its
 
 
 
--   static  [[cDateStrategySimpleInterval::$m_a_celebrities]]
+-   [[cDateStrategySimpleInterval::$m_date_start]]
 
 
--   [[cDateStrategySimpleInterval::$m_a_holidays]]
+-   [[cDateStrategySimpleInterval::$m_days_period]]
 
 
--   [[cDateStrategySimpleInterval::$m_debug]]
+-   [[cDateStrategySimpleInterval::$m_directionOnCelebrity]]
+
+
+-   [[cDateStrategySimpleInterval::$m_directionOnHoliday]]
+
+
+-   [[cDateStrategySimpleInterval::$m_directionOnImpossible]]
+
+
+-   [[cDateStrategySimpleInterval::$m_directionOnSaturday]]
+
+
+-   [[cDateStrategySimpleInterval::$m_directionOnSunday]]
+
+
+-   [[cDateStrategySimpleInterval::$m_end_date]]
+
+
+-   static  [[cDateStrategySimpleInterval::$m_language]]
+
+
+-   [[cDateStrategySimpleInterval::$m_start_date]]
 
 
 
@@ -68,307 +89,92 @@ all objects have one calendar with celebrities in common and each object has its
 -------
 
 
-- [[cDateStrategySimpleInterval::AddCelebrity()]]
+* [[cDateStrategySimpleInterval::DirectionAsString()]]
+
   * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-```
-     public  static  mixed libdatephp\cDateStrategy::AddCelebrity($obj_date)
-```
-
-
-
-- [[cDateStrategySimpleInterval::AddHoliday()]]
-```
-     public  mixed libdatephp\cDateStrategy::AddHoliday($obj_date)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::AdjustedUnderOverflow()]]
-```
-     public  mixed libdatephp\cDateStrategy::AdjustedUnderOverflow(\libdatephp\cDate $date_test, integer $direction)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::AsString()]]
-```
-     public  abstract  string libdatephp\cDateStrategy::AsString()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::Dump()]]
-```
-     public  mixed libdatephp\cDateStrategy::Dump(\libdatephp\cDate $obj_date_calc_from, \libdatephp\cDate $obj_date_calc_to, integer $direction)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::FillForm()]]
-```
-     public  mixed libdatephp\cDateStrategy::FillForm()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::FromForm()]]
-```
-     public  mixed libdatephp\cDateStrategy::FromForm()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::FromString()]]
-```
-     public  abstract  mixed libdatephp\cDateStrategy::FromString(string $str)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::GetArray()]]
-```
-     public  void libdatephp\cDateStrategy::GetArray(array $ary, \libdatephp\cDate $obj_date_start, mixed $obj_date_end, integer $direction, boolean $debug)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::GetEndDate()]]
-```
-     public  \libdatephp\cDate libdatephp\cDateStrategy::GetEndDate()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::GetFirstDate()]]
-```
-     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetFirstDate()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::GetFollower()]]
-```
-     public  \libdatephp\cDate libdatephp\cDateStrategy::GetFollower(\libdatephp\cDate $date, \libdatephp\cDate $dt_next, integer $direction)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::GetNextEventDate()]]
-```
-     public  \libdatephp\cDate|null libdatephp\cDateStrategy::GetNextEventDate($obj_date_start, $is_first_date)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::GetNextEventSlot()]]
-```
-     public  abstract  \libdatephp\cDate libdatephp\cDateStrategy::GetNextEventSlot(\libdatephp\cDate $obj_date, integer $direction)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-
-- [[cDateStrategySimpleInterval::GetPeriodLen()]]
-```
-     public  integer libdatephp\cDateStrategySimpleInterval::GetPeriodLen()
-```
-    
-
-- [[cDateStrategySimpleInterval::GetPredecessor()]]
-```
-     public  \libdatephp\cDate libdatephp\cDateStrategy::GetPredecessor(\libdatephp\cDate $obj_date, \libdatephp\cDate $dt_prev)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::GetStartDate()]]
-```
-     public  \libdatephp\cDate libdatephp\cDateStrategy::GetStartDate()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::GetStrategyCelebrity()]]
-```
-     public  integer libdatephp\cDateStrategy::GetStrategyCelebrity()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
-
-- [[cDateStrategySimpleInterval::GetStrategyHoliday()]]
 ```
-     public  integer libdatephp\cDateStrategy::GetStrategyHoliday()
+     protected  mixed libdatephp\cDateStrategy::DirectionAsString(integer $direction)
 ```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
 
-- [[cDateStrategySimpleInterval::GetStrategyImpossible()]]
-```
-     public  integer libdatephp\cDateStrategy::GetStrategyImpossible()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategySimpleInterval::GetStrategySaturday()]]
-```
-     public  integer libdatephp\cDateStrategy::GetStrategySaturday()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+* [[cDateStrategySimpleInterval::IsBetweenLimits()]]
 
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-- [[cDateStrategySimpleInterval::GetStrategySunday()]]
 ```
-     public  integer libdatephp\cDateStrategy::GetStrategySunday()
+     protected  boolean libdatephp\cDateStrategy::IsBetweenLimits($dt)
 ```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategySimpleInterval::GetValidDate()]]
-```
-     public  \libdatephp\cDate libdatephp\cDateStrategySimpleInterval::GetValidDate()
-```
-    
 
-- [[cDateStrategySimpleInterval::HasEndDate()]]
-```
-     public  boolean libdatephp\cDateStrategy::HasEndDate()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+* [[cDateStrategySimpleInterval::IsOverflow()]]
 
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-- [[cDateStrategySimpleInterval::IsCelebrity()]]
 ```
-     public  static  boolean libdatephp\cDateStrategy::IsCelebrity($obj_date)
+     protected  boolean libdatephp\cDateStrategy::IsOverflow(\libdatephp\cDate $dt)
 ```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
 
-- [[cDateStrategySimpleInterval::IsEventDate()]]
-```
-     public  boolean libdatephp\cDateStrategy::IsEventDate($obj_date)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategySimpleInterval::IsHoliday()]]
-```
-     public  boolean libdatephp\cDateStrategy::IsHoliday($obj_date)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+* [[cDateStrategySimpleInterval::IsUnderflow()]]
 
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-- [[cDateStrategySimpleInterval::IsHolidayOrCelebrity()]]
 ```
-     public  boolean libdatephp\cDateStrategy::IsHolidayOrCelebrity($obj_date)
+     protected  boolean libdatephp\cDateStrategy::IsUnderflow($dt)
 ```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
 
-- [[cDateStrategySimpleInterval::IsValid()]]
-```
-     public  abstract  boolean libdatephp\cDateStrategy::IsValid()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategySimpleInterval::MoveDateIfNecessary()]]
-```
-     public  \libdatephp\cDate libdatephp\cDateStrategy::MoveDateIfNecessary($date)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+* [[cDateStrategySimpleInterval::PrintParameters()]]
 
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-- [[cDateStrategySimpleInterval::Reset()]]
 ```
-     public  mixed libdatephp\cDateStrategy::Reset()
+     protected  mixed libdatephp\cDateStrategy::PrintParameters($obj_date_calc_from, $obj_date_calc_to)
 ```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategySimpleInterval::ResetCelebrities()]]
-```
-     public  static  mixed libdatephp\cDateStrategy::ResetCelebrities()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
 
-- [[cDateStrategySimpleInterval::ResetHolidays()]]
-```
-     public  mixed libdatephp\cDateStrategy::ResetHolidays()
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+* [[cDateStrategySimpleInterval::SetSpecialDaysFromForm()]]
 
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-- [[cDateStrategySimpleInterval::SetEndDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetEndDate(\libdatephp\cDate $obj_date)
+     protected  mixed libdatephp\cDateStrategy::SetSpecialDaysFromForm()
 ```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategySimpleInterval::SetLanguage()]]
-```
-     public  mixed libdatephp\cDateStrategy::SetLanguage(string $language)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
+* [[cDateStrategySimpleInterval::SetStartEndDatesFromForm()]]
 
-- [[cDateStrategySimpleInterval::SetPeriodLen()]]
-```
-     public  mixed libdatephp\cDateStrategySimpleInterval::SetPeriodLen(integer $days)
-```
-    
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-- [[cDateStrategySimpleInterval::SetStartDate()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStartDate(\libdatephp\cDate $obj_date)
+     protected  mixed libdatephp\cDateStrategy::SetStartEndDatesFromForm()
 ```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
 
-- [[cDateStrategySimpleInterval::SetStrategyCelebrity()]]
-```
-     public  mixed libdatephp\cDateStrategy::SetStrategyCelebrity(integer $direction)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategySimpleInterval::SetStrategyHoliday()]]
-```
-     public  mixed libdatephp\cDateStrategy::SetStrategyHoliday(integer $direction)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+* [[cDateStrategySimpleInterval::doPrint()]]
 
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-- [[cDateStrategySimpleInterval::SetStrategyImpossible()]]
 ```
-     public  mixed libdatephp\cDateStrategy::SetStrategyImpossible(integer $direction)
+     private  mixed libdatephp\cDateStrategy::doPrint($dt, $follower)
 ```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
-- [[cDateStrategySimpleInterval::SetStrategySaturday()]]
-```
-     public  mixed libdatephp\cDateStrategy::SetStrategySaturday(integer $direction)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
-
 
-- [[cDateStrategySimpleInterval::SetStrategySunday()]]
-```
-     public  mixed libdatephp\cDateStrategy::SetStrategySunday(integer $direction)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
+* [[cDateStrategySimpleInterval::id2msg()]]
 
+  * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-- [[cDateStrategySimpleInterval::SetValidDate()]]
 ```
-     public  mixed libdatephp\cDateStrategySimpleInterval::SetValidDate(\libdatephp\cDate $dt)
+     protected  string libdatephp\cDateStrategy::id2msg($id)
 ```
-    
 
-- [[cDateStrategySimpleInterval::__construct()]]
-```
-     public  \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct($start_date, $end_date, $language, $directionOnSaturday, $directionOnSunday, $directionOnCelebrity, $directionOnHoliday, $directionOnImpossible)
-```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 

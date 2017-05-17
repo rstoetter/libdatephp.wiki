@@ -7,19 +7,17 @@
 ## overview
 
 - The library consists of several classes, which are sharing the namespace libdatephp:
-  - The class **[cDate](libdatephp-cDate.md)** manages a single Gregorian date
-  - The class **[cDateISO](libdatephp-cDateISO.md)** manages a single ISO date
-  - The class **[cDateStrategy](libdatephp-cDateStrategy.md)** calculates recurring dates
-  - The class **[cDateStrategyDaily](libdatephp-cDateStrategyDaily.md)** calculates daily recurring dates
-  - The class **[cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed.md)** calculates fix dates
-  - The class **[cDateStrategyMonthly](libdatephp-cDateStrategyMonthly.md)** calculates monthly recurring dates
-  - The class **[cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed.md)** calculates recurring
-  - The class **[cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval.md)** calculates irregular days in a year
-  - The class **[cDateStrategySimpleDate](libdatephp-cDateStrategySimpleDate.md)** manages simple dates
-  - The class **[cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval.md)** calculates dates, which are recurring after a fix number of days
-  - The class **[cDateStrategyWeekly](libdatephp-cDateStrategyWeekly.md)** calculates weekly recurring dates
-  - The class **[cDateTime](libdatephp-cDateTime.md)** manages a single datetime value (a timestamp)
-  - The class **[cPeriod](libdatephp-cPeriod.md)** manages a period of time
+  - The class **[cDate](libdatephp-cDate)** manages a single Gregorian date
+  - The class **[cDateISO](libdatephp-cDateISO)** manages a single ISO date
+  - The class **[cDateStrategy](libdatephp-cDateStrategy)** calculates recurring dates
+  - The class **[cDateStrategyDaily](libdatephp-cDateStrategyDaily)** calculates daily recurring dates
+  - The class **[cDateStrategyDailyFixed](libdatephp-cDateStrategyDailyFixed)** calculates fix dates
+  - The class **[cDateStrategyMonthly](libdatephp-cDateStrategyMonthly)** calculates monthly recurring dates
+  - The class **[cDateStrategyMonthlyFixed](libdatephp-cDateStrategyMonthlyFixed)** calculates recurring
+  - The class **[cDateStrategyNoInterval](libdatephp-cDateStrategyNoInterval)** calculates irregular days in a year
+  - The class **[cDateStrategySimpleInterval](libdatephp-cDateStrategySimpleInterval)** calculates dates, which are recurring after a fix number of days
+  - The class **[cDateTime](libdatephp-cDateTime)** manages a single datetime value (a timestamp)
+  - The class **[cPeriod](libdatephp-cPeriod)** manages a period of time
 
 _____
 
