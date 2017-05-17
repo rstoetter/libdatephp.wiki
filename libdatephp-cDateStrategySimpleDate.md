@@ -299,7 +299,7 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategySimpleDate::SetDate()]]
 ```
-     public  mixed libdatephp\cDateStrategySimpleDate::SetDate($dateObj)
+     public  mixed libdatephp\cDateStrategySimpleDate::SetDate($m_date)
 ```
     
 

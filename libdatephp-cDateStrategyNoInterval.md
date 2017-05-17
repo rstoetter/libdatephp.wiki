@@ -8,7 +8,7 @@ libdatephp\\cDateStrategyNoInterval
 
 
 
-cDateStrategy is an ABSTRACT base class and a framework for derived classes which calculate recurring events.
+The class cDateStrategyNoInterval is a container for date objects, which follow no special pattern. The dates cannot move forward or backward.
 
 There are several child classes for specialized tasks:
 
@@ -77,7 +77,7 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyNoInterval::AddDate()]]
 ```
-     public  mixed libdatephp\cDateStrategyNoInterval::AddDate($dateObj)
+     public  boolean libdatephp\cDateStrategyNoInterval::AddDate(\libdatephp\cDate $date_obj)
 ```
     
 
@@ -104,7 +104,7 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyNoInterval::ContainsDate()]]
 ```
-     public  mixed libdatephp\cDateStrategyNoInterval::ContainsDate($dt)
+     public  boolean libdatephp\cDateStrategyNoInterval::ContainsDate(\libdatephp\cDate $dt)
 ```
     
 
@@ -166,7 +166,7 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyNoInterval::GetNextDate()]]
 ```
-     public  mixed libdatephp\cDateStrategyNoInterval::GetNextDate($datestart, $dateisfirst)
+     public  \libdatephp\cDate|null libdatephp\cDateStrategyNoInterval::GetNextDate(\libdatephp\cDate $date_start, boolean $date_is_first)
 ```
     
 
@@ -249,7 +249,7 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategyNoInterval::IsDate()]]
 ```
-     public  mixed libdatephp\cDateStrategyNoInterval::IsDate($dateObj)
+     public  boolean libdatephp\cDateStrategyNoInterval::IsDate(\libdatephp\cDate $date_obj)
 ```
     
 
@@ -365,15 +365,15 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
+- [[cDateStrategyNoInterval::__cmp_dates()]]
+```
+     public  static  mixed libdatephp\cDateStrategyNoInterval::__cmp_dates($d1, $d2)
+```
+    
+
 - [[cDateStrategyNoInterval::__construct()]]
 ```
      public  \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct($start_date, $end_date, $language, $directionOnSaturday, $directionOnSunday, $directionOnCelebrity, $directionOnHoliday, $directionOnImpossible)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-
-- [[cDateStrategyNoInterval::cDateStrategyNoInterval()]]
-```
-     public  mixed libdatephp\cDateStrategyNoInterval::cDateStrategyNoInterval($str)
-```
-    

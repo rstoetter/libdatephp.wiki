@@ -1,3 +1,8 @@
+- 2017-05-09  new class cDateISO
+- 2017-05-09  rewritten class cDateStrategy
+- 2017-05-09  rewritten class cDateStrategyDailyFixed
+- 2017-05-09  rewritten class cDateStrategyMonthly
+- 2017-05-09  rewritten class cDateStrategyMonthlyFixed
 - 2017-04-23  documentation cDateStrategyDaily
 - 2017-04-22  documentation cDateStrategy
 - 2017-04-21  documentation cDate, cPeriod

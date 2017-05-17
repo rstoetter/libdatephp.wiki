@@ -36,6 +36,12 @@ libdatephp\\cDateStrategyMonthlyFixedParams
 ```
     
 
+- [[cDateStrategyMonthlyFixedParams::GetFirstDate()]]
+```
+     public  mixed libdatephp\cDateStrategyMonthlyFixedParams::GetFirstDate()
+```
+    
+
 - [[cDateStrategyMonthlyFixedParams::GetFriday()]]
 ```
      public  mixed libdatephp\cDateStrategyMonthlyFixedParams::GetFriday()

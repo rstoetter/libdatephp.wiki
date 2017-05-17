@@ -29,5 +29,4 @@ See also
 
 - [[cDateStrategy::FromString()]]
 - [[cDateStrategy::GetFirstDate()]]
-- [[cDateStrategy::GetFollower()]]
 - [[cDateStrategy::IsValid()]]

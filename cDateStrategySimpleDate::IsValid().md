@@ -27,5 +27,4 @@ See also
 - [[cDateStrategy::DIRECTION_BACKWARD]]
 - [[cDateStrategy::DIRECTION_FORWARD]]
 - [[cDateStrategy::GetFirstDate()]]
-- [[cDateStrategy::GetFollower()]]
 - [[cDateStrategy::GetNextEventSlot()]]

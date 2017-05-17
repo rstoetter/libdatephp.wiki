@@ -28,7 +28,5 @@ See also
 - [[cDateStrategy::FromString()]]
 - [[cDateStrategy::GetArray()]]
 - [[cDateStrategy::GetFirstDate()]]
-- [[cDateStrategy::GetFollower()]]
-- [[cDateStrategy::GetFollower()]]
 - [[cDateStrategy::GetPredecessor()]]
 - [[cDateStrategy::IsValid()]]

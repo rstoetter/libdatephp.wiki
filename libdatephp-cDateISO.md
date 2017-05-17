@@ -143,6 +143,12 @@ auf die Kalenderwoche:
     * This method is defined by [libdatephp\cDate](libdatephp-cDate)
 
 
+- [[cDateISO::AsDate()]]
+```
+     public  \libdatephp\cDate libdatephp\cDateISO::AsDate()
+```
+    
+
 - [[cDateISO::AsISO8601()]]
 ```
      public  string libdatephp\cDate::AsISO8601()

@@ -8,7 +8,7 @@ libdatephp\\cDateStrategySimpleInterval
 
 
 
-cDateStrategy is an ABSTRACT base class and a framework for derived classes which calculate recurring events.
+The class cDateStrategySimpleInterval is a container for dates, which occour after each n days.
 
 There are several child classes for specialized tasks:
 
@@ -168,7 +168,7 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategySimpleInterval::GetPeriodLen()]]
 ```
-     public  mixed libdatephp\cDateStrategySimpleInterval::GetPeriodLen($days)
+     public  integer libdatephp\cDateStrategySimpleInterval::GetPeriodLen()
 ```
     
 
@@ -220,6 +220,12 @@ all objects have one calendar with celebrities in common and each object has its
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
+
+- [[cDateStrategySimpleInterval::GetValidDate()]]
+```
+     public  \libdatephp\cDate libdatephp\cDateStrategySimpleInterval::GetValidDate()
+```
+    
 
 - [[cDateStrategySimpleInterval::HasEndDate()]]
 ```
@@ -307,7 +313,7 @@ all objects have one calendar with celebrities in common and each object has its
 
 - [[cDateStrategySimpleInterval::SetPeriodLen()]]
 ```
-     public  mixed libdatephp\cDateStrategySimpleInterval::SetPeriodLen($days)
+     public  mixed libdatephp\cDateStrategySimpleInterval::SetPeriodLen(integer $days)
 ```
     
 
@@ -353,15 +359,15 @@ all objects have one calendar with celebrities in common and each object has its
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
+- [[cDateStrategySimpleInterval::SetValidDate()]]
+```
+     public  mixed libdatephp\cDateStrategySimpleInterval::SetValidDate(\libdatephp\cDate $dt)
+```
+    
+
 - [[cDateStrategySimpleInterval::__construct()]]
 ```
      public  \libdatephp\cDateStrategy libdatephp\cDateStrategy::__construct($start_date, $end_date, $language, $directionOnSaturday, $directionOnSunday, $directionOnCelebrity, $directionOnHoliday, $directionOnImpossible)
 ```
     * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
-
-- [[cDateStrategySimpleInterval::cDateStrategySimpleInterval()]]
-```
-     public  mixed libdatephp\cDateStrategySimpleInterval::cDateStrategySimpleInterval($str)
-```
-    
