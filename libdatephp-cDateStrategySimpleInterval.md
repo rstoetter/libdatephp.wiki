@@ -72,7 +72,7 @@ all objects have one calendar with celebrities in common and each object has its
 ```
      public  static  mixed libdatephp\cDateStrategy::AddCelebrity($obj_date)
 ```
-    * This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy.md)
+    - This method is defined by [libdatephp\cDateStrategy](libdatephp-cDateStrategy)
 
 
 - [[cDateStrategySimpleInterval::AddHoliday()]]
