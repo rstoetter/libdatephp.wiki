@@ -11,7 +11,7 @@ The constructor for the cDate class
 
 Example:
 
- $p = new cDate( 11, 22, 2016, 11, 23, 2016 );
+ $p = new cDate( 11, 22, 2016 );
  from month, day, year
 
  $p = new cDate( &#039;2017-02-28&#039; );
@@ -30,7 +30,7 @@ Example:
  a copy constructor
 
 
- $dtm = new cPeriod( 20516 );
+ $dtm = new cDate( 200516 );
  from a timestamp
 
 
