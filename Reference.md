@@ -11,4 +11,4 @@ As the reference was too big and got not rendered by github, I had to divide the
 - The library consists of several classes, which are sharing the namespace libdatephp:
 
   - The class **[cDate](Reference-cDate)** manages dates (and cDatetime manages timestamps)
-  - The class **[cDate](Reference-cPeriod)** manages periods of time
+  - The class **[cPeriod](Reference-cPeriod)** manages periods of time
